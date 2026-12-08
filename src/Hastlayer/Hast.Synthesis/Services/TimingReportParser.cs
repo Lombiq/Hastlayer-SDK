@@ -14,14 +14,15 @@ namespace Hast.Synthesis.Services;
 
 public class TimingReportParser : ITimingReportParser
 {
-    private static readonly CsvConfiguration CsvConfiguration = new(CultureInfo.InvariantCulture)
-    {
-        MissingFieldFound = null, // Tolerate missing fields.
-    };
-
     public ITimingReport Parse(TextReader reportReader)
     {
-        using var csvReader = new CsvReader(reportReader, CsvConfiguration);
+        // A new configuration is needed for every parse because its type converter cache is not thread-safe.
+        var csvConfiguration = new CsvConfiguration(CultureInfo.InvariantCulture)
+        {
+            MissingFieldFound = null, // Tolerate missing fields.
+        };
+
+        using var csvReader = new CsvReader(reportReader, csvConfiguration);
 
         csvReader.Configuration.Delimiter = "\t";
         csvReader.Configuration.CultureInfo = CultureInfo.InvariantCulture;
