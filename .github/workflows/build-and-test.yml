@@ -22,6 +22,8 @@ jobs:
       dotnet-version: |
         10.0.x
       test-platform: VSTest
+      # Hast.DynamicTests requires FPGA hardware.
+      test-filter: FullyQualifiedName!~Hast.DynamicTests
 
   build-and-test-standard-runners:
     if: github.ref_name == github.event.repository.default_branch
@@ -34,6 +36,8 @@ jobs:
       dotnet-version: |
         10.0.x
       test-platform: VSTest
+      # Hast.DynamicTests requires FPGA hardware.
+      test-filter: FullyQualifiedName!~Hast.DynamicTests
 
   build-and-test-nuget-test:
     name: Build and Test - NuGetTest solution
