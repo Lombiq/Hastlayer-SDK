@@ -5,8 +5,9 @@ This solution serves as a testbed for the Hastlayer NuGet packages. It's also a 
 `Hast.Samples.SampleAssembly` uses published packages in this solution rather than the main solution's project references.
 The source-only `PositAdditionCalculator`, `PositComparisonCalculator`, `PositDivisionCalculator`, `PositExp2Calculator`,
 `PositIeeeConversionCalculator`, `PositIntegerConversionCalculator`, `PositMultiplicationCalculator`,
-`PositPrecisionConversionCalculator`, `PositSqrtCalculator`, and `PositUnaryCalculator` samples are excluded here
-because the pinned `Lombiq.Arithmetics` package does not yet contain their E2 APIs. They remain included in the main solution.
+`PositPrecisionConversionCalculator`, `PositRSqrtCalculator`, `PositSqrtCalculator`, and `PositUnaryCalculator`
+samples are excluded here because the pinned `Lombiq.Arithmetics` package does not yet contain their E2 APIs.
+They remain included in the main solution.
 
 Use Release for the package build and static analysis, but run the VHDL approval tests in Debug to preserve the baseline's
 IL-derived identifiers. When switching between this solution and `Hastlayer.SDK.sln`, refresh the destination solution's
