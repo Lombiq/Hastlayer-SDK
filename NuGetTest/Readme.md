@@ -3,7 +3,7 @@
 This solution serves as a testbed for the Hastlayer NuGet packages. It's also a simple example of how to use Hastlayer in your project: Just check out [`Hast.NuGet.Console`](Hast.NuGet.Console)!
 
 `Hast.Samples.SampleAssembly` uses published packages in this solution rather than the main solution's project references.
-The source-only `PositAdditionCalculator`, `PositComparisonCalculator`, `PositDecimalParsingCalculator`,
+The source-only `PositAdditionCalculator`, `PositComparisonCalculator`, `PositDecimalFormattingCalculator`, `PositDecimalParsingCalculator`,
 `PositDivisionCalculator`, `PositExp2Calculator`, `PositFmmCalculator`, `PositIeeeConversionCalculator`,
 `PositIntegerConversionCalculator`, `PositMultiplicationCalculator`, `PositPrecisionConversionCalculator`,
 `PositQuireArithmeticCalculator`, `PositQuireConversionCalculator`, `PositRSqrtCalculator`, `PositSqrtCalculator`,

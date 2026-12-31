@@ -176,6 +176,12 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositComparisonCalculator).Assembly, typeof(Posit32).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositComparisonCalculator>()));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositDecimalFormattingSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositDecimalFormattingCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositDecimalFormattingCalculator>()));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositDecimalParsingSampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),
