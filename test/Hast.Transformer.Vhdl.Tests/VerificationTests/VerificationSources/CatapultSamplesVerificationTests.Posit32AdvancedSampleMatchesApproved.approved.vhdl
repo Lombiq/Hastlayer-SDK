@@ -294,438 +294,6 @@ architecture Imp of Hast_IP is
     -- System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean).0 declarations end
 
 
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsPositive().0 declarations start
-    -- State machine states:
-    type \Posit32::IsPositive().0._States\ is (
-        \Posit32::IsPositive().0._State_0\, 
-        \Posit32::IsPositive().0._State_1\, 
-        \Posit32::IsPositive().0._State_2\);
-    -- Signals:
-    Signal \Posit32::IsPositive().0._Finished\: boolean := false;
-    Signal \Posit32::IsPositive().0.return\: boolean := false;
-    Signal \Posit32::IsPositive().0._Started\: boolean := false;
-    Signal \Posit32::IsPositive().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsPositive().0 declarations end
-
-
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 declarations start
-    -- State machine states:
-    type \Posit32::IsNaN().0._States\ is (
-        \Posit32::IsNaN().0._State_0\, 
-        \Posit32::IsNaN().0._State_1\, 
-        \Posit32::IsNaN().0._State_2\);
-    -- Signals:
-    Signal \Posit32::IsNaN().0._Finished\: boolean := false;
-    Signal \Posit32::IsNaN().0.return\: boolean := false;
-    Signal \Posit32::IsNaN().0._Started\: boolean := false;
-    Signal \Posit32::IsNaN().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 declarations end
-
-
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsZero().0 declarations start
-    -- State machine states:
-    type \Posit32::IsZero().0._States\ is (
-        \Posit32::IsZero().0._State_0\, 
-        \Posit32::IsZero().0._State_1\, 
-        \Posit32::IsZero().0._State_2\);
-    -- Signals:
-    Signal \Posit32::IsZero().0._Finished\: boolean := false;
-    Signal \Posit32::IsZero().0.return\: boolean := false;
-    Signal \Posit32::IsZero().0._Started\: boolean := false;
-    Signal \Posit32::IsZero().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsZero().0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32).0 declarations start
-    -- State machine states:
-    type \Posit32::EncodeRegimeBits(Int32).0._States\ is (
-        \Posit32::EncodeRegimeBits(Int32).0._State_0\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_1\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_2\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_3\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_4\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_5\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_6\, 
-        \Posit32::EncodeRegimeBits(Int32).0._State_7\);
-    -- Signals:
-    Signal \Posit32::EncodeRegimeBits(Int32).0._Finished\: boolean := false;
-    Signal \Posit32::EncodeRegimeBits(Int32).0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\: boolean := false;
-    Signal \Posit32::EncodeRegimeBits(Int32).0._Started\: boolean := false;
-    Signal \Posit32::EncodeRegimeBits(Int32).0.regimeKValue.parameter.In\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32).0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0 declarations start
-    -- State machine states:
-    type \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._States\ is (
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_0\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_1\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_2\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_3\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_6\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_7\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_8\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_11\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_12\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_13\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_15\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_17\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_18\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_19\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_20\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_23\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_24\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_25\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_28\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_29\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_30\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_34\, 
-        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_35\);
-    -- Signals:
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Finished\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).regimeKValue.parameter.Out.0\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Started.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).index.parameter.Out.0\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Started.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Started\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.signBit.parameter.In\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue.parameter.In\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Finished.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Finished.0\: boolean := false;
-    Signal \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0 declarations end
-
-
-    -- System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0 declarations start
-    -- State machine states:
-    type \Posit32::GetRegimeKValue().0._States\ is (
-        \Posit32::GetRegimeKValue().0._State_0\, 
-        \Posit32::GetRegimeKValue().0._State_1\, 
-        \Posit32::GetRegimeKValue().0._State_2\, 
-        \Posit32::GetRegimeKValue().0._State_3\, 
-        \Posit32::GetRegimeKValue().0._State_4\, 
-        \Posit32::GetRegimeKValue().0._State_5\, 
-        \Posit32::GetRegimeKValue().0._State_6\, 
-        \Posit32::GetRegimeKValue().0._State_7\, 
-        \Posit32::GetRegimeKValue().0._State_8\, 
-        \Posit32::GetRegimeKValue().0._State_9\, 
-        \Posit32::GetRegimeKValue().0._State_10\, 
-        \Posit32::GetRegimeKValue().0._State_11\);
-    -- Signals:
-    Signal \Posit32::GetRegimeKValue().0._Finished\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.return\: signed(7 downto 0) := to_signed(0, 8);
-    Signal \Posit32::GetRegimeKValue().0.Posit32::IsPositive().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0._Started\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Finished.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::IsPositive().return.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\: boolean := false;
-    Signal \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    -- System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0 declarations end
-
-
-    -- System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor().0 declarations start
-    -- State machine states:
-    type \Posit32::CalculateScaleFactor().0._States\ is (
-        \Posit32::CalculateScaleFactor().0._State_0\, 
-        \Posit32::CalculateScaleFactor().0._State_1\, 
-        \Posit32::CalculateScaleFactor().0._State_2\, 
-        \Posit32::CalculateScaleFactor().0._State_3\, 
-        \Posit32::CalculateScaleFactor().0._State_4\, 
-        \Posit32::CalculateScaleFactor().0._State_5\, 
-        \Posit32::CalculateScaleFactor().0._State_6\, 
-        \Posit32::CalculateScaleFactor().0._State_7\);
-    -- Signals:
-    Signal \Posit32::CalculateScaleFactor().0._Finished\: boolean := false;
-    Signal \Posit32::CalculateScaleFactor().0.return\: signed(15 downto 0) := to_signed(0, 16);
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Started.0\: boolean := false;
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Started.0\: boolean := false;
-    Signal \Posit32::CalculateScaleFactor().0._Started\: boolean := false;
-    Signal \Posit32::CalculateScaleFactor().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Finished.0\: boolean := false;
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue().return.0\: signed(7 downto 0) := to_signed(0, 8);
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Finished.0\: boolean := false;
-    Signal \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue().return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    -- System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor().0 declarations end
-
-
-    -- System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0 declarations start
-    -- State machine states:
-    type \Posit32::ExponentSize().0._States\ is (
-        \Posit32::ExponentSize().0._State_0\, 
-        \Posit32::ExponentSize().0._State_1\, 
-        \Posit32::ExponentSize().0._State_2\, 
-        \Posit32::ExponentSize().0._State_3\, 
-        \Posit32::ExponentSize().0._State_4\, 
-        \Posit32::ExponentSize().0._State_5\, 
-        \Posit32::ExponentSize().0._State_6\, 
-        \Posit32::ExponentSize().0._State_7\, 
-        \Posit32::ExponentSize().0._State_8\, 
-        \Posit32::ExponentSize().0._State_9\, 
-        \Posit32::ExponentSize().0._State_10\, 
-        \Posit32::ExponentSize().0._State_11\, 
-        \Posit32::ExponentSize().0._State_12\, 
-        \Posit32::ExponentSize().0._State_13\, 
-        \Posit32::ExponentSize().0._State_14\, 
-        \Posit32::ExponentSize().0._State_15\);
-    -- Signals:
-    Signal \Posit32::ExponentSize().0._Finished\: boolean := false;
-    Signal \Posit32::ExponentSize().0.return\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::ExponentSize().0.Posit32::IsPositive().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0._Started\: boolean := false;
-    Signal \Posit32::ExponentSize().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::ExponentSize().0.Posit32::IsPositive()._Finished.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0.Posit32::IsPositive().return.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\: boolean := false;
-    Signal \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    -- System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0 declarations start
-    -- State machine states:
-    type \Posit32::GetExponentValue().0._States\ is (
-        \Posit32::GetExponentValue().0._State_0\, 
-        \Posit32::GetExponentValue().0._State_1\, 
-        \Posit32::GetExponentValue().0._State_2\, 
-        \Posit32::GetExponentValue().0._State_3\, 
-        \Posit32::GetExponentValue().0._State_4\, 
-        \Posit32::GetExponentValue().0._State_5\, 
-        \Posit32::GetExponentValue().0._State_6\, 
-        \Posit32::GetExponentValue().0._State_7\, 
-        \Posit32::GetExponentValue().0._State_8\, 
-        \Posit32::GetExponentValue().0._State_9\, 
-        \Posit32::GetExponentValue().0._State_10\, 
-        \Posit32::GetExponentValue().0._State_11\, 
-        \Posit32::GetExponentValue().0._State_12\, 
-        \Posit32::GetExponentValue().0._State_13\, 
-        \Posit32::GetExponentValue().0._State_14\);
-    -- Signals:
-    Signal \Posit32::GetExponentValue().0._Finished\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::GetExponentValue().0.Posit32::IsPositive().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::ExponentSize().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Started.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::FractionSize().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::GetExponentValue().0.Posit32::FractionSize()._Started.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0._Started\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::GetExponentValue().0.Posit32::IsPositive()._Finished.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::IsPositive().return.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Finished.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::ExponentSize().return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::GetExponentValue().0.Posit32::FractionSize()._Finished.0\: boolean := false;
-    Signal \Posit32::GetExponentValue().0.Posit32::FractionSize().return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0 declarations start
-    -- State machine states:
-    type \Posit32::FractionSize().0._States\ is (
-        \Posit32::FractionSize().0._State_0\, 
-        \Posit32::FractionSize().0._State_1\, 
-        \Posit32::FractionSize().0._State_2\, 
-        \Posit32::FractionSize().0._State_3\, 
-        \Posit32::FractionSize().0._State_4\, 
-        \Posit32::FractionSize().0._State_5\, 
-        \Posit32::FractionSize().0._State_6\, 
-        \Posit32::FractionSize().0._State_7\, 
-        \Posit32::FractionSize().0._State_8\, 
-        \Posit32::FractionSize().0._State_9\, 
-        \Posit32::FractionSize().0._State_10\, 
-        \Posit32::FractionSize().0._State_11\, 
-        \Posit32::FractionSize().0._State_12\);
-    -- Signals:
-    Signal \Posit32::FractionSize().0._Finished\: boolean := false;
-    Signal \Posit32::FractionSize().0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionSize().0.Posit32::IsPositive().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\: boolean := false;
-    Signal \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\: boolean := false;
-    Signal \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\: boolean := false;
-    Signal \Posit32::FractionSize().0._Started\: boolean := false;
-    Signal \Posit32::FractionSize().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::FractionSize().0.Posit32::IsPositive()._Finished.0\: boolean := false;
-    Signal \Posit32::FractionSize().0.Posit32::IsPositive().return.0\: boolean := false;
-    Signal \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\: boolean := false;
-    Signal \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck().0 declarations start
-    -- State machine states:
-    type \Posit32::FractionSizeWithoutSignCheck().0._States\ is (
-        \Posit32::FractionSizeWithoutSignCheck().0._State_0\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_1\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_2\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_3\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_4\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_5\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_6\, 
-        \Posit32::FractionSizeWithoutSignCheck().0._State_7\);
-    -- Signals:
-    Signal \Posit32::FractionSizeWithoutSignCheck().0._Finished\: boolean := false;
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\: boolean := false;
-    Signal \Posit32::FractionSizeWithoutSignCheck().0._Started\: boolean := false;
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\: boolean := false;
-    Signal \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck().0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck().0 declarations start
-    -- State machine states:
-    type \Posit32::FractionWithHiddenBitWithoutSignCheck().0._States\ is (
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_0\, 
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_1\, 
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_2\, 
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_3\, 
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_4\, 
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_5\, 
-        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_6\);
-    -- Signals:
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Finished\: boolean := false;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\: boolean := false;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).index.parameter.Out.0\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Started.0\: boolean := false;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Started\: boolean := false;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\: boolean := false;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck().return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Finished.0\: boolean := false;
-    Signal \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck().0 declarations end
-
-
-    -- System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32).0 declarations start
-    -- State machine states:
-    type \Posit32::GetMostSignificantOnePosition(UInt32).0._States\ is (
-        \Posit32::GetMostSignificantOnePosition(UInt32).0._State_0\, 
-        \Posit32::GetMostSignificantOnePosition(UInt32).0._State_1\, 
-        \Posit32::GetMostSignificantOnePosition(UInt32).0._State_2\, 
-        \Posit32::GetMostSignificantOnePosition(UInt32).0._State_3\, 
-        \Posit32::GetMostSignificantOnePosition(UInt32).0._State_4\, 
-        \Posit32::GetMostSignificantOnePosition(UInt32).0._State_5\);
-    -- Signals:
-    Signal \Posit32::GetMostSignificantOnePosition(UInt32).0._Finished\: boolean := false;
-    Signal \Posit32::GetMostSignificantOnePosition(UInt32).0.return\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::GetMostSignificantOnePosition(UInt32).0._Started\: boolean := false;
-    Signal \Posit32::GetMostSignificantOnePosition(UInt32).0.bits.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    -- System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32).0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16).0 declarations start
-    -- State machine states:
-    type \Posit32::SetOne(UInt32,UInt16).0._States\ is (
-        \Posit32::SetOne(UInt32,UInt16).0._State_0\, 
-        \Posit32::SetOne(UInt32,UInt16).0._State_1\, 
-        \Posit32::SetOne(UInt32,UInt16).0._State_2\);
-    -- Signals:
-    Signal \Posit32::SetOne(UInt32,UInt16).0._Finished\: boolean := false;
-    Signal \Posit32::SetOne(UInt32,UInt16).0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::SetOne(UInt32,UInt16).0._Started\: boolean := false;
-    Signal \Posit32::SetOne(UInt32,UInt16).0.bits.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::SetOne(UInt32,UInt16).0.index.parameter.In\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16).0 declarations end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16).0 declarations start
-    -- State machine states:
-    type \Posit32::SetZero(UInt32,UInt16).0._States\ is (
-        \Posit32::SetZero(UInt32,UInt16).0._State_0\, 
-        \Posit32::SetZero(UInt32,UInt16).0._State_1\, 
-        \Posit32::SetZero(UInt32,UInt16).0._State_2\);
-    -- Signals:
-    Signal \Posit32::SetZero(UInt32,UInt16).0._Finished\: boolean := false;
-    Signal \Posit32::SetZero(UInt32,UInt16).0.return\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::SetZero(UInt32,UInt16).0._Started\: boolean := false;
-    Signal \Posit32::SetZero(UInt32,UInt16).0.bits.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::SetZero(UInt32,UInt16).0.index.parameter.In\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16).0 declarations end
-
-
-    -- System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte).0 declarations start
-    -- State machine states:
-    type \Posit32::LengthOfRunOfBits(UInt32,Byte).0._States\ is (
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_0\, 
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_1\, 
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_2\, 
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_3\, 
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_4\, 
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_5\, 
-        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_6\);
-    -- Signals:
-    Signal \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\: boolean := false;
-    Signal \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    Signal \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\: boolean := false;
-    Signal \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    -- System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte).0 declarations end
-
-
     -- System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).0 declarations start
     -- State machine states:
     type \Posit32::GetTwosComplement(UInt32).0._States\ is (
@@ -769,49 +337,41 @@ architecture Imp of Hast_IP is
         \Posit32::Sqrt(Posit32).0._State_23\, 
         \Posit32::Sqrt(Posit32).0._State_24\, 
         \Posit32::Sqrt(Posit32).0._State_25\, 
-        \Posit32::Sqrt(Posit32).0._State_26\);
+        \Posit32::Sqrt(Posit32).0._State_26\, 
+        \Posit32::Sqrt(Posit32).0._State_27\, 
+        \Posit32::Sqrt(Posit32).0._State_28\, 
+        \Posit32::Sqrt(Posit32).0._State_29\, 
+        \Posit32::Sqrt(Posit32).0._State_30\, 
+        \Posit32::Sqrt(Posit32).0._State_31\, 
+        \Posit32::Sqrt(Posit32).0._State_32\, 
+        \Posit32::Sqrt(Posit32).0._State_33\, 
+        \Posit32::Sqrt(Posit32).0._State_34\, 
+        \Posit32::Sqrt(Posit32).0._State_35\, 
+        \Posit32::Sqrt(Posit32).0._State_36\, 
+        \Posit32::Sqrt(Posit32).0._State_37\, 
+        \Posit32::Sqrt(Posit32).0._State_38\, 
+        \Posit32::Sqrt(Posit32).0._State_39\, 
+        \Posit32::Sqrt(Posit32).0._State_40\, 
+        \Posit32::Sqrt(Posit32).0._State_41\, 
+        \Posit32::Sqrt(Posit32).0._State_42\, 
+        \Posit32::Sqrt(Posit32).0._State_43\, 
+        \Posit32::Sqrt(Posit32).0._State_44\, 
+        \Posit32::Sqrt(Posit32).0._State_45\, 
+        \Posit32::Sqrt(Posit32).0._State_46\, 
+        \Posit32::Sqrt(Posit32).0._State_47\, 
+        \Posit32::Sqrt(Posit32).0._State_48\, 
+        \Posit32::Sqrt(Posit32).0._State_49\);
     -- Signals:
     Signal \Posit32::Sqrt(Posit32).0._Finished\: boolean := false;
     Signal \Posit32::Sqrt(Posit32).0.return\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsNaN().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Started.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsZero().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Started.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsPositive().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\: boolean := false;
     Signal \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
     Signal \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
     Signal \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\: boolean := false;
     Signal \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Started.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Started.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).signBit.parameter.Out.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).regimeKValue.parameter.Out.0\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).exponentBits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).fractionBits.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Started.0\: boolean := false;
     Signal \Posit32::Sqrt(Posit32).0._Started\: boolean := false;
     Signal \Posit32::Sqrt(Posit32).0.number.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsNaN().return.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsZero().return.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::IsPositive().return.0\: boolean := false;
     Signal \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\: \Lombiq.Arithmetics.Posit32\;
     Signal \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor().return.0\: signed(15 downto 0) := to_signed(0, 16);
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck().return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck().return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Finished.0\: boolean := false;
-    Signal \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
     -- Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0 declarations end
 
 
@@ -1228,7 +788,7 @@ begin
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.num2\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object31\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.1\: std_logic_vector(31 downto 0) := (others => '0');
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.return.0\: \Lombiq.Arithmetics.Posit32\;
@@ -1301,9 +861,9 @@ begin
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.num2\ := to_signed(0, 32);
                             -- The following section was transformed from the .NET statement below:
                             -- while ((long)(num2) < (long)(num)) {
-                            -- 	Posit32 object31;
-                            -- 	object31 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
-                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object31).PositBits);
+                            -- 	Posit32 object24;
+                            -- 	object24 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
+                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object24).PositBits);
                             -- 	num2 = num2 + 1;
                             -- }
                             -- 
@@ -1318,21 +878,21 @@ begin
                         if (\Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.0\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	Posit32 object31;
-                            -- 	object31 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
-                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object31).PositBits);
+                            -- 	Posit32 object24;
+                            -- 	object24 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
+                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object24).PositBits);
                             -- 	num2 = num2 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32 object31;
+                            -- Posit32 object24;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- object31 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
+                            -- object24 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
                             -- 
                             -- Initializing record fields to their defaults.
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object31\.\IsNull\ := false;
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object31\.\PositBits\ := to_unsigned(0, 32);
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\.\IsNull\ := false;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\.\PositBits\ := to_unsigned(0, 32);
                             -- Invoking the target's constructor.
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0._State\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0._State_6\;
                         else 
@@ -1358,7 +918,7 @@ begin
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.SimpleMemory.ReadEnable\ <= false;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.1\ := \DataIn\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object31\;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= ConvertStdLogicVectorToUInt32(\Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.1\);
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -1369,12 +929,12 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object31\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- memory.WriteUInt32 (num2, Posit32.Sqrt (object31).PositBits);
+                            -- memory.WriteUInt32 (num2, Posit32.Sqrt (object24).PositBits);
                             -- 
                             -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32)
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::Sqrt(Posit32).number.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object31\;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::Sqrt(Posit32).number.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::Sqrt(Posit32)._Started.0\ <= true;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0._State\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0._State_9\;
                         end if;
@@ -1475,3067 +1035,6 @@ begin
     -- System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean).0 state machine end
 
 
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsPositive().0 state machine start
-    \Posit32::IsPositive().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::IsPositive().0._State\: \Posit32::IsPositive().0._States\ := \Posit32::IsPositive().0._State_0\;
-        Variable \Posit32::IsPositive().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::IsPositive().0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
-        Variable \Posit32::IsPositive().0.binaryOperationResult.1\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::IsPositive().0._Finished\ <= false;
-                \Posit32::IsPositive().0.return\ <= false;
-                \Posit32::IsPositive().0._State\ := \Posit32::IsPositive().0._State_0\;
-                \Posit32::IsPositive().0.binaryOperationResult.0\ := to_signed(0, 64);
-                \Posit32::IsPositive().0.binaryOperationResult.1\ := false;
-            else 
-                case \Posit32::IsPositive().0._State\ is 
-                    when \Posit32::IsPositive().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::IsPositive().0._Started\ = true) then 
-                            \Posit32::IsPositive().0._State\ := \Posit32::IsPositive().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsPositive().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::IsPositive().0._Started\ = true) then 
-                            \Posit32::IsPositive().0._Finished\ <= true;
-                        else 
-                            \Posit32::IsPositive().0._Finished\ <= false;
-                            \Posit32::IsPositive().0._State\ := \Posit32::IsPositive().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsPositive().0._State_2\ => 
-                        \Posit32::IsPositive().0.this\ := \Posit32::IsPositive().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return (long)((@this.PositBits & 0x80000000u)) == 0L;
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::IsPositive().0.binaryOperationResult.0\ := signed(SmartResize(\Posit32::IsPositive().0.this\.\PositBits\ and "10000000000000000000000000000000", 64));
-                        \Posit32::IsPositive().0.binaryOperationResult.1\ := signed(SmartResize(((\Posit32::IsPositive().0.binaryOperationResult.0\)), 64)) = to_signed(0, 64);
-                        \Posit32::IsPositive().0.return\ <= \Posit32::IsPositive().0.binaryOperationResult.1\;
-                        \Posit32::IsPositive().0._State\ := \Posit32::IsPositive().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.5667
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsPositive().0 state machine end
-
-
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 state machine start
-    \Posit32::IsNaN().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::IsNaN().0._State\: \Posit32::IsNaN().0._States\ := \Posit32::IsNaN().0._State_0\;
-        Variable \Posit32::IsNaN().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::IsNaN().0.binaryOperationResult.0\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::IsNaN().0._Finished\ <= false;
-                \Posit32::IsNaN().0.return\ <= false;
-                \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_0\;
-                \Posit32::IsNaN().0.binaryOperationResult.0\ := false;
-            else 
-                case \Posit32::IsNaN().0._State\ is 
-                    when \Posit32::IsNaN().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::IsNaN().0._Started\ = true) then 
-                            \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsNaN().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::IsNaN().0._Started\ = true) then 
-                            \Posit32::IsNaN().0._Finished\ <= true;
-                        else 
-                            \Posit32::IsNaN().0._Finished\ <= false;
-                            \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsNaN().0._State_2\ => 
-                        \Posit32::IsNaN().0.this\ := \Posit32::IsNaN().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return @this.PositBits == 2147483648u;
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::IsNaN().0.binaryOperationResult.0\ := \Posit32::IsNaN().0.this\.\PositBits\ = "10000000000000000000000000000000";
-                        \Posit32::IsNaN().0.return\ <= \Posit32::IsNaN().0.binaryOperationResult.0\;
-                        \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.3336
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 state machine end
-
-
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsZero().0 state machine start
-    \Posit32::IsZero().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::IsZero().0._State\: \Posit32::IsZero().0._States\ := \Posit32::IsZero().0._State_0\;
-        Variable \Posit32::IsZero().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::IsZero().0.binaryOperationResult.0\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::IsZero().0._Finished\ <= false;
-                \Posit32::IsZero().0.return\ <= false;
-                \Posit32::IsZero().0._State\ := \Posit32::IsZero().0._State_0\;
-                \Posit32::IsZero().0.binaryOperationResult.0\ := false;
-            else 
-                case \Posit32::IsZero().0._State\ is 
-                    when \Posit32::IsZero().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::IsZero().0._Started\ = true) then 
-                            \Posit32::IsZero().0._State\ := \Posit32::IsZero().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsZero().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::IsZero().0._Started\ = true) then 
-                            \Posit32::IsZero().0._Finished\ <= true;
-                        else 
-                            \Posit32::IsZero().0._Finished\ <= false;
-                            \Posit32::IsZero().0._State\ := \Posit32::IsZero().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsZero().0._State_2\ => 
-                        \Posit32::IsZero().0.this\ := \Posit32::IsZero().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return (long)(@this.PositBits) == 0L;
-                        -- 
-                        \Posit32::IsZero().0.binaryOperationResult.0\ := signed(SmartResize((\Posit32::IsZero().0.this\.\PositBits\), 64)) = to_signed(0, 64);
-                        \Posit32::IsZero().0.return\ <= \Posit32::IsZero().0.binaryOperationResult.0\;
-                        \Posit32::IsZero().0._State\ := \Posit32::IsZero().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.4371
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsZero().0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32).0 state machine start
-    \Posit32::EncodeRegimeBits(Int32).0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::EncodeRegimeBits(Int32).0._State\: \Posit32::EncodeRegimeBits(Int32).0._States\ := \Posit32::EncodeRegimeBits(Int32).0._State_0\;
-        Variable \Posit32::EncodeRegimeBits(Int32).0.regimeKValue\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32::EncodeRegimeBits(Int32).0.num\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.4\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.unaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.7\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::EncodeRegimeBits(Int32).0._Finished\ <= false;
-                \Posit32::EncodeRegimeBits(Int32).0.return\ <= to_unsigned(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ <= false;
-                \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_0\;
-                \Posit32::EncodeRegimeBits(Int32).0.regimeKValue\ := to_signed(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.0\ := false;
-                \Posit32::EncodeRegimeBits(Int32).0.num\ := to_unsigned(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.1\ := to_signed(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.2\ := to_signed(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.return.0\ := to_unsigned(0, 8);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.4\ := to_signed(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.5\ := to_signed(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.6\ := to_unsigned(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.unaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.7\ := to_unsigned(0, 32);
-            else 
-                case \Posit32::EncodeRegimeBits(Int32).0._State\ is 
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::EncodeRegimeBits(Int32).0._Started\ = true) then 
-                            \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::EncodeRegimeBits(Int32).0._Started\ = true) then 
-                            \Posit32::EncodeRegimeBits(Int32).0._Finished\ <= true;
-                        else 
-                            \Posit32::EncodeRegimeBits(Int32).0._Finished\ <= false;
-                            \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_2\ => 
-                        \Posit32::EncodeRegimeBits(Int32).0.regimeKValue\ := \Posit32::EncodeRegimeBits(Int32).0.regimeKValue.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (regimeKValue > 0) {
-                        -- 	uint num;
-                        -- 	num = (uint)((1 << regimeKValue + 1) - 1);
-                        -- 	return num << 32 - (int)(Posit32.GetMostSignificantOnePosition (num)) - 1;
-                        -- }
-                        -- 
-                        \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.0\ := \Posit32::EncodeRegimeBits(Int32).0.regimeKValue\ > to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::EncodeRegimeBits(Int32).0._State_4\ and ends in state \Posit32::EncodeRegimeBits(Int32).0._State_7\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::EncodeRegimeBits(Int32).0._State_3\.
-
-                        if (\Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.0\) then 
-                            \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_4\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.50535
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_3\ => 
-                        -- State after the if-else which was started in state \Posit32::EncodeRegimeBits(Int32).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return 1073741824u >> -regimeKValue;
-                        -- 
-                        \Posit32::EncodeRegimeBits(Int32).0.unaryOperationResult.0\ := -\Posit32::EncodeRegimeBits(Int32).0.regimeKValue\;
-                        \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.7\ := shift_right(to_unsigned(1073741824, 32), to_integer(unsigned(SmartResize(\Posit32::EncodeRegimeBits(Int32).0.unaryOperationResult.0\, 5) and "11111")));
-                        \Posit32::EncodeRegimeBits(Int32).0.return\ <= \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.7\;
-                        \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.97215
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_4\ => 
-                        -- True branch of the if-else started in state \Posit32::EncodeRegimeBits(Int32).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	uint num;
-                        -- 	num = (uint)((1 << regimeKValue + 1) - 1);
-                        -- 	return num << 32 - (int)(Posit32.GetMostSignificantOnePosition (num)) - 1;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (uint)((1 << regimeKValue + 1) - 1);
-                        -- 
-                        \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.1\ := \Posit32::EncodeRegimeBits(Int32).0.regimeKValue\ + to_signed(1, 32);
-                        \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.2\ := shift_left(to_signed(1, 32), to_integer(unsigned(SmartResize(\Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.1\, 5))));
-                        \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_5\;
-                        -- Clock cycles needed to complete this state (approximation): 0.837
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_5\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.3\ := unsigned((\Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.2\) - to_signed(1, 32));
-                        \Posit32::EncodeRegimeBits(Int32).0.num\ := (\Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.3\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- return num << 32 - (int)(Posit32.GetMostSignificantOnePosition (num)) - 1;
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32)
-                        \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\ <= \Posit32::EncodeRegimeBits(Int32).0.num\;
-                        \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ <= true;
-                        \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_6\;
-                        -- Clock cycles needed to complete this state (approximation): 0.3564
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_6\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32)
-                        if (\Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ = \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\) then 
-                            \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ <= false;
-                            \Posit32::EncodeRegimeBits(Int32).0.return.0\ := \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).return.0\;
-                            \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.4\ := to_signed(32, 32) - signed(SmartResize((\Posit32::EncodeRegimeBits(Int32).0.return.0\), 32));
-                            \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.5\ := \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.4\ - to_signed(1, 32);
-                            \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_7\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7128
-                    when \Posit32::EncodeRegimeBits(Int32).0._State_7\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.6\ := shift_left(\Posit32::EncodeRegimeBits(Int32).0.num\, to_integer(unsigned(SmartResize(\Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.5\, 5))));
-                        \Posit32::EncodeRegimeBits(Int32).0.return\ <= \Posit32::EncodeRegimeBits(Int32).0.binaryOperationResult.6\;
-                        \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::EncodeRegimeBits(Int32).0._State_2\.
-                        if (\Posit32::EncodeRegimeBits(Int32).0._State\ = \Posit32::EncodeRegimeBits(Int32).0._State_7\) then 
-                            \Posit32::EncodeRegimeBits(Int32).0._State\ := \Posit32::EncodeRegimeBits(Int32).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4389
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32).0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0 state machine start
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._States\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_0\;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.signBit\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.b\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.1\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.1\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.5\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.6\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.8\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.9\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.10\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.11\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional5\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.12\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.13\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.14\: signed(63 downto 0) := to_signed(0, 64);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.15\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional6\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num3\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.2\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional7\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.19\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.20\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.21\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.22\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.23\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional8\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.24\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.25\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.26\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.27\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.28\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.29\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.30\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional9\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.31\: boolean := false;
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.32\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.33\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional10\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Finished\ <= false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return\ <= to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).regimeKValue.parameter.Out.0\ <= to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Started.0\ <= false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= to_unsigned(0, 8);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ <= false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).index.parameter.Out.0\ <= to_unsigned(0, 16);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Started.0\ <= false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_0\;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.signBit\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.0\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.b\ := to_unsigned(0, 8);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.1\ := to_unsigned(0, 8);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional2\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.1\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.2\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.4\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.5\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional3\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.6\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.7\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.8\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.9\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.10\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.11\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional4\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional5\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.12\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.13\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.14\ := to_signed(0, 64);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.15\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional6\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num3\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.2\ := to_unsigned(0, 8);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.16\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.3\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.17\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.18\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional7\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.19\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.20\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.1\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.21\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.22\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.23\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional8\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.24\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.25\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.26\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.2\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.27\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.28\ := to_signed(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.29\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.30\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional9\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.31\ := false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.32\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.33\ := to_unsigned(0, 32);
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional10\ := to_unsigned(0, 32);
-            else 
-                case \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ is 
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Started\ = true) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Started\ = true) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Finished\ <= true;
-                        else 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Finished\ <= false;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_2\ => 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.signBit\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.signBit.parameter.In\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue.parameter.In\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits.parameter.In\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = Posit32.EncodeRegimeBits (regimeKValue);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32)
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).regimeKValue.parameter.Out.0\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Started.0\ <= true;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32)
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Started.0\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Finished.0\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Started.0\ <= false;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.0\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).return.0\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- byte b;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- b = Posit32.LengthOfRunOfBits (num, 31);
-                            -- 
-                            -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= SmartResize(unsigned(to_signed(31, 32)), 8);
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= true;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.1\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.b\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.1\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- int num2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- num2 = (int)(28 - (int)(b));
-                            -- 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.0\ := to_signed(28, 32) - signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.b\), 32));
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.0\);
-                            -- The following section was transformed from the .NET statement below:
-                            -- uint conditional2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- if ((num2 >= 0)) {
-                            -- 	conditional2 = (exponentBits << num2);
-                            -- } else {
-                            -- 	conditional2 = (exponentBits >> -num2);
-                            -- }
-                            -- 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.1\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\ >= to_signed(0, 32);
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_6\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_6\.
-                            --     * The false branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_7\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\.
-
-                            if ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.1\)) then 
-                                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_6\;
-                            else 
-                                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_7\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.8382
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = num + (conditional2);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.4\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ + (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional2\);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.4\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (num2 < 0) {
-                        -- 	uint conditional3;
-                        -- 	if ((num2 > 28)) {
-                        -- 		conditional3 = (exponentBits >> 32 + num2);
-                        -- 	} else {
-                        -- 		conditional3 = (exponentBits << 32 + num2);
-                        -- 	}
-                        -- 	exponentBits = (conditional3);
-                        -- 	if (exponentBits < 2147483648u) {
-                        -- 		uint conditional4;
-                        -- 		conditional4 = num;
-                        -- 		return conditional4;
-                        -- 	}
-                        -- 	uint conditional5;
-                        -- 	if ((exponentBits != 2147483648u)) {
-                        -- 		conditional5 = ((uint)((long)(num) + 1L));
-                        -- 	} else {
-                        -- 		conditional5 = ((uint)((long)(num) + ((long)(num) & 1L)));
-                        -- 	}
-                        -- 	num = (conditional5);
-                        -- 	uint conditional6;
-                        -- 	conditional6 = num;
-                        -- 	return conditional6;
-                        -- }
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.5\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\ < to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_8\.
-
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.5\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_8\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.86325
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_6\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional2 = (exponentBits << num2);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional2 = (exponentBits << num2);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.2\ := shift_left(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\, to_integer(unsigned(SmartResize(unsigned(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\), 5))));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional2\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.2\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_6\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4389
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_7\ => 
-                        -- False branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional2 = (exponentBits >> -num2);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional2 = (exponentBits >> -num2);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.0\ := -\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.3\ := shift_right(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\, to_integer(unsigned(SmartResize(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.0\, 5) and "11111")));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional2\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.3\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_4\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_7\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.97215
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_8\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num3;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3 = (int)((int)(Posit32.GetMostSignificantOnePosition (fractionBits)) - 1);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32)
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ <= true;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_19\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	uint conditional3;
-                        -- 	if ((num2 > 28)) {
-                        -- 		conditional3 = (exponentBits >> 32 + num2);
-                        -- 	} else {
-                        -- 		conditional3 = (exponentBits << 32 + num2);
-                        -- 	}
-                        -- 	exponentBits = (conditional3);
-                        -- 	if (exponentBits < 2147483648u) {
-                        -- 		uint conditional4;
-                        -- 		conditional4 = num;
-                        -- 		return conditional4;
-                        -- 	}
-                        -- 	uint conditional5;
-                        -- 	if ((exponentBits != 2147483648u)) {
-                        -- 		conditional5 = ((uint)((long)(num) + 1L));
-                        -- 	} else {
-                        -- 		conditional5 = ((uint)((long)(num) + ((long)(num) & 1L)));
-                        -- 	}
-                        -- 	num = (conditional5);
-                        -- 	uint conditional6;
-                        -- 	conditional6 = num;
-                        -- 	return conditional6;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional3;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((num2 > 28)) {
-                        -- 	conditional3 = (exponentBits >> 32 + num2);
-                        -- } else {
-                        -- 	conditional3 = (exponentBits << 32 + num2);
-                        -- }
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.6\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\ > to_signed(28, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_11\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_12\.
-                        --     * The false branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_13\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_13\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\.
-
-                        if ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.6\)) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_11\;
-                        else 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_13\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.50535
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- exponentBits = (conditional3);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional3\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (exponentBits < 2147483648u) {
-                        -- 	uint conditional4;
-                        -- 	conditional4 = num;
-                        -- 	return conditional4;
-                        -- }
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.11\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\ < "10000000000000000000000000000000";
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_15\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_15\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\.
-
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.11\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_15\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4806
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_11\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional3 = (exponentBits >> 32 + num2);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional3 = (exponentBits >> 32 + num2);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.7\ := to_signed(32, 32) + \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_12\;
-                        -- Clock cycles needed to complete this state (approximation): 0.3981
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_12\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.8\ := shift_right(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\, to_integer(unsigned(SmartResize(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.7\, 5) and "11111")));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional3\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.8\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_12\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.63525
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_13\ => 
-                        -- False branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional3 = (exponentBits << 32 + num2);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional3 = (exponentBits << 32 + num2);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.9\ := to_signed(32, 32) + \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num2\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.10\ := shift_left(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\, to_integer(unsigned(SmartResize(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.9\, 5))));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional3\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.10\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_9\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_13\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.837
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional5;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((exponentBits != 2147483648u)) {
-                        -- 	conditional5 = ((uint)((long)(num) + 1L));
-                        -- } else {
-                        -- 	conditional5 = ((uint)((long)(num) + ((long)(num) & 1L)));
-                        -- }
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.12\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits\ /= "10000000000000000000000000000000";
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_17\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_17\.
-                        --     * The false branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_18\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_18\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\.
-
-                        if ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.12\)) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_17\;
-                        else 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_18\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.33405
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_15\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	uint conditional4;
-                        -- 	conditional4 = num;
-                        -- 	return conditional4;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional4;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional4 = num;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional4\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional4;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional4\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_10\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_15\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (conditional5);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional5\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional6;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional6 = num;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional6\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional6;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional6\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_5\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_8\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_17\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional5 = ((uint)((long)(num) + 1L));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional5 = ((uint)((long)(num) + 1L));
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.13\ := SmartResize(unsigned(signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional5\ := ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.13\));
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_17\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.49995
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_18\ => 
-                        -- False branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional5 = ((uint)((long)(num) + ((long)(num) & 1L)));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional5 = ((uint)((long)(num) + ((long)(num) & 1L)));
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.14\ := signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\), 64)) and to_signed(1, 64);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.15\ := SmartResize(unsigned(signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\), 64)) + (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.14\)), 32);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional5\ := ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.15\));
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_14\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_18\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_16\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.72285
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_19\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32)
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ <= false;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.2\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).return.0\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.16\ := signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.2\), 32)) - to_signed(1, 32);
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num3\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.16\);
-                            -- The following section was transformed from the .NET statement below:
-                            -- fractionBits = Posit32.SetZero (fractionBits, (ushort)num3);
-                            -- 
-                            -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16)
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).bits.parameter.Out.0\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).index.parameter.Out.0\ <= SmartResize(unsigned(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num3\), 16);
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Started.0\ <= true;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_20\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3564
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_20\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16)
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Started.0\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Finished.0\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Started.0\ <= false;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.3\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).return.0\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return.3\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- int num4;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- num4 = (int)((int)(28 - num3) - (int)(b));
-                            -- 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.17\ := to_signed(28, 32) - \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num3\;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.18\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.17\) - signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.b\), 32));
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.18\);
-                            -- The following section was transformed from the .NET statement below:
-                            -- uint conditional7;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- if ((num4 >= 0)) {
-                            -- 	conditional7 = (fractionBits << num4);
-                            -- } else {
-                            -- 	conditional7 = (fractionBits >> -num4);
-                            -- }
-                            -- 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7128
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.19\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\ >= to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_23\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_23\.
-                        --     * The false branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_24\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_24\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\.
-
-                        if ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.19\)) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_23\;
-                        else 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_24\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4818
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = num + (conditional7);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.22\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ + (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional7\);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.22\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (num4 < 0) {
-                        -- 	uint conditional8;
-                        -- 	if ((32 + num4 < 0)) {
-                        -- 		conditional8 = (fractionBits >> -(32 - num4));
-                        -- 	} else {
-                        -- 		conditional8 = (fractionBits << 32 + num4);
-                        -- 	}
-                        -- 	fractionBits = (conditional8);
-                        -- 	if (fractionBits >= 2147483648u) {
-                        -- 		uint conditional9;
-                        -- 		if ((fractionBits != 2147483648u)) {
-                        -- 			conditional9 = 1;
-                        -- 		} else {
-                        -- 			conditional9 = ((uint)((long)(num) & 1L));
-                        -- 		}
-                        -- 		num = num + (conditional9);
-                        -- 	}
-                        -- }
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.23\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\ < to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_25\.
-
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.23\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_25\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.86325
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_23\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional7 = (fractionBits << num4);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional7 = (fractionBits << num4);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.20\ := shift_left(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\, to_integer(unsigned(SmartResize(unsigned(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\), 5))));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional7\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.20\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_23\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4389
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_24\ => 
-                        -- False branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional7 = (fractionBits >> -num4);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional7 = (fractionBits >> -num4);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.1\ := -\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.21\ := shift_right(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\, to_integer(unsigned(SmartResize(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.1\, 5) and "11111")));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional7\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.21\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_21\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_24\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.97215
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_25\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional10;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional10 = num;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional10\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional10;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional10\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	uint conditional8;
-                        -- 	if ((32 + num4 < 0)) {
-                        -- 		conditional8 = (fractionBits >> -(32 - num4));
-                        -- 	} else {
-                        -- 		conditional8 = (fractionBits << 32 + num4);
-                        -- 	}
-                        -- 	fractionBits = (conditional8);
-                        -- 	if (fractionBits >= 2147483648u) {
-                        -- 		uint conditional9;
-                        -- 		if ((fractionBits != 2147483648u)) {
-                        -- 			conditional9 = 1;
-                        -- 		} else {
-                        -- 			conditional9 = ((uint)((long)(num) & 1L));
-                        -- 		}
-                        -- 		num = num + (conditional9);
-                        -- 	}
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional8;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((32 + num4 < 0)) {
-                        -- 	conditional8 = (fractionBits >> -(32 - num4));
-                        -- } else {
-                        -- 	conditional8 = (fractionBits << 32 + num4);
-                        -- }
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.24\ := to_signed(32, 32) + \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.25\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.24\ < to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_28\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_29\.
-                        --     * The false branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_30\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_30\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\.
-
-                        if ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.25\)) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_28\;
-                        else 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_30\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.86325
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- fractionBits = (conditional8);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional8\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (fractionBits >= 2147483648u) {
-                        -- 	uint conditional9;
-                        -- 	if ((fractionBits != 2147483648u)) {
-                        -- 		conditional9 = 1;
-                        -- 	} else {
-                        -- 		conditional9 = ((uint)((long)(num) & 1L));
-                        -- 	}
-                        -- 	num = num + (conditional9);
-                        -- }
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.30\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\ >= "10000000000000000000000000000000";
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\.
-
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.30\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4818
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_28\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional8 = (fractionBits >> -(32 - num4));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional8 = (fractionBits >> -(32 - num4));
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.26\ := to_signed(32, 32) - \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.2\ := -(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.26\);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_29\;
-                        -- Clock cycles needed to complete this state (approximation): 0.6933
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_29\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.27\ := shift_right(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\, to_integer(unsigned(SmartResize(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.unaryOperationResult.2\, 5) and "11111")));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional8\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.27\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_29\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.63525
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_30\ => 
-                        -- False branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional8 = (fractionBits << 32 + num4);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional8 = (fractionBits << 32 + num4);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.28\ := to_signed(32, 32) + \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num4\;
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.29\ := shift_left(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\, to_integer(unsigned(SmartResize(\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.28\, 5))));
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional8\ := (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.29\);
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_26\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_30\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.837
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\.
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_22\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_25\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	uint conditional9;
-                        -- 	if ((fractionBits != 2147483648u)) {
-                        -- 		conditional9 = 1;
-                        -- 	} else {
-                        -- 		conditional9 = ((uint)((long)(num) & 1L));
-                        -- 	}
-                        -- 	num = num + (conditional9);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional9;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((fractionBits != 2147483648u)) {
-                        -- 	conditional9 = 1;
-                        -- } else {
-                        -- 	conditional9 = ((uint)((long)(num) & 1L));
-                        -- }
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.31\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits\ /= "10000000000000000000000000000000";
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_34\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_34\.
-                        --     * The false branch starts in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_35\ and ends in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_35\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\.
-
-                        if ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.31\)) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_34\;
-                        else 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_35\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.33405
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\ => 
-                        -- State after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = num + (conditional9);
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.33\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ + (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional9\);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.33\;
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_27\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_31\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3981
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_34\ => 
-                        -- True branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional9 = 1;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional9 = 1;
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional9\ := unsigned(to_signed(1, 32));
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_34\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_35\ => 
-                        -- False branch of the if-else started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional9 = ((uint)((long)(num) & 1L));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional9 = ((uint)((long)(num) & 1L));
-                        -- 
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.32\ := SmartResize(unsigned(signed(SmartResize((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.num\), 64)) and to_signed(1, 64)), 32);
-                        \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.conditional9\ := ((\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.binaryOperationResult.32\));
-                        -- Going to the state after the if-else which was started in state \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_32\.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ = \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_35\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State\ := \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._State_33\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.2229
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0 state machine end
-
-
-    -- System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0 state machine start
-    \Posit32::GetRegimeKValue().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::GetRegimeKValue().0._State\: \Posit32::GetRegimeKValue().0._States\ := \Posit32::GetRegimeKValue().0._State_0\;
-        Variable \Posit32::GetRegimeKValue().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::GetRegimeKValue().0.num\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetRegimeKValue().0.conditional11\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetRegimeKValue().0.return.0\: boolean := false;
-        Variable \Posit32::GetRegimeKValue().0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetRegimeKValue().0.b\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::GetRegimeKValue().0.return.2\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::GetRegimeKValue().0.conditional12\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Posit32::GetRegimeKValue().0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
-        Variable \Posit32::GetRegimeKValue().0.binaryOperationResult.1\: boolean := false;
-        Variable \Posit32::GetRegimeKValue().0.unaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::GetRegimeKValue().0.binaryOperationResult.2\: signed(7 downto 0) := to_signed(0, 8);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::GetRegimeKValue().0._Finished\ <= false;
-                \Posit32::GetRegimeKValue().0.return\ <= to_signed(0, 8);
-                \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\ <= false;
-                \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= to_unsigned(0, 8);
-                \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_0\;
-                \Posit32::GetRegimeKValue().0.num\ := to_unsigned(0, 32);
-                \Posit32::GetRegimeKValue().0.conditional11\ := to_unsigned(0, 32);
-                \Posit32::GetRegimeKValue().0.return.0\ := false;
-                \Posit32::GetRegimeKValue().0.return.1\ := to_unsigned(0, 32);
-                \Posit32::GetRegimeKValue().0.b\ := to_unsigned(0, 8);
-                \Posit32::GetRegimeKValue().0.return.2\ := to_unsigned(0, 8);
-                \Posit32::GetRegimeKValue().0.conditional12\ := to_signed(0, 8);
-                \Posit32::GetRegimeKValue().0.binaryOperationResult.0\ := to_signed(0, 64);
-                \Posit32::GetRegimeKValue().0.binaryOperationResult.1\ := false;
-                \Posit32::GetRegimeKValue().0.unaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::GetRegimeKValue().0.binaryOperationResult.2\ := to_signed(0, 8);
-            else 
-                case \Posit32::GetRegimeKValue().0._State\ is 
-                    when \Posit32::GetRegimeKValue().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::GetRegimeKValue().0._Started\ = true) then 
-                            \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::GetRegimeKValue().0._Started\ = true) then 
-                            \Posit32::GetRegimeKValue().0._Finished\ <= true;
-                        else 
-                            \Posit32::GetRegimeKValue().0._Finished\ <= false;
-                            \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_2\ => 
-                        \Posit32::GetRegimeKValue().0.this\ := \Posit32::GetRegimeKValue().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional11;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (Lombiq.Arithmetics.Posit32.IsPositive (@this)) {
-                        -- 	conditional11 = @this.PositBits;
-                        -- } else {
-                        -- 	conditional11 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        \Posit32::GetRegimeKValue().0.Posit32::IsPositive().this.parameter.Out.0\ <= \Posit32::GetRegimeKValue().0.this\;
-                        \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\ <= true;
-                        \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        if (\Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\ = \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Finished.0\) then 
-                            \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\ <= false;
-                            \Posit32::GetRegimeKValue().0.return.0\ := \Posit32::GetRegimeKValue().0.Posit32::IsPositive().return.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::GetRegimeKValue().0._State_5\ and ends in state \Posit32::GetRegimeKValue().0._State_5\.
-                            --     * The false branch starts in state \Posit32::GetRegimeKValue().0._State_6\ and ends in state \Posit32::GetRegimeKValue().0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::GetRegimeKValue().0._State_4\.
-
-                            if (\Posit32::GetRegimeKValue().0.return.0\) then 
-                                \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_5\;
-                            else 
-                                \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_6\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_4\ => 
-                        -- State after the if-else which was started in state \Posit32::GetRegimeKValue().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (conditional11);
-                        -- 
-                        \Posit32::GetRegimeKValue().0.num\ := (\Posit32::GetRegimeKValue().0.conditional11\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte b;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- b = Posit32.LengthOfRunOfBits (num, 31);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= \Posit32::GetRegimeKValue().0.num\;
-                        \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= SmartResize(unsigned(to_signed(31, 32)), 8);
-                        \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= true;
-                        \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_8\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_5\ => 
-                        -- True branch of the if-else started in state \Posit32::GetRegimeKValue().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional11 = @this.PositBits;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional11 = @this.PositBits;
-                        -- 
-                        \Posit32::GetRegimeKValue().0.conditional11\ := \Posit32::GetRegimeKValue().0.this\.\PositBits\;
-                        -- Going to the state after the if-else which was started in state \Posit32::GetRegimeKValue().0._State_3\.
-                        if (\Posit32::GetRegimeKValue().0._State\ = \Posit32::GetRegimeKValue().0._State_5\) then 
-                            \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_6\ => 
-                        -- False branch of the if-else started in state \Posit32::GetRegimeKValue().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional11 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional11 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::GetRegimeKValue().0.this\.\PositBits\;
-                        \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= true;
-                        \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_7\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_7\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        if (\Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
-                            \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                            \Posit32::GetRegimeKValue().0.return.1\ := \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::GetRegimeKValue().0.conditional11\ := \Posit32::GetRegimeKValue().0.return.1\;
-                            -- Going to the state after the if-else which was started in state \Posit32::GetRegimeKValue().0._State_3\.
-                            if (\Posit32::GetRegimeKValue().0._State\ = \Posit32::GetRegimeKValue().0._State_7\) then 
-                                \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_4\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_8\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        if (\Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\) then 
-                            \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                            \Posit32::GetRegimeKValue().0.return.2\ := \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\;
-                            \Posit32::GetRegimeKValue().0.b\ := \Posit32::GetRegimeKValue().0.return.2\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- sbyte conditional12;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- if ((((long)(num) & 1073741824L) == 0L)) {
-                            -- 	conditional12 = ((sbyte)(-(int)(b)));
-                            -- } else {
-                            -- 	conditional12 = ((sbyte)((int)(b) - 1));
-                            -- }
-                            -- 
-                            \Posit32::GetRegimeKValue().0.binaryOperationResult.0\ := signed(SmartResize((\Posit32::GetRegimeKValue().0.num\), 64)) and to_signed(1073741824, 64);
-                            \Posit32::GetRegimeKValue().0.binaryOperationResult.1\ := (\Posit32::GetRegimeKValue().0.binaryOperationResult.0\) = to_signed(0, 64);
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::GetRegimeKValue().0._State_10\ and ends in state \Posit32::GetRegimeKValue().0._State_10\.
-                            --     * The false branch starts in state \Posit32::GetRegimeKValue().0._State_11\ and ends in state \Posit32::GetRegimeKValue().0._State_11\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::GetRegimeKValue().0._State_9\.
-
-                            if ((\Posit32::GetRegimeKValue().0.binaryOperationResult.1\)) then 
-                                \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_10\;
-                            else 
-                                \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_11\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.66
-                    when \Posit32::GetRegimeKValue().0._State_9\ => 
-                        -- State after the if-else which was started in state \Posit32::GetRegimeKValue().0._State_8\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional12;
-                        -- 
-                        \Posit32::GetRegimeKValue().0.return\ <= \Posit32::GetRegimeKValue().0.conditional12\;
-                        \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetRegimeKValue().0._State_10\ => 
-                        -- True branch of the if-else started in state \Posit32::GetRegimeKValue().0._State_8\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional12 = ((sbyte)(-(int)(b)));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional12 = ((sbyte)(-(int)(b)));
-                        -- 
-                        \Posit32::GetRegimeKValue().0.unaryOperationResult.0\ := -signed(SmartResize((\Posit32::GetRegimeKValue().0.b\), 32));
-                        \Posit32::GetRegimeKValue().0.conditional12\ := (SmartResize((\Posit32::GetRegimeKValue().0.unaryOperationResult.0\), 8));
-                        -- Going to the state after the if-else which was started in state \Posit32::GetRegimeKValue().0._State_8\.
-                        if (\Posit32::GetRegimeKValue().0._State\ = \Posit32::GetRegimeKValue().0._State_10\) then 
-                            \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_9\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3369
-                    when \Posit32::GetRegimeKValue().0._State_11\ => 
-                        -- False branch of the if-else started in state \Posit32::GetRegimeKValue().0._State_8\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional12 = ((sbyte)((int)(b) - 1));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional12 = ((sbyte)((int)(b) - 1));
-                        -- 
-                        \Posit32::GetRegimeKValue().0.binaryOperationResult.2\ := SmartResize(signed(SmartResize((\Posit32::GetRegimeKValue().0.b\), 32)) - to_signed(1, 32), 8);
-                        \Posit32::GetRegimeKValue().0.conditional12\ := ((\Posit32::GetRegimeKValue().0.binaryOperationResult.2\));
-                        -- Going to the state after the if-else which was started in state \Posit32::GetRegimeKValue().0._State_8\.
-                        if (\Posit32::GetRegimeKValue().0._State\ = \Posit32::GetRegimeKValue().0._State_11\) then 
-                            \Posit32::GetRegimeKValue().0._State\ := \Posit32::GetRegimeKValue().0._State_9\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3564
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0 state machine end
-
-
-    -- System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor().0 state machine start
-    \Posit32::CalculateScaleFactor().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::CalculateScaleFactor().0._State\: \Posit32::CalculateScaleFactor().0._States\ := \Posit32::CalculateScaleFactor().0._State_0\;
-        Variable \Posit32::CalculateScaleFactor().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::CalculateScaleFactor().0.regimeKValue\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Posit32::CalculateScaleFactor().0.return.0\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Posit32::CalculateScaleFactor().0.conditional13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::CalculateScaleFactor().0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32::CalculateScaleFactor().0.binaryOperationResult.1\: signed(63 downto 0) := to_signed(0, 64);
-        Variable \Posit32::CalculateScaleFactor().0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::CalculateScaleFactor().0.binaryOperationResult.2\: signed(15 downto 0) := to_signed(0, 16);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::CalculateScaleFactor().0._Finished\ <= false;
-                \Posit32::CalculateScaleFactor().0.return\ <= to_signed(0, 16);
-                \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Started.0\ <= false;
-                \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Started.0\ <= false;
-                \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_0\;
-                \Posit32::CalculateScaleFactor().0.regimeKValue\ := to_signed(0, 8);
-                \Posit32::CalculateScaleFactor().0.return.0\ := to_signed(0, 8);
-                \Posit32::CalculateScaleFactor().0.conditional13\ := to_signed(0, 32);
-                \Posit32::CalculateScaleFactor().0.binaryOperationResult.0\ := false;
-                \Posit32::CalculateScaleFactor().0.binaryOperationResult.1\ := to_signed(0, 64);
-                \Posit32::CalculateScaleFactor().0.return.1\ := to_unsigned(0, 32);
-                \Posit32::CalculateScaleFactor().0.binaryOperationResult.2\ := to_signed(0, 16);
-            else 
-                case \Posit32::CalculateScaleFactor().0._State\ is 
-                    when \Posit32::CalculateScaleFactor().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::CalculateScaleFactor().0._Started\ = true) then 
-                            \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::CalculateScaleFactor().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::CalculateScaleFactor().0._Started\ = true) then 
-                            \Posit32::CalculateScaleFactor().0._Finished\ <= true;
-                        else 
-                            \Posit32::CalculateScaleFactor().0._Finished\ <= false;
-                            \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::CalculateScaleFactor().0._State_2\ => 
-                        \Posit32::CalculateScaleFactor().0.this\ := \Posit32::CalculateScaleFactor().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- sbyte regimeKValue;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- regimeKValue = Lombiq.Arithmetics.Posit32.GetRegimeKValue (@this);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue()
-                        \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue().this.parameter.Out.0\ <= \Posit32::CalculateScaleFactor().0.this\;
-                        \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Started.0\ <= true;
-                        \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::CalculateScaleFactor().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue()
-                        if (\Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Started.0\ = \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Finished.0\) then 
-                            \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Started.0\ <= false;
-                            \Posit32::CalculateScaleFactor().0.return.0\ := \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue().return.0\;
-                            \Posit32::CalculateScaleFactor().0.regimeKValue\ := \Posit32::CalculateScaleFactor().0.return.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- int conditional13;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (((int)(regimeKValue) != -31)) {
-                            -- 	conditional13 = ((short)((long)((int)(regimeKValue) * 4) + (long)(Lombiq.Arithmetics.Posit32.GetExponentValue (@this))));
-                            -- } else {
-                            -- 	conditional13 = 0;
-                            -- }
-                            -- 
-                            \Posit32::CalculateScaleFactor().0.binaryOperationResult.0\ := SmartResize((\Posit32::CalculateScaleFactor().0.regimeKValue\), 32) /= to_signed(-31, 32);
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::CalculateScaleFactor().0._State_5\ and ends in state \Posit32::CalculateScaleFactor().0._State_6\.
-                            --     * The false branch starts in state \Posit32::CalculateScaleFactor().0._State_7\ and ends in state \Posit32::CalculateScaleFactor().0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::CalculateScaleFactor().0._State_4\.
-
-                            if ((\Posit32::CalculateScaleFactor().0.binaryOperationResult.0\)) then 
-                                \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_5\;
-                            else 
-                                \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_7\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.33405
-                    when \Posit32::CalculateScaleFactor().0._State_4\ => 
-                        -- State after the if-else which was started in state \Posit32::CalculateScaleFactor().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return (short)(conditional13);
-                        -- 
-                        \Posit32::CalculateScaleFactor().0.return\ <= SmartResize((\Posit32::CalculateScaleFactor().0.conditional13\), 16);
-                        \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::CalculateScaleFactor().0._State_5\ => 
-                        -- True branch of the if-else started in state \Posit32::CalculateScaleFactor().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional13 = ((short)((long)((int)(regimeKValue) * 4) + (long)(Lombiq.Arithmetics.Posit32.GetExponentValue (@this))));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional13 = ((short)((long)((int)(regimeKValue) * 4) + (long)(Lombiq.Arithmetics.Posit32.GetExponentValue (@this))));
-                        -- 
-                        \Posit32::CalculateScaleFactor().0.binaryOperationResult.1\ := SmartResize(SmartResize((\Posit32::CalculateScaleFactor().0.regimeKValue\), 32) * to_signed(4, 32), 64);
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue()
-                        \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue().this.parameter.Out.0\ <= \Posit32::CalculateScaleFactor().0.this\;
-                        \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Started.0\ <= true;
-                        \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_6\;
-                        -- Clock cycles needed to complete this state (approximation): 0.14535
-                    when \Posit32::CalculateScaleFactor().0._State_6\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue()
-                        if (\Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Started.0\ = \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Finished.0\) then 
-                            \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Started.0\ <= false;
-                            \Posit32::CalculateScaleFactor().0.return.1\ := \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue().return.0\;
-                            \Posit32::CalculateScaleFactor().0.binaryOperationResult.2\ := SmartResize((\Posit32::CalculateScaleFactor().0.binaryOperationResult.1\) + signed(SmartResize((\Posit32::CalculateScaleFactor().0.return.1\), 64)), 16);
-                            \Posit32::CalculateScaleFactor().0.conditional13\ := SmartResize(((\Posit32::CalculateScaleFactor().0.binaryOperationResult.2\)), 32);
-                            -- Going to the state after the if-else which was started in state \Posit32::CalculateScaleFactor().0._State_3\.
-                            if (\Posit32::CalculateScaleFactor().0._State\ = \Posit32::CalculateScaleFactor().0._State_6\) then 
-                                \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_4\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.49995
-                    when \Posit32::CalculateScaleFactor().0._State_7\ => 
-                        -- False branch of the if-else started in state \Posit32::CalculateScaleFactor().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional13 = 0;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional13 = 0;
-                        -- 
-                        \Posit32::CalculateScaleFactor().0.conditional13\ := to_signed(0, 32);
-                        -- Going to the state after the if-else which was started in state \Posit32::CalculateScaleFactor().0._State_3\.
-                        if (\Posit32::CalculateScaleFactor().0._State\ = \Posit32::CalculateScaleFactor().0._State_7\) then 
-                            \Posit32::CalculateScaleFactor().0._State\ := \Posit32::CalculateScaleFactor().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor().0 state machine end
-
-
-    -- System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0 state machine start
-    \Posit32::ExponentSize().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::ExponentSize().0._State\: \Posit32::ExponentSize().0._States\ := \Posit32::ExponentSize().0._State_0\;
-        Variable \Posit32::ExponentSize().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::ExponentSize().0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::ExponentSize().0.conditional14\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::ExponentSize().0.return.0\: boolean := false;
-        Variable \Posit32::ExponentSize().0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::ExponentSize().0.b\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::ExponentSize().0.return.2\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::ExponentSize().0.result\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.1\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.3\: boolean := false;
-        Variable \Posit32::ExponentSize().0.conditional15\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.4\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.6\: boolean := false;
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::ExponentSize().0.binaryOperationResult.8\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::ExponentSize().0._Finished\ <= false;
-                \Posit32::ExponentSize().0.return\ <= to_unsigned(0, 8);
-                \Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\ <= false;
-                \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= to_unsigned(0, 8);
-                \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_0\;
-                \Posit32::ExponentSize().0.bits\ := to_unsigned(0, 32);
-                \Posit32::ExponentSize().0.conditional14\ := to_unsigned(0, 32);
-                \Posit32::ExponentSize().0.return.0\ := false;
-                \Posit32::ExponentSize().0.return.1\ := to_unsigned(0, 32);
-                \Posit32::ExponentSize().0.b\ := to_unsigned(0, 8);
-                \Posit32::ExponentSize().0.return.2\ := to_unsigned(0, 8);
-                \Posit32::ExponentSize().0.result\ := to_unsigned(0, 8);
-                \Posit32::ExponentSize().0.binaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::ExponentSize().0.binaryOperationResult.1\ := to_unsigned(0, 8);
-                \Posit32::ExponentSize().0.binaryOperationResult.2\ := to_signed(0, 32);
-                \Posit32::ExponentSize().0.binaryOperationResult.3\ := false;
-                \Posit32::ExponentSize().0.conditional15\ := to_signed(0, 32);
-                \Posit32::ExponentSize().0.binaryOperationResult.4\ := to_signed(0, 32);
-                \Posit32::ExponentSize().0.binaryOperationResult.5\ := to_signed(0, 32);
-                \Posit32::ExponentSize().0.binaryOperationResult.6\ := false;
-                \Posit32::ExponentSize().0.binaryOperationResult.7\ := to_signed(0, 32);
-                \Posit32::ExponentSize().0.binaryOperationResult.8\ := to_unsigned(0, 8);
-            else 
-                case \Posit32::ExponentSize().0._State\ is 
-                    when \Posit32::ExponentSize().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::ExponentSize().0._Started\ = true) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::ExponentSize().0._Started\ = true) then 
-                            \Posit32::ExponentSize().0._Finished\ <= true;
-                        else 
-                            \Posit32::ExponentSize().0._Finished\ <= false;
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_2\ => 
-                        \Posit32::ExponentSize().0.this\ := \Posit32::ExponentSize().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint bits;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional14;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (Lombiq.Arithmetics.Posit32.IsPositive (@this)) {
-                        -- 	conditional14 = @this.PositBits;
-                        -- } else {
-                        -- 	conditional14 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        \Posit32::ExponentSize().0.Posit32::IsPositive().this.parameter.Out.0\ <= \Posit32::ExponentSize().0.this\;
-                        \Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\ <= true;
-                        \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        if (\Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\ = \Posit32::ExponentSize().0.Posit32::IsPositive()._Finished.0\) then 
-                            \Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\ <= false;
-                            \Posit32::ExponentSize().0.return.0\ := \Posit32::ExponentSize().0.Posit32::IsPositive().return.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::ExponentSize().0._State_5\ and ends in state \Posit32::ExponentSize().0._State_5\.
-                            --     * The false branch starts in state \Posit32::ExponentSize().0._State_6\ and ends in state \Posit32::ExponentSize().0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::ExponentSize().0._State_4\.
-
-                            if (\Posit32::ExponentSize().0.return.0\) then 
-                                \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_5\;
-                            else 
-                                \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_6\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_4\ => 
-                        -- State after the if-else which was started in state \Posit32::ExponentSize().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- bits = (conditional14);
-                        -- 
-                        \Posit32::ExponentSize().0.bits\ := (\Posit32::ExponentSize().0.conditional14\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte b;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- b = Posit32.LengthOfRunOfBits (bits, 31);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= \Posit32::ExponentSize().0.bits\;
-                        \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= SmartResize(unsigned(to_signed(31, 32)), 8);
-                        \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= true;
-                        \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_8\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_5\ => 
-                        -- True branch of the if-else started in state \Posit32::ExponentSize().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional14 = @this.PositBits;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional14 = @this.PositBits;
-                        -- 
-                        \Posit32::ExponentSize().0.conditional14\ := \Posit32::ExponentSize().0.this\.\PositBits\;
-                        -- Going to the state after the if-else which was started in state \Posit32::ExponentSize().0._State_3\.
-                        if (\Posit32::ExponentSize().0._State\ = \Posit32::ExponentSize().0._State_5\) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_6\ => 
-                        -- False branch of the if-else started in state \Posit32::ExponentSize().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional14 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional14 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::ExponentSize().0.this\.\PositBits\;
-                        \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= true;
-                        \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_7\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_7\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        if (\Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
-                            \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                            \Posit32::ExponentSize().0.return.1\ := \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::ExponentSize().0.conditional14\ := \Posit32::ExponentSize().0.return.1\;
-                            -- Going to the state after the if-else which was started in state \Posit32::ExponentSize().0._State_3\.
-                            if (\Posit32::ExponentSize().0._State\ = \Posit32::ExponentSize().0._State_7\) then 
-                                \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_4\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_8\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        if (\Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\) then 
-                            \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                            \Posit32::ExponentSize().0.return.2\ := \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\;
-                            \Posit32::ExponentSize().0.b\ := \Posit32::ExponentSize().0.return.2\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- byte result;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- result = (byte)(32 - (int)(b) - 1);
-                            -- 
-                            \Posit32::ExponentSize().0.binaryOperationResult.0\ := to_signed(32, 32) - signed(SmartResize((\Posit32::ExponentSize().0.b\), 32));
-                            \Posit32::ExponentSize().0.binaryOperationResult.1\ := SmartResize(unsigned(\Posit32::ExponentSize().0.binaryOperationResult.0\ - to_signed(1, 32)), 8);
-                            \Posit32::ExponentSize().0.result\ := (\Posit32::ExponentSize().0.binaryOperationResult.1\);
-                            -- The following section was transformed from the .NET statement below:
-                            -- if ((int)(b) + 2 <= 32) {
-                            -- 	int conditional15;
-                            -- 	if ((32 - ((int)(b) + 2) > 2)) {
-                            -- 		conditional15 = 2;
-                            -- 	} else {
-                            -- 		conditional15 = ((byte)(32 - ((int)(b) + 2)));
-                            -- 	}
-                            -- 	result = (byte)(conditional15);
-                            -- }
-                            -- 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_9\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7128
-                    when \Posit32::ExponentSize().0._State_9\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::ExponentSize().0.binaryOperationResult.2\ := signed(SmartResize((\Posit32::ExponentSize().0.b\), 32)) + to_signed(2, 32);
-                        \Posit32::ExponentSize().0.binaryOperationResult.3\ := \Posit32::ExponentSize().0.binaryOperationResult.2\ <= to_signed(32, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::ExponentSize().0._State_11\ and ends in state \Posit32::ExponentSize().0._State_13\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::ExponentSize().0._State_10\.
-
-                        if (\Posit32::ExponentSize().0.binaryOperationResult.3\) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_11\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.93435
-                    when \Posit32::ExponentSize().0._State_10\ => 
-                        -- State after the if-else which was started in state \Posit32::ExponentSize().0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return result;
-                        -- 
-                        \Posit32::ExponentSize().0.return\ <= \Posit32::ExponentSize().0.result\;
-                        \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_11\ => 
-                        -- True branch of the if-else started in state \Posit32::ExponentSize().0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	int conditional15;
-                        -- 	if ((32 - ((int)(b) + 2) > 2)) {
-                        -- 		conditional15 = 2;
-                        -- 	} else {
-                        -- 		conditional15 = ((byte)(32 - ((int)(b) + 2)));
-                        -- 	}
-                        -- 	result = (byte)(conditional15);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional15;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((32 - ((int)(b) + 2) > 2)) {
-                        -- 	conditional15 = 2;
-                        -- } else {
-                        -- 	conditional15 = ((byte)(32 - ((int)(b) + 2)));
-                        -- }
-                        -- 
-                        \Posit32::ExponentSize().0.binaryOperationResult.4\ := signed(SmartResize((\Posit32::ExponentSize().0.b\), 32)) + to_signed(2, 32);
-                        \Posit32::ExponentSize().0.binaryOperationResult.5\ := to_signed(32, 32) - (\Posit32::ExponentSize().0.binaryOperationResult.4\);
-                        \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_12\;
-                        -- Clock cycles needed to complete this state (approximation): 0.7545
-                    when \Posit32::ExponentSize().0._State_12\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::ExponentSize().0.binaryOperationResult.6\ := \Posit32::ExponentSize().0.binaryOperationResult.5\ > to_signed(2, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::ExponentSize().0._State_14\ and ends in state \Posit32::ExponentSize().0._State_14\.
-                        --     * The false branch starts in state \Posit32::ExponentSize().0._State_15\ and ends in state \Posit32::ExponentSize().0._State_15\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::ExponentSize().0._State_13\.
-
-                        if ((\Posit32::ExponentSize().0.binaryOperationResult.6\)) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_14\;
-                        else 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_15\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.50535
-                    when \Posit32::ExponentSize().0._State_13\ => 
-                        -- State after the if-else which was started in state \Posit32::ExponentSize().0._State_12\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- result = (byte)(conditional15);
-                        -- 
-                        \Posit32::ExponentSize().0.result\ := SmartResize(unsigned((\Posit32::ExponentSize().0.conditional15\)), 8);
-                        -- Going to the state after the if-else which was started in state \Posit32::ExponentSize().0._State_9\.
-                        if (\Posit32::ExponentSize().0._State\ = \Posit32::ExponentSize().0._State_13\) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_14\ => 
-                        -- True branch of the if-else started in state \Posit32::ExponentSize().0._State_12\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional15 = 2;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional15 = 2;
-                        -- 
-                        \Posit32::ExponentSize().0.conditional15\ := to_signed(2, 32);
-                        -- Going to the state after the if-else which was started in state \Posit32::ExponentSize().0._State_12\.
-                        if (\Posit32::ExponentSize().0._State\ = \Posit32::ExponentSize().0._State_14\) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_13\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::ExponentSize().0._State_15\ => 
-                        -- False branch of the if-else started in state \Posit32::ExponentSize().0._State_12\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional15 = ((byte)(32 - ((int)(b) + 2)));
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional15 = ((byte)(32 - ((int)(b) + 2)));
-                        -- 
-                        \Posit32::ExponentSize().0.binaryOperationResult.7\ := signed(SmartResize((\Posit32::ExponentSize().0.b\), 32)) + to_signed(2, 32);
-                        \Posit32::ExponentSize().0.binaryOperationResult.8\ := SmartResize(unsigned(to_signed(32, 32) - (\Posit32::ExponentSize().0.binaryOperationResult.7\)), 8);
-                        \Posit32::ExponentSize().0.conditional15\ := signed(SmartResize(((\Posit32::ExponentSize().0.binaryOperationResult.8\)), 32));
-                        -- Going to the state after the if-else which was started in state \Posit32::ExponentSize().0._State_12\.
-                        if (\Posit32::ExponentSize().0._State\ = \Posit32::ExponentSize().0._State_15\) then 
-                            \Posit32::ExponentSize().0._State\ := \Posit32::ExponentSize().0._State_13\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7545
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0 state machine start
-    \Posit32::GetExponentValue().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::GetExponentValue().0._State\: \Posit32::GetExponentValue().0._States\ := \Posit32::GetExponentValue().0._State_0\;
-        Variable \Posit32::GetExponentValue().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::GetExponentValue().0.num\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.conditional16\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.return.0\: boolean := false;
-        Variable \Posit32::GetExponentValue().0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.b\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::GetExponentValue().0.return.2\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::GetExponentValue().0.return.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.binaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::GetExponentValue().0.binaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.conditional17\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetExponentValue().0.binaryOperationResult.4\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::GetExponentValue().0._Finished\ <= false;
-                \Posit32::GetExponentValue().0.return\ <= to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\ <= false;
-                \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Started.0\ <= false;
-                \Posit32::GetExponentValue().0.Posit32::FractionSize()._Started.0\ <= false;
-                \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_0\;
-                \Posit32::GetExponentValue().0.num\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.conditional16\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.return.0\ := false;
-                \Posit32::GetExponentValue().0.return.1\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.b\ := to_unsigned(0, 8);
-                \Posit32::GetExponentValue().0.return.2\ := to_unsigned(0, 8);
-                \Posit32::GetExponentValue().0.return.3\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.binaryOperationResult.0\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.binaryOperationResult.1\ := to_signed(0, 32);
-                \Posit32::GetExponentValue().0.binaryOperationResult.2\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.conditional17\ := to_unsigned(0, 32);
-                \Posit32::GetExponentValue().0.binaryOperationResult.4\ := false;
-            else 
-                case \Posit32::GetExponentValue().0._State\ is 
-                    when \Posit32::GetExponentValue().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::GetExponentValue().0._Started\ = true) then 
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::GetExponentValue().0._Started\ = true) then 
-                            \Posit32::GetExponentValue().0._Finished\ <= true;
-                        else 
-                            \Posit32::GetExponentValue().0._Finished\ <= false;
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_2\ => 
-                        \Posit32::GetExponentValue().0.this\ := \Posit32::GetExponentValue().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional16;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (Lombiq.Arithmetics.Posit32.IsPositive (@this)) {
-                        -- 	conditional16 = @this.PositBits;
-                        -- } else {
-                        -- 	conditional16 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        \Posit32::GetExponentValue().0.Posit32::IsPositive().this.parameter.Out.0\ <= \Posit32::GetExponentValue().0.this\;
-                        \Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\ <= true;
-                        \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        if (\Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\ = \Posit32::GetExponentValue().0.Posit32::IsPositive()._Finished.0\) then 
-                            \Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\ <= false;
-                            \Posit32::GetExponentValue().0.return.0\ := \Posit32::GetExponentValue().0.Posit32::IsPositive().return.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::GetExponentValue().0._State_5\ and ends in state \Posit32::GetExponentValue().0._State_5\.
-                            --     * The false branch starts in state \Posit32::GetExponentValue().0._State_6\ and ends in state \Posit32::GetExponentValue().0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::GetExponentValue().0._State_4\.
-
-                            if (\Posit32::GetExponentValue().0.return.0\) then 
-                                \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_5\;
-                            else 
-                                \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_6\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_4\ => 
-                        -- State after the if-else which was started in state \Posit32::GetExponentValue().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (conditional16);
-                        -- 
-                        \Posit32::GetExponentValue().0.num\ := (\Posit32::GetExponentValue().0.conditional16\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte b;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- b = Lombiq.Arithmetics.Posit32.ExponentSize (@this);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::ExponentSize()
-                        \Posit32::GetExponentValue().0.Posit32::ExponentSize().this.parameter.Out.0\ <= \Posit32::GetExponentValue().0.this\;
-                        \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Started.0\ <= true;
-                        \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_8\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_5\ => 
-                        -- True branch of the if-else started in state \Posit32::GetExponentValue().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional16 = @this.PositBits;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional16 = @this.PositBits;
-                        -- 
-                        \Posit32::GetExponentValue().0.conditional16\ := \Posit32::GetExponentValue().0.this\.\PositBits\;
-                        -- Going to the state after the if-else which was started in state \Posit32::GetExponentValue().0._State_3\.
-                        if (\Posit32::GetExponentValue().0._State\ = \Posit32::GetExponentValue().0._State_5\) then 
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_6\ => 
-                        -- False branch of the if-else started in state \Posit32::GetExponentValue().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional16 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional16 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::GetExponentValue().0.this\.\PositBits\;
-                        \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= true;
-                        \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_7\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_7\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        if (\Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
-                            \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                            \Posit32::GetExponentValue().0.return.1\ := \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::GetExponentValue().0.conditional16\ := \Posit32::GetExponentValue().0.return.1\;
-                            -- Going to the state after the if-else which was started in state \Posit32::GetExponentValue().0._State_3\.
-                            if (\Posit32::GetExponentValue().0._State\ = \Posit32::GetExponentValue().0._State_7\) then 
-                                \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_4\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_8\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::ExponentSize()
-                        if (\Posit32::GetExponentValue().0.Posit32::ExponentSize()._Started.0\ = \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Finished.0\) then 
-                            \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Started.0\ <= false;
-                            \Posit32::GetExponentValue().0.return.2\ := \Posit32::GetExponentValue().0.Posit32::ExponentSize().return.0\;
-                            \Posit32::GetExponentValue().0.b\ := \Posit32::GetExponentValue().0.return.2\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- num = num >> (int)Lombiq.Arithmetics.Posit32.FractionSize (@this) << 32 - (int)(b) >> 30;
-                            -- 
-                            -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize()
-                            \Posit32::GetExponentValue().0.Posit32::FractionSize().this.parameter.Out.0\ <= \Posit32::GetExponentValue().0.this\;
-                            \Posit32::GetExponentValue().0.Posit32::FractionSize()._Started.0\ <= true;
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_9\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_9\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize()
-                        if (\Posit32::GetExponentValue().0.Posit32::FractionSize()._Started.0\ = \Posit32::GetExponentValue().0.Posit32::FractionSize()._Finished.0\) then 
-                            \Posit32::GetExponentValue().0.Posit32::FractionSize()._Started.0\ <= false;
-                            \Posit32::GetExponentValue().0.return.3\ := \Posit32::GetExponentValue().0.Posit32::FractionSize().return.0\;
-                            \Posit32::GetExponentValue().0.binaryOperationResult.0\ := shift_right(\Posit32::GetExponentValue().0.num\, to_integer(unsigned(SmartResize(signed(\Posit32::GetExponentValue().0.return.3\), 5) and "11111")));
-                            \Posit32::GetExponentValue().0.binaryOperationResult.1\ := to_signed(32, 32) - signed(SmartResize((\Posit32::GetExponentValue().0.b\), 32));
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.99165
-                    when \Posit32::GetExponentValue().0._State_10\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::GetExponentValue().0.binaryOperationResult.2\ := shift_left(\Posit32::GetExponentValue().0.binaryOperationResult.0\, to_integer(unsigned(SmartResize(\Posit32::GetExponentValue().0.binaryOperationResult.1\, 5))));
-                        \Posit32::GetExponentValue().0.binaryOperationResult.3\ := shift_right(\Posit32::GetExponentValue().0.binaryOperationResult.2\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111")));
-                        \Posit32::GetExponentValue().0.num\ := \Posit32::GetExponentValue().0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional17;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (((int)(b) != 0)) {
-                        -- 	conditional17 = num;
-                        -- } else {
-                        -- 	conditional17 = 0u;
-                        -- }
-                        -- 
-                        \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_11\;
-                        -- Clock cycles needed to complete this state (approximation): 0.75555
-                    when \Posit32::GetExponentValue().0._State_11\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::GetExponentValue().0.binaryOperationResult.4\ := signed(SmartResize((\Posit32::GetExponentValue().0.b\), 32)) /= to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::GetExponentValue().0._State_13\ and ends in state \Posit32::GetExponentValue().0._State_13\.
-                        --     * The false branch starts in state \Posit32::GetExponentValue().0._State_14\ and ends in state \Posit32::GetExponentValue().0._State_14\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::GetExponentValue().0._State_12\.
-
-                        if ((\Posit32::GetExponentValue().0.binaryOperationResult.4\)) then 
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_13\;
-                        else 
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_14\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.33405
-                    when \Posit32::GetExponentValue().0._State_12\ => 
-                        -- State after the if-else which was started in state \Posit32::GetExponentValue().0._State_11\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional17;
-                        -- 
-                        \Posit32::GetExponentValue().0.return\ <= \Posit32::GetExponentValue().0.conditional17\;
-                        \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_13\ => 
-                        -- True branch of the if-else started in state \Posit32::GetExponentValue().0._State_11\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional17 = num;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional17 = num;
-                        -- 
-                        \Posit32::GetExponentValue().0.conditional17\ := \Posit32::GetExponentValue().0.num\;
-                        -- Going to the state after the if-else which was started in state \Posit32::GetExponentValue().0._State_11\.
-                        if (\Posit32::GetExponentValue().0._State\ = \Posit32::GetExponentValue().0._State_13\) then 
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_12\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetExponentValue().0._State_14\ => 
-                        -- False branch of the if-else started in state \Posit32::GetExponentValue().0._State_11\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional17 = 0u;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional17 = 0u;
-                        -- 
-                        \Posit32::GetExponentValue().0.conditional17\ := to_unsigned(0, 32);
-                        -- Going to the state after the if-else which was started in state \Posit32::GetExponentValue().0._State_11\.
-                        if (\Posit32::GetExponentValue().0._State\ = \Posit32::GetExponentValue().0._State_14\) then 
-                            \Posit32::GetExponentValue().0._State\ := \Posit32::GetExponentValue().0._State_12\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0 state machine start
-    \Posit32::FractionSize().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::FractionSize().0._State\: \Posit32::FractionSize().0._States\ := \Posit32::FractionSize().0._State_0\;
-        Variable \Posit32::FractionSize().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::FractionSize().0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionSize().0.conditional18\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionSize().0.return.0\: boolean := false;
-        Variable \Posit32::FractionSize().0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionSize().0.num\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSize().0.return.2\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::FractionSize().0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSize().0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSize().0.binaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSize().0.conditional19\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionSize().0.binaryOperationResult.3\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::FractionSize().0._Finished\ <= false;
-                \Posit32::FractionSize().0.return\ <= to_unsigned(0, 32);
-                \Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\ <= false;
-                \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= to_unsigned(0, 8);
-                \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_0\;
-                \Posit32::FractionSize().0.bits\ := to_unsigned(0, 32);
-                \Posit32::FractionSize().0.conditional18\ := to_unsigned(0, 32);
-                \Posit32::FractionSize().0.return.0\ := false;
-                \Posit32::FractionSize().0.return.1\ := to_unsigned(0, 32);
-                \Posit32::FractionSize().0.num\ := to_signed(0, 32);
-                \Posit32::FractionSize().0.return.2\ := to_unsigned(0, 8);
-                \Posit32::FractionSize().0.binaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::FractionSize().0.binaryOperationResult.1\ := to_signed(0, 32);
-                \Posit32::FractionSize().0.binaryOperationResult.2\ := to_signed(0, 32);
-                \Posit32::FractionSize().0.conditional19\ := to_unsigned(0, 32);
-                \Posit32::FractionSize().0.binaryOperationResult.3\ := false;
-            else 
-                case \Posit32::FractionSize().0._State\ is 
-                    when \Posit32::FractionSize().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::FractionSize().0._Started\ = true) then 
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::FractionSize().0._Started\ = true) then 
-                            \Posit32::FractionSize().0._Finished\ <= true;
-                        else 
-                            \Posit32::FractionSize().0._Finished\ <= false;
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_2\ => 
-                        \Posit32::FractionSize().0.this\ := \Posit32::FractionSize().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint bits;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional18;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if (Lombiq.Arithmetics.Posit32.IsPositive (@this)) {
-                        -- 	conditional18 = @this.PositBits;
-                        -- } else {
-                        -- 	conditional18 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        \Posit32::FractionSize().0.Posit32::IsPositive().this.parameter.Out.0\ <= \Posit32::FractionSize().0.this\;
-                        \Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\ <= true;
-                        \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        if (\Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\ = \Posit32::FractionSize().0.Posit32::IsPositive()._Finished.0\) then 
-                            \Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\ <= false;
-                            \Posit32::FractionSize().0.return.0\ := \Posit32::FractionSize().0.Posit32::IsPositive().return.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::FractionSize().0._State_5\ and ends in state \Posit32::FractionSize().0._State_5\.
-                            --     * The false branch starts in state \Posit32::FractionSize().0._State_6\ and ends in state \Posit32::FractionSize().0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::FractionSize().0._State_4\.
-
-                            if (\Posit32::FractionSize().0.return.0\) then 
-                                \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_5\;
-                            else 
-                                \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_6\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_4\ => 
-                        -- State after the if-else which was started in state \Posit32::FractionSize().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- bits = (conditional18);
-                        -- 
-                        \Posit32::FractionSize().0.bits\ := (\Posit32::FractionSize().0.conditional18\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 32 - ((int)(Posit32.LengthOfRunOfBits (bits, 31)) + 2 + 2);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= \Posit32::FractionSize().0.bits\;
-                        \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= SmartResize(unsigned(to_signed(31, 32)), 8);
-                        \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= true;
-                        \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_8\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_5\ => 
-                        -- True branch of the if-else started in state \Posit32::FractionSize().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional18 = @this.PositBits;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = @this.PositBits;
-                        -- 
-                        \Posit32::FractionSize().0.conditional18\ := \Posit32::FractionSize().0.this\.\PositBits\;
-                        -- Going to the state after the if-else which was started in state \Posit32::FractionSize().0._State_3\.
-                        if (\Posit32::FractionSize().0._State\ = \Posit32::FractionSize().0._State_5\) then 
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_6\ => 
-                        -- False branch of the if-else started in state \Posit32::FractionSize().0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional18 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = Posit32.GetTwosComplement (@this.PositBits);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::FractionSize().0.this\.\PositBits\;
-                        \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= true;
-                        \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_7\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_7\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
-                        if (\Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
-                            \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
-                            \Posit32::FractionSize().0.return.1\ := \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::FractionSize().0.conditional18\ := \Posit32::FractionSize().0.return.1\;
-                            -- Going to the state after the if-else which was started in state \Posit32::FractionSize().0._State_3\.
-                            if (\Posit32::FractionSize().0._State\ = \Posit32::FractionSize().0._State_7\) then 
-                                \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_4\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_8\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        if (\Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\) then 
-                            \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                            \Posit32::FractionSize().0.return.2\ := \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\;
-                            \Posit32::FractionSize().0.binaryOperationResult.0\ := signed(SmartResize((\Posit32::FractionSize().0.return.2\), 32)) + to_signed(2, 32);
-                            \Posit32::FractionSize().0.binaryOperationResult.1\ := SmartResize(\Posit32::FractionSize().0.binaryOperationResult.0\ + to_signed(2, 32), 32);
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_9\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7962
-                    when \Posit32::FractionSize().0._State_9\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::FractionSize().0.binaryOperationResult.2\ := to_signed(32, 32) - (\Posit32::FractionSize().0.binaryOperationResult.1\);
-                        \Posit32::FractionSize().0.num\ := \Posit32::FractionSize().0.binaryOperationResult.2\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional19;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((num > 0)) {
-                        -- 	conditional19 = ((uint)num);
-                        -- } else {
-                        -- 	conditional19 = 0u;
-                        -- }
-                        -- 
-                        \Posit32::FractionSize().0.binaryOperationResult.3\ := \Posit32::FractionSize().0.num\ > to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::FractionSize().0._State_11\ and ends in state \Posit32::FractionSize().0._State_11\.
-                        --     * The false branch starts in state \Posit32::FractionSize().0._State_12\ and ends in state \Posit32::FractionSize().0._State_12\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::FractionSize().0._State_10\.
-
-                        if ((\Posit32::FractionSize().0.binaryOperationResult.3\)) then 
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_11\;
-                        else 
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_12\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.86175
-                    when \Posit32::FractionSize().0._State_10\ => 
-                        -- State after the if-else which was started in state \Posit32::FractionSize().0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional19;
-                        -- 
-                        \Posit32::FractionSize().0.return\ <= \Posit32::FractionSize().0.conditional19\;
-                        \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_11\ => 
-                        -- True branch of the if-else started in state \Posit32::FractionSize().0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional19 = ((uint)num);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional19 = ((uint)num);
-                        -- 
-                        \Posit32::FractionSize().0.conditional19\ := (unsigned(\Posit32::FractionSize().0.num\));
-                        -- Going to the state after the if-else which was started in state \Posit32::FractionSize().0._State_9\.
-                        if (\Posit32::FractionSize().0._State\ = \Posit32::FractionSize().0._State_11\) then 
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSize().0._State_12\ => 
-                        -- False branch of the if-else started in state \Posit32::FractionSize().0._State_9\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional19 = 0u;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional19 = 0u;
-                        -- 
-                        \Posit32::FractionSize().0.conditional19\ := to_unsigned(0, 32);
-                        -- Going to the state after the if-else which was started in state \Posit32::FractionSize().0._State_9\.
-                        if (\Posit32::FractionSize().0._State\ = \Posit32::FractionSize().0._State_12\) then 
-                            \Posit32::FractionSize().0._State\ := \Posit32::FractionSize().0._State_10\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck().0 state machine start
-    \Posit32::FractionSizeWithoutSignCheck().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::FractionSizeWithoutSignCheck().0._State\: \Posit32::FractionSizeWithoutSignCheck().0._States\ := \Posit32::FractionSizeWithoutSignCheck().0._State_0\;
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.num\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.return.0\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.conditional20\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.3\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::FractionSizeWithoutSignCheck().0._Finished\ <= false;
-                \Posit32::FractionSizeWithoutSignCheck().0.return\ <= to_unsigned(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= to_unsigned(0, 8);
-                \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_0\;
-                \Posit32::FractionSizeWithoutSignCheck().0.num\ := to_signed(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.return.0\ := to_unsigned(0, 8);
-                \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.1\ := to_signed(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.2\ := to_signed(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.conditional20\ := to_unsigned(0, 32);
-                \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.3\ := false;
-            else 
-                case \Posit32::FractionSizeWithoutSignCheck().0._State\ is 
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::FractionSizeWithoutSignCheck().0._Started\ = true) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::FractionSizeWithoutSignCheck().0._Started\ = true) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0._Finished\ <= true;
-                        else 
-                            \Posit32::FractionSizeWithoutSignCheck().0._Finished\ <= false;
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_2\ => 
-                        \Posit32::FractionSizeWithoutSignCheck().0.this\ := \Posit32::FractionSizeWithoutSignCheck().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 32 - ((int)(Posit32.LengthOfRunOfBits (@this.PositBits, 31)) + 2 + 2);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\ <= \Posit32::FractionSizeWithoutSignCheck().0.this\.\PositBits\;
-                        \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\ <= SmartResize(unsigned(to_signed(31, 32)), 8);
-                        \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= true;
-                        \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte)
-                        if (\Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ <= false;
-                            \Posit32::FractionSizeWithoutSignCheck().0.return.0\ := \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\;
-                            \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.0\ := signed(SmartResize((\Posit32::FractionSizeWithoutSignCheck().0.return.0\), 32)) + to_signed(2, 32);
-                            \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.1\ := SmartResize(\Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.0\ + to_signed(2, 32), 32);
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7962
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_4\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.2\ := to_signed(32, 32) - (\Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.1\);
-                        \Posit32::FractionSizeWithoutSignCheck().0.num\ := \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.2\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional20;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- if ((num > 0)) {
-                        -- 	conditional20 = ((uint)num);
-                        -- } else {
-                        -- 	conditional20 = 0u;
-                        -- }
-                        -- 
-                        \Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.3\ := \Posit32::FractionSizeWithoutSignCheck().0.num\ > to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::FractionSizeWithoutSignCheck().0._State_6\ and ends in state \Posit32::FractionSizeWithoutSignCheck().0._State_6\.
-                        --     * The false branch starts in state \Posit32::FractionSizeWithoutSignCheck().0._State_7\ and ends in state \Posit32::FractionSizeWithoutSignCheck().0._State_7\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::FractionSizeWithoutSignCheck().0._State_5\.
-
-                        if ((\Posit32::FractionSizeWithoutSignCheck().0.binaryOperationResult.3\)) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_6\;
-                        else 
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_7\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.86175
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_5\ => 
-                        -- State after the if-else which was started in state \Posit32::FractionSizeWithoutSignCheck().0._State_4\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return conditional20;
-                        -- 
-                        \Posit32::FractionSizeWithoutSignCheck().0.return\ <= \Posit32::FractionSizeWithoutSignCheck().0.conditional20\;
-                        \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_6\ => 
-                        -- True branch of the if-else started in state \Posit32::FractionSizeWithoutSignCheck().0._State_4\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional20 = ((uint)num);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional20 = ((uint)num);
-                        -- 
-                        \Posit32::FractionSizeWithoutSignCheck().0.conditional20\ := (unsigned(\Posit32::FractionSizeWithoutSignCheck().0.num\));
-                        -- Going to the state after the if-else which was started in state \Posit32::FractionSizeWithoutSignCheck().0._State_4\.
-                        if (\Posit32::FractionSizeWithoutSignCheck().0._State\ = \Posit32::FractionSizeWithoutSignCheck().0._State_6\) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionSizeWithoutSignCheck().0._State_7\ => 
-                        -- False branch of the if-else started in state \Posit32::FractionSizeWithoutSignCheck().0._State_4\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	conditional20 = 0u;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional20 = 0u;
-                        -- 
-                        \Posit32::FractionSizeWithoutSignCheck().0.conditional20\ := to_unsigned(0, 32);
-                        -- Going to the state after the if-else which was started in state \Posit32::FractionSizeWithoutSignCheck().0._State_4\.
-                        if (\Posit32::FractionSizeWithoutSignCheck().0._State\ = \Posit32::FractionSizeWithoutSignCheck().0._State_7\) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0._State\ := \Posit32::FractionSizeWithoutSignCheck().0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck().0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck().0 state machine start
-    \Posit32::FractionWithHiddenBitWithoutSignCheck().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\: \Posit32::FractionWithHiddenBitWithoutSignCheck().0._States\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_0\;
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.num\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Finished\ <= false;
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return\ <= to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ <= false;
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).bits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).index.parameter.Out.0\ <= to_unsigned(0, 16);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Started.0\ <= false;
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_0\;
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.num\ := to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.0\ := to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.bits\ := to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.1\ := to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.2\ := to_signed(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.1\ := to_unsigned(0, 32);
-            else 
-                case \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ is 
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::FractionWithHiddenBitWithoutSignCheck().0._Started\ = true) then 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::FractionWithHiddenBitWithoutSignCheck().0._Started\ = true) then 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Finished\ <= true;
-                        else 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Finished\ <= false;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_2\ => 
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.this\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = Lombiq.Arithmetics.Posit32.FractionSizeWithoutSignCheck (@this);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck()
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck().this.parameter.Out.0\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.this\;
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ <= true;
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck()
-                        if (\Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ = \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\) then 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ <= false;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.0\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck().return.0\;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.num\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- uint bits;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bits = @this.PositBits << (int)(32L - (long)(num)) >> (int)(32L - (long)(num));
-                            -- 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.0\ := SmartResize(to_signed(32, 64) - signed(SmartResize((\Posit32::FractionWithHiddenBitWithoutSignCheck().0.num\), 64)), 32);
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.1\ := shift_left(\Posit32::FractionWithHiddenBitWithoutSignCheck().0.this\.\PositBits\, to_integer(unsigned(SmartResize((\Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.0\), 5))));
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.83745
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_4\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.2\ := SmartResize(to_signed(32, 64) - signed(SmartResize((\Posit32::FractionWithHiddenBitWithoutSignCheck().0.num\), 64)), 32);
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_5\;
-                        -- Clock cycles needed to complete this state (approximation): 0.39855
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_5\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.3\ := shift_right(\Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.1\, to_integer(unsigned(SmartResize((\Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.2\), 5) and "11111")));
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.bits\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return Posit32.SetOne (bits, (ushort)num);
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16)
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).bits.parameter.Out.0\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.bits\;
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).index.parameter.Out.0\ <= SmartResize(\Posit32::FractionWithHiddenBitWithoutSignCheck().0.num\, 16);
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Started.0\ <= true;
-                        \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_6\;
-                        -- Clock cycles needed to complete this state (approximation): 0.63525
-                    when \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_6\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16)
-                        if (\Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Started.0\ = \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Finished.0\) then 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Started.0\ <= false;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.1\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).return.0\;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return.1\;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State\ := \Posit32::FractionWithHiddenBitWithoutSignCheck().0._State_1\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck().0 state machine end
-
-
-    -- System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32).0 state machine start
-    \Posit32::GetMostSignificantOnePosition(UInt32).0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::GetMostSignificantOnePosition(UInt32).0._State\: \Posit32::GetMostSignificantOnePosition(UInt32).0._States\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_0\;
-        Variable \Posit32::GetMostSignificantOnePosition(UInt32).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetMostSignificantOnePosition(UInt32).0.b\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.2\: unsigned(7 downto 0) := to_unsigned(0, 8);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::GetMostSignificantOnePosition(UInt32).0._Finished\ <= false;
-                \Posit32::GetMostSignificantOnePosition(UInt32).0.return\ <= to_unsigned(0, 8);
-                \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_0\;
-                \Posit32::GetMostSignificantOnePosition(UInt32).0.bits\ := to_unsigned(0, 32);
-                \Posit32::GetMostSignificantOnePosition(UInt32).0.b\ := to_unsigned(0, 8);
-                \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.0\ := false;
-                \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.1\ := to_unsigned(0, 32);
-                \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.2\ := to_unsigned(0, 8);
-            else 
-                case \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ is 
-                    when \Posit32::GetMostSignificantOnePosition(UInt32).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::GetMostSignificantOnePosition(UInt32).0._Started\ = true) then 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetMostSignificantOnePosition(UInt32).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::GetMostSignificantOnePosition(UInt32).0._Started\ = true) then 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._Finished\ <= true;
-                        else 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._Finished\ <= false;
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetMostSignificantOnePosition(UInt32).0._State_2\ => 
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0.bits\ := \Posit32::GetMostSignificantOnePosition(UInt32).0.bits.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte b;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- b = 0;
-                        -- 
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0.b\ := SmartResize(unsigned(to_signed(0, 32)), 8);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((long)(bits) != 0L) {
-                        -- 	bits = bits >> 1;
-                        -- 	b = (byte)((int)(b) + 1);
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetMostSignificantOnePosition(UInt32).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Posit32::GetMostSignificantOnePosition(UInt32).0._State_2\.
-                        -- The while loop's condition:
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.0\ := signed(SmartResize((\Posit32::GetMostSignificantOnePosition(UInt32).0.bits\), 64)) /= to_signed(0, 64);
-                        if (\Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	bits = bits >> 1;
-                            -- 	b = (byte)((int)(b) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bits = bits >> 1;
-                            -- 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.1\ := shift_right(\Posit32::GetMostSignificantOnePosition(UInt32).0.bits\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0.bits\ := \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.1\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- b = (byte)((int)(b) + 1);
-                            -- 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_5\;
-                        else 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7242
-                    when \Posit32::GetMostSignificantOnePosition(UInt32).0._State_4\ => 
-                        -- State after the while loop which was started in state \Posit32::GetMostSignificantOnePosition(UInt32).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return b;
-                        -- 
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0.return\ <= \Posit32::GetMostSignificantOnePosition(UInt32).0.b\;
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::GetMostSignificantOnePosition(UInt32).0._State_5\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.2\ := SmartResize(unsigned(signed(SmartResize((\Posit32::GetMostSignificantOnePosition(UInt32).0.b\), 32)) + to_signed(1, 32)), 8);
-                        \Posit32::GetMostSignificantOnePosition(UInt32).0.b\ := (\Posit32::GetMostSignificantOnePosition(UInt32).0.binaryOperationResult.2\);
-                        -- Returning to the repeated state of the while loop which was started in state \Posit32::GetMostSignificantOnePosition(UInt32).0._State_2\ if the loop wasn't exited with a state change.
-                        if (\Posit32::GetMostSignificantOnePosition(UInt32).0._State\ = \Posit32::GetMostSignificantOnePosition(UInt32).0._State_5\) then 
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._State\ := \Posit32::GetMostSignificantOnePosition(UInt32).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3981
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32).0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16).0 state machine start
-    \Posit32::SetOne(UInt32,UInt16).0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::SetOne(UInt32,UInt16).0._State\: \Posit32::SetOne(UInt32,UInt16).0._States\ := \Posit32::SetOne(UInt32,UInt16).0._State_0\;
-        Variable \Posit32::SetOne(UInt32,UInt16).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::SetOne(UInt32,UInt16).0.index\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::SetOne(UInt32,UInt16).0._Finished\ <= false;
-                \Posit32::SetOne(UInt32,UInt16).0.return\ <= to_unsigned(0, 32);
-                \Posit32::SetOne(UInt32,UInt16).0._State\ := \Posit32::SetOne(UInt32,UInt16).0._State_0\;
-                \Posit32::SetOne(UInt32,UInt16).0.bits\ := to_unsigned(0, 32);
-                \Posit32::SetOne(UInt32,UInt16).0.index\ := to_unsigned(0, 16);
-                \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.0\ := to_unsigned(0, 32);
-                \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.1\ := to_unsigned(0, 32);
-            else 
-                case \Posit32::SetOne(UInt32,UInt16).0._State\ is 
-                    when \Posit32::SetOne(UInt32,UInt16).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::SetOne(UInt32,UInt16).0._Started\ = true) then 
-                            \Posit32::SetOne(UInt32,UInt16).0._State\ := \Posit32::SetOne(UInt32,UInt16).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::SetOne(UInt32,UInt16).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::SetOne(UInt32,UInt16).0._Started\ = true) then 
-                            \Posit32::SetOne(UInt32,UInt16).0._Finished\ <= true;
-                        else 
-                            \Posit32::SetOne(UInt32,UInt16).0._Finished\ <= false;
-                            \Posit32::SetOne(UInt32,UInt16).0._State\ := \Posit32::SetOne(UInt32,UInt16).0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::SetOne(UInt32,UInt16).0._State_2\ => 
-                        \Posit32::SetOne(UInt32,UInt16).0.bits\ := \Posit32::SetOne(UInt32,UInt16).0.bits.parameter.In\;
-                        \Posit32::SetOne(UInt32,UInt16).0.index\ := \Posit32::SetOne(UInt32,UInt16).0.index.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return bits | (uint)(1 << (int)index);
-                        -- 
-                        \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.0\ := unsigned(shift_left(to_signed(1, 32), to_integer(unsigned(SmartResize(signed(SmartResize(\Posit32::SetOne(UInt32,UInt16).0.index\, 32)), 5)))));
-                        \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.1\ := \Posit32::SetOne(UInt32,UInt16).0.bits\ or (\Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.0\);
-                        \Posit32::SetOne(UInt32,UInt16).0.return\ <= \Posit32::SetOne(UInt32,UInt16).0.binaryOperationResult.1\;
-                        \Posit32::SetOne(UInt32,UInt16).0._State\ := \Posit32::SetOne(UInt32,UInt16).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.5685
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16).0 state machine end
-
-
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16).0 state machine start
-    \Posit32::SetZero(UInt32,UInt16).0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::SetZero(UInt32,UInt16).0._State\: \Posit32::SetZero(UInt32,UInt16).0._States\ := \Posit32::SetZero(UInt32,UInt16).0._State_0\;
-        Variable \Posit32::SetZero(UInt32,UInt16).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::SetZero(UInt32,UInt16).0.index\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::SetZero(UInt32,UInt16).0.unaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::SetZero(UInt32,UInt16).0._Finished\ <= false;
-                \Posit32::SetZero(UInt32,UInt16).0.return\ <= to_unsigned(0, 32);
-                \Posit32::SetZero(UInt32,UInt16).0._State\ := \Posit32::SetZero(UInt32,UInt16).0._State_0\;
-                \Posit32::SetZero(UInt32,UInt16).0.bits\ := to_unsigned(0, 32);
-                \Posit32::SetZero(UInt32,UInt16).0.index\ := to_unsigned(0, 16);
-                \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::SetZero(UInt32,UInt16).0.unaryOperationResult.0\ := to_signed(0, 32);
-                \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.1\ := to_unsigned(0, 32);
-            else 
-                case \Posit32::SetZero(UInt32,UInt16).0._State\ is 
-                    when \Posit32::SetZero(UInt32,UInt16).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::SetZero(UInt32,UInt16).0._Started\ = true) then 
-                            \Posit32::SetZero(UInt32,UInt16).0._State\ := \Posit32::SetZero(UInt32,UInt16).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::SetZero(UInt32,UInt16).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::SetZero(UInt32,UInt16).0._Started\ = true) then 
-                            \Posit32::SetZero(UInt32,UInt16).0._Finished\ <= true;
-                        else 
-                            \Posit32::SetZero(UInt32,UInt16).0._Finished\ <= false;
-                            \Posit32::SetZero(UInt32,UInt16).0._State\ := \Posit32::SetZero(UInt32,UInt16).0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::SetZero(UInt32,UInt16).0._State_2\ => 
-                        \Posit32::SetZero(UInt32,UInt16).0.bits\ := \Posit32::SetZero(UInt32,UInt16).0.bits.parameter.In\;
-                        \Posit32::SetZero(UInt32,UInt16).0.index\ := \Posit32::SetZero(UInt32,UInt16).0.index.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return bits & (uint)(~(1 << (int)index));
-                        -- 
-                        \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.0\ := shift_left(to_signed(1, 32), to_integer(unsigned(SmartResize(signed(SmartResize(\Posit32::SetZero(UInt32,UInt16).0.index\, 32)), 5))));
-                        \Posit32::SetZero(UInt32,UInt16).0.unaryOperationResult.0\ := not((\Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.0\));
-                        \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.1\ := \Posit32::SetZero(UInt32,UInt16).0.bits\ and unsigned((\Posit32::SetZero(UInt32,UInt16).0.unaryOperationResult.0\));
-                        \Posit32::SetZero(UInt32,UInt16).0.return\ <= \Posit32::SetZero(UInt32,UInt16).0.binaryOperationResult.1\;
-                        \Posit32::SetZero(UInt32,UInt16).0._State\ := \Posit32::SetZero(UInt32,UInt16).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.68865
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16).0 state machine end
-
-
-    -- System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte).0 state machine start
-    \Posit32::LengthOfRunOfBits(UInt32,Byte).0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\: \Posit32::LengthOfRunOfBits(UInt32,Byte).0._States\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_0\;
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.b\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num2\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.4\: boolean := false;
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.5\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.6\: boolean := false;
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.7\: boolean := false;
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.8\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.9\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\ <= false;
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\ <= to_unsigned(0, 8);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_0\;
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition\ := to_unsigned(0, 8);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.b\ := to_unsigned(0, 8);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.0\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.1\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.2\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num2\ := to_signed(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.4\ := false;
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.5\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.6\ := false;
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.7\ := false;
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.8\ := to_unsigned(0, 32);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.9\ := to_unsigned(0, 8);
-                \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.10\ := to_signed(0, 32);
-            else 
-                case \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ is 
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ = true) then 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ = true) then 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\ <= true;
-                        else 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\ <= false;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_2\ => 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\;
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte b;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- b = 1;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.b\ := SmartResize(unsigned(to_signed(1, 32)), 8);
-                        -- The following section was transformed from the .NET statement below:
-                        -- bits = bits << 1;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.0\ := shift_left(\Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.0\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (bits >> 31) & 1u;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.1\ := shift_right(\Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\, to_integer(unsigned(SmartResize(to_signed(31, 32), 5) and "11111")));
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.2\ := (\Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.1\) and to_unsigned(1, 32);
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.2\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bits = bits << 1;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.3\ := shift_left(\Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num2;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = 0;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num2\ := to_signed(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num2) < (int)(startingPosition) && bits >> 31 == num) {
-                        -- 	bits = bits << 1;
-                        -- 	b = (byte)((int)(b) + 1);
-                        -- 	num2 = num2 + 1;
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0.7524
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_2\.
-                        -- The while loop's condition:
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.4\ := (\Posit32::LengthOfRunOfBits(UInt32,Byte).0.num2\) < signed(SmartResize((\Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition\), 32));
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.5\ := shift_right(\Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\, to_integer(unsigned(SmartResize(to_signed(31, 32), 5) and "11111")));
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_5\;
-                        -- Clock cycles needed to complete this state (approximation): 0.78375
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_4\ => 
-                        -- State after the while loop which was started in state \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return b;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\ <= \Posit32::LengthOfRunOfBits(UInt32,Byte).0.b\;
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_5\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.6\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.5\ = \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num\;
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.7\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.4\ and \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.6\;
-                        if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.7\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	bits = bits << 1;
-                            -- 	b = (byte)((int)(b) + 1);
-                            -- 	num2 = num2 + 1;
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bits = bits << 1;
-                            -- 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.8\ := shift_left(\Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.8\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- b = (byte)((int)(b) + 1);
-                            -- 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_6\;
-                        else 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.6051
-                    when \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_6\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.9\ := SmartResize(unsigned(signed(SmartResize((\Posit32::LengthOfRunOfBits(UInt32,Byte).0.b\), 32)) + to_signed(1, 32)), 8);
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.b\ := (\Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.9\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = num2 + 1;
-                        -- 
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.10\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num2\ + to_signed(1, 32);
-                        \Posit32::LengthOfRunOfBits(UInt32,Byte).0.num2\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0.binaryOperationResult.10\;
-                        -- Returning to the repeated state of the while loop which was started in state \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_2\ if the loop wasn't exited with a state change.
-                        if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ = \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_6\) then 
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State\ := \Posit32::LengthOfRunOfBits(UInt32,Byte).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7962
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte).0 state machine end
-
-
     -- System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).0 state machine start
     \Posit32::GetTwosComplement(UInt32).0._StateMachine\: process (\Clock\) 
         Variable \Posit32::GetTwosComplement(UInt32).0._State\: \Posit32::GetTwosComplement(UInt32).0._States\ := \Posit32::GetTwosComplement(UInt32).0._State_0\;
@@ -4592,108 +1091,197 @@ begin
     \Posit32::Sqrt(Posit32).0._StateMachine\: process (\Clock\) 
         Variable \Posit32::Sqrt(Posit32).0._State\: \Posit32::Sqrt(Posit32).0._States\ := \Posit32::Sqrt(Posit32).0._State_0\;
         Variable \Posit32::Sqrt(Posit32).0.number\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::Sqrt(Posit32).0.return.0\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.return.1\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.return.2\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.object33\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::Sqrt(Posit32).0.num\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Posit32::Sqrt(Posit32).0.return.3\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Posit32::Sqrt(Posit32).0.num2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.return.4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.conditional21\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\: signed(63 downto 0) := to_signed(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.object26\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.2\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Posit32::Sqrt(Posit32).0.num3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.num4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.num5\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.return.5\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.num6\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.num7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num2\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.flag\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.num3\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.conditional11\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num4\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num5\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num6\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.conditional12\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num7\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.15\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.16\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.num8\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.remainderOperand36\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num9\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.19\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.object34\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::Sqrt(Posit32).0.return.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num10\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num11\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num12\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.22\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.23\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.25\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.26\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num13\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.27\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.28\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.29\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.30\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.31\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num14\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.33\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.num15\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num16\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.conditional13\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.35\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.38\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num17\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.conditional14\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.39\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.40\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.num18\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.42\: signed(63 downto 0) := to_signed(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.43\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.44\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.45\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.46\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.47\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.num19\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.48\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.49\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.50\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.51\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.52\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.53\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.54\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.55\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.56\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.57\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.58\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.59\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.60\: boolean := false;
+        Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.61\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.object27\: \Lombiq.Arithmetics.Posit32\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
                 -- Synchronous reset
                 \Posit32::Sqrt(Posit32).0._Finished\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Started.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Started.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\ <= false;
                 \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= to_unsigned(0, 32);
                 \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= false;
                 \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Started.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Started.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).signBit.parameter.Out.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).regimeKValue.parameter.Out.0\ <= to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).exponentBits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).fractionBits.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Started.0\ <= false;
                 \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_0\;
-                \Posit32::Sqrt(Posit32).0.return.0\ := false;
-                \Posit32::Sqrt(Posit32).0.return.1\ := false;
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\ := false;
-                \Posit32::Sqrt(Posit32).0.return.2\ := false;
-                \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\ := false;
-                \Posit32::Sqrt(Posit32).0.num\ := to_signed(0, 16);
-                \Posit32::Sqrt(Posit32).0.return.3\ := to_signed(0, 16);
-                \Posit32::Sqrt(Posit32).0.num2\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.return.4\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.conditional21\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\ := to_signed(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\ := to_signed(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\ := false;
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.2\ := false;
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\ := to_signed(0, 16);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\ := to_signed(0, 16);
-                \Posit32::Sqrt(Posit32).0.num3\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.num4\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.num5\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.return.5\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\ := false;
-                \Posit32::Sqrt(Posit32).0.num6\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\ := false;
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\ := to_unsigned(0, 32);
-                \Posit32::Sqrt(Posit32).0.num7\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.15\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num2\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.flag\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\ := false;
+                \Posit32::Sqrt(Posit32).0.num3\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.conditional11\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num4\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num5\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num6\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.conditional12\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.unaryOperationResult.1\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num7\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.15\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.16\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.num8\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.remainderOperand36\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.16\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.17\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num9\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.18\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.19\ := false;
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.return.6\ := to_unsigned(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.19\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num10\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num11\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num12\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.22\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.23\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.24\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.25\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.26\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num13\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.27\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.28\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.29\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.30\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.31\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.32\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num14\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.33\ := false;
+                \Posit32::Sqrt(Posit32).0.num15\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.34\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num16\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.conditional13\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.35\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.36\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.37\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.unaryOperationResult.2\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.unaryOperationResult.3\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.38\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num17\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.conditional14\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.39\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.40\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.41\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.num18\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.42\ := to_signed(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.43\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.44\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.45\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.46\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.47\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.num19\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.48\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.49\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.50\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.51\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.52\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.53\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.54\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.55\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.56\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.57\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.58\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.59\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.60\ := false;
+                \Posit32::Sqrt(Posit32).0.binaryOperationResult.61\ := to_unsigned(0, 64);
             else 
                 case \Posit32::Sqrt(Posit32).0._State\ is 
                     when \Posit32::Sqrt(Posit32).0._State_0\ => 
@@ -4716,61 +1304,143 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_2\ => 
                         \Posit32::Sqrt(Posit32).0.number\ := \Posit32::Sqrt(Posit32).0.number.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if (Lombiq.Arithmetics.Posit32.IsNaN (number) || Lombiq.Arithmetics.Posit32.IsZero (number)) {
+                        -- if ((long)((number.PositBits & 0x80000000u)) != 0L) {
+                        -- 	Posit32 object26;
+                        -- 	object26 = new Posit32 (2147483648u, true);
+                        -- 	return object26;
+                        -- }
+                        -- 
+                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\ := signed(SmartResize(\Posit32::Sqrt(Posit32).0.number\.\PositBits\ and "10000000000000000000000000000000", 64));
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\ := signed(SmartResize(((\Posit32::Sqrt(Posit32).0.binaryOperationResult.0\)), 64)) /= to_signed(0, 64);
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_4\ and ends in state \Posit32::Sqrt(Posit32).0._State_5\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_3\.
+
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.1\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_4\;
+                        else 
+                            -- There was no false branch, so going directly to the state after the if-else.
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_3\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.5658
+                    when \Posit32::Sqrt(Posit32).0._State_3\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_2\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((long)(number.PositBits) == 0L) {
                         -- 	return number;
                         -- }
                         -- 
-                        -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsNaN()
-                        \Posit32::Sqrt(Posit32).0.Posit32::IsNaN().this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.number\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Started.0\ <= true;
-                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::Sqrt(Posit32).0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsNaN()
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.0\ := \Posit32::Sqrt(Posit32).0.Posit32::IsNaN().return.0\;
-                            -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsZero()
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsZero().this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.number\;
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Started.0\ <= true;
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_4\;
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.2\ := signed(SmartResize((\Posit32::Sqrt(Posit32).0.number\.\PositBits\), 64)) = to_signed(0, 64);
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_7\ and ends in state \Posit32::Sqrt(Posit32).0._State_7\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_6\.
+
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.2\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_7\;
+                        else 
+                            -- There was no false branch, so going directly to the state after the if-else.
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_6\;
                         end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
+                        -- Clock cycles needed to complete this state (approximation): 0.4371
                     when \Posit32::Sqrt(Posit32).0._State_4\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsZero()
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.1\ := \Posit32::Sqrt(Posit32).0.Posit32::IsZero().return.0\;
-                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\ := \Posit32::Sqrt(Posit32).0.return.0\ or \Posit32::Sqrt(Posit32).0.return.1\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_6\ and ends in state \Posit32::Sqrt(Posit32).0._State_6\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_5\.
-
-                            if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.0\) then 
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_6\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_5\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.1194
-                    when \Posit32::Sqrt(Posit32).0._State_5\ => 
-                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_4\.
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (!Lombiq.Arithmetics.Posit32.IsPositive (number)) {
-                        -- 	Posit32 object33;
-                        -- 	object33 = new Posit32 (2147483648u, true);
-                        -- 	return object33;
+                        -- {
+                        -- 	Posit32 object26;
+                        -- 	object26 = new Posit32 (2147483648u, true);
+                        -- 	return object26;
                         -- }
                         -- 
-                        -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        \Posit32::Sqrt(Posit32).0.Posit32::IsPositive().this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.number\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\ <= true;
-                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_7\;
-                        -- Clock cycles needed to complete this state (approximation): 0.0984
+                        -- The following section was transformed from the .NET statement below:
+                        -- Posit32 object26;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- object26 = new Posit32 (2147483648u, true);
+                        -- 
+                        -- Initializing record fields to their defaults.
+                        \Posit32::Sqrt(Posit32).0.object26\.\IsNull\ := false;
+                        \Posit32::Sqrt(Posit32).0.object26\.\PositBits\ := to_unsigned(0, 32);
+                        -- Invoking the target's constructor.
+                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
+                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object26\;
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= "10000000000000000000000000000000";
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_5\;
+                        -- Clock cycles needed to complete this state (approximation): 0
+                    when \Posit32::Sqrt(Posit32).0._State_5\ => 
+                        -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
+                        if (\Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
+                            \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
+                            \Posit32::Sqrt(Posit32).0.object26\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            -- The following section was transformed from the .NET statement below:
+                            -- return object26;
+                            -- 
+                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object26\;
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_1\;
+                            -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_2\.
+                            if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_5\) then 
+                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_3\;
+                            end if;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::Sqrt(Posit32).0._State_6\ => 
-                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_4\.
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_3\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num = number.PositBits;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num\ := SmartResize(\Posit32::Sqrt(Posit32).0.number\.\PositBits\, 64);
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num2;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num2 = num << 33;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.num2\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag = num2 >= 9223372036854775808uL;
+                        -- 
+                        -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\ := \Posit32::Sqrt(Posit32).0.num2\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32::Sqrt(Posit32).0.flag\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num3;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong conditional11;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag) {
+                        -- 	conditional11 = (~num2);
+                        -- } else {
+                        -- 	conditional11 = num2;
+                        -- }
+                        -- 
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_9\ and ends in state \Posit32::Sqrt(Posit32).0._State_9\.
+                        --     * The false branch starts in state \Posit32::Sqrt(Posit32).0._State_10\ and ends in state \Posit32::Sqrt(Posit32).0._State_10\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_8\.
+
+                        if (\Posit32::Sqrt(Posit32).0.flag\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_9\;
+                        else 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_10\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.8115
+                    when \Posit32::Sqrt(Posit32).0._State_7\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_3\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
                         -- 	return number;
@@ -4781,435 +1451,767 @@ begin
                         -- 
                         \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.number\;
                         \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_4\.
-                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_6\) then 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::Sqrt(Posit32).0._State_7\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsPositive()
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.2\ := \Posit32::Sqrt(Posit32).0.Posit32::IsPositive().return.0\;
-                            \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\ := not(\Posit32::Sqrt(Posit32).0.return.2\);
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_9\ and ends in state \Posit32::Sqrt(Posit32).0._State_10\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_8\.
-
-                            if (\Posit32::Sqrt(Posit32).0.unaryOperationResult.0\) then 
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_9\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_8\;
-                            end if;
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_3\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_7\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_6\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::Sqrt(Posit32).0._State_8\ => 
-                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_7\.
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- short num;
+                        -- num3 = (conditional11);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num3\ := (\Posit32::Sqrt(Posit32).0.conditional11\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- int num4;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num = Lombiq.Arithmetics.Posit32.CalculateScaleFactor (number);
+                        -- num4 = 0;
                         -- 
-                        -- Starting state machine invocation for the following method: System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor()
-                        \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor().this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.number\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Started.0\ <= true;
+                        \Posit32::Sqrt(Posit32).0.num4\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num3 < 9223372036854775808uL) {
+                        -- 	num3 = num3 << 1;
+                        -- 	num4 = num4 + 1;
+                        -- }
+                        -- 
+                        -- Starting a while loop.
                         \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_11\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::Sqrt(Posit32).0._State_9\ => 
-                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_7\.
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	Posit32 object33;
-                        -- 	object33 = new Posit32 (2147483648u, true);
-                        -- 	return object33;
+                        -- 	conditional11 = (~num2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object33;
+                        -- conditional11 = (~num2);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\ := not(\Posit32::Sqrt(Posit32).0.num2\);
+                        \Posit32::Sqrt(Posit32).0.conditional11\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.0\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_6\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_9\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_8\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.20205
+                    when \Posit32::Sqrt(Posit32).0._State_10\ => 
+                        -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_6\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	conditional11 = num2;
+                        -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object33 = new Posit32 (2147483648u, true);
+                        -- conditional11 = num2;
                         -- 
-                        -- Initializing record fields to their defaults.
-                        \Posit32::Sqrt(Posit32).0.object33\.\IsNull\ := false;
-                        \Posit32::Sqrt(Posit32).0.object33\.\PositBits\ := to_unsigned(0, 32);
-                        -- Invoking the target's constructor.
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object33\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= "10000000000000000000000000000000";
-                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
-                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
-                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_10\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::Sqrt(Posit32).0._State_10\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.object33\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- return object33;
-                            -- 
-                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object33\;
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_1\;
-                            -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_7\.
-                            if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_10\) then 
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_8\;
-                            end if;
+                        \Posit32::Sqrt(Posit32).0.conditional11\ := \Posit32::Sqrt(Posit32).0.num2\;
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_6\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_10\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_8\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::Sqrt(Posit32).0._State_11\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor()
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.3\ := \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor().return.0\;
-                            \Posit32::Sqrt(Posit32).0.num\ := \Posit32::Sqrt(Posit32).0.return.3\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- uint num2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- num2 = Lombiq.Arithmetics.Posit32.FractionWithHiddenBitWithoutSignCheck (number);
-                            -- 
-                            -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck()
-                            \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck().this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.number\;
-                            \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Started.0\ <= true;
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_12\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::Sqrt(Posit32).0._State_12\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck()
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.4\ := \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck().return.0\;
-                            \Posit32::Sqrt(Posit32).0.num2\ := \Posit32::Sqrt(Posit32).0.return.4\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- uint conditional21;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- conditional21 = 1u;
-                            -- 
-                            \Posit32::Sqrt(Posit32).0.conditional21\ := to_unsigned(1, 32);
-                            -- The following section was transformed from the .NET statement below:
-                            -- if ((long)(((uint)num & 1u)) != 0L) {
-                            -- 	num = (short)((int)(num) - 1);
-                            -- 	num2 = num2 + num2;
-                            -- }
-                            -- 
-                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\ := signed(SmartResize(ToUnsignedAndExpand(\Posit32::Sqrt(Posit32).0.num\, 32) and to_unsigned(1, 32), 64));
-                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.2\ := signed(SmartResize(((\Posit32::Sqrt(Posit32).0.binaryOperationResult.1\)), 64)) /= to_signed(0, 64);
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_14\ and ends in state \Posit32::Sqrt(Posit32).0._State_14\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_13\.
-
-                            if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.2\) then 
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_14\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_13\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.5658
-                    when \Posit32::Sqrt(Posit32).0._State_13\ => 
-                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_12\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (short)((int)(num) >> 1);
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\ := SmartResize(shift_right(SmartResize((\Posit32::Sqrt(Posit32).0.num\), 32), to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111"))), 16);
-                        \Posit32::Sqrt(Posit32).0.num\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.5\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num3;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3 = 0u;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.num3\ := to_unsigned(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num4;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num4 = 0u;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.num4\ := to_unsigned(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint num5;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num5 = (uint)(1 << (int)Lombiq.Arithmetics.Posit32.FractionSizeWithoutSignCheck (number));
-                        -- 
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck()
-                        \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck().this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.number\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ <= true;
-                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_15\;
-                        -- Clock cycles needed to complete this state (approximation): 0.288
-                    when \Posit32::Sqrt(Posit32).0._State_14\ => 
-                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_12\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	num = (short)((int)(num) - 1);
-                        -- 	num2 = num2 + num2;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (short)((int)(num) - 1);
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.3\ := SmartResize(SmartResize((\Posit32::Sqrt(Posit32).0.num\), 32) - to_signed(1, 32), 16);
-                        \Posit32::Sqrt(Posit32).0.num\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.3\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = num2 + num2;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\ := \Posit32::Sqrt(Posit32).0.num2\ + \Posit32::Sqrt(Posit32).0.num2\;
-                        \Posit32::Sqrt(Posit32).0.num2\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\;
-                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_12\.
-                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_14\) then 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_13\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7545
-                    when \Posit32::Sqrt(Posit32).0._State_15\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck()
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.5\ := \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck().return.0\;
-                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\ := unsigned(shift_left(to_signed(1, 32), to_integer(unsigned(SmartResize(signed(\Posit32::Sqrt(Posit32).0.return.5\), 5)))));
-                            \Posit32::Sqrt(Posit32).0.num5\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.6\);
-                            -- The following section was transformed from the .NET statement below:
-                            -- while ((long)(num5) != 0L) {
-                            -- 	uint num6;
-                            -- 	num6 = num4 + num5;
-                            -- 	if (num6 <= num2) {
-                            -- 		num4 = num6 + num5;
-                            -- 		num2 = num2 - num6;
-                            -- 		num3 = num3 + num5;
-                            -- 	}
-                            -- 	num2 = num2 + num2;
-                            -- 	num5 = num5 >> 1;
-                            -- }
-                            -- 
-                            -- Starting a while loop.
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_16\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.4389
-                    when \Posit32::Sqrt(Posit32).0._State_16\ => 
-                        -- Repeated state of the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_15\.
+                        -- Repeated state of the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_8\.
                         -- The while loop's condition:
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\ := signed(SmartResize((\Posit32::Sqrt(Posit32).0.num5\), 64)) /= to_signed(0, 64);
-                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.7\) then 
+                        -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\ := \Posit32::Sqrt(Posit32).0.num3\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.5\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	uint num6;
-                            -- 	num6 = num4 + num5;
-                            -- 	if (num6 <= num2) {
-                            -- 		num4 = num6 + num5;
-                            -- 		num2 = num2 - num6;
-                            -- 		num3 = num3 + num5;
-                            -- 	}
-                            -- 	num2 = num2 + num2;
-                            -- 	num5 = num5 >> 1;
+                            -- 	num3 = num3 << 1;
+                            -- 	num4 = num4 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- uint num6;
+                            -- num3 = num3 << 1;
                             -- 
+                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num3\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Posit32::Sqrt(Posit32).0.num3\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.6\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num6 = num4 + num5;
+                            -- num4 = num4 + 1;
                             -- 
-                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\ := \Posit32::Sqrt(Posit32).0.num4\ + \Posit32::Sqrt(Posit32).0.num5\;
-                            \Posit32::Sqrt(Posit32).0.num6\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (num6 <= num2) {
-                            -- 	num4 = num6 + num5;
-                            -- 	num2 = num2 - num6;
-                            -- 	num3 = num3 + num5;
-                            -- }
-                            -- 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_18\;
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_13\;
+                        else 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_12\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.8262
+                    when \Posit32::Sqrt(Posit32).0._State_12\ => 
+                        -- State after the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_8\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num5;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num5 = num2 << num4 + 1;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\ := \Posit32::Sqrt(Posit32).0.num4\ + to_signed(1, 32);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_14\;
+                        -- Clock cycles needed to complete this state (approximation): 0.3981
+                    when \Posit32::Sqrt(Posit32).0._State_13\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\ := \Posit32::Sqrt(Posit32).0.num4\ + to_signed(1, 32);
+                        \Posit32::Sqrt(Posit32).0.num4\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.7\;
+                        -- Returning to the repeated state of the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_8\ if the loop wasn't exited with a state change.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_13\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_11\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.3981
+                    when \Posit32::Sqrt(Posit32).0._State_14\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num2\, to_integer(unsigned(SmartResize(\Posit32::Sqrt(Posit32).0.binaryOperationResult.8\, 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.num5\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int num6;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- int conditional12;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag) {
+                        -- 	conditional12 = (num4 - 1);
+                        -- } else {
+                        -- 	conditional12 = (-num4);
+                        -- }
+                        -- 
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_16\ and ends in state \Posit32::Sqrt(Posit32).0._State_16\.
+                        --     * The false branch starts in state \Posit32::Sqrt(Posit32).0._State_17\ and ends in state \Posit32::Sqrt(Posit32).0._State_17\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_15\.
+
+                        if (\Posit32::Sqrt(Posit32).0.flag\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_16\;
                         else 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_17\;
                         end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.8343
+                        -- Clock cycles needed to complete this state (approximation): 0.61905
+                    when \Posit32::Sqrt(Posit32).0._State_15\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_14\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- num6 = ((conditional12) << 2) + (int)(num5 >> 62);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := shift_left((\Posit32::Sqrt(Posit32).0.conditional12\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\ := signed(SmartResize(shift_right(\Posit32::Sqrt(Posit32).0.num5\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_18\;
+                        -- Clock cycles needed to complete this state (approximation): 0.74775
+                    when \Posit32::Sqrt(Posit32).0._State_16\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_14\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	conditional12 = (num4 - 1);
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- conditional12 = (num4 - 1);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\ := \Posit32::Sqrt(Posit32).0.num4\ - to_signed(1, 32);
+                        \Posit32::Sqrt(Posit32).0.conditional12\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.10\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_14\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_16\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_15\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.3564
                     when \Posit32::Sqrt(Posit32).0._State_17\ => 
-                        -- State after the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_15\.
+                        -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7;
+                        -- {
+                        -- 	conditional12 = (-num4);
+                        -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7 = (int)((int)(num) / 4);
+                        -- conditional12 = (-num4);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.15\ := SmartResize((\Posit32::Sqrt(Posit32).0.num\), 32) / to_signed(4, 32);
-                        \Posit32::Sqrt(Posit32).0.num7\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.15\);
+                        \Posit32::Sqrt(Posit32).0.unaryOperationResult.1\ := -\Posit32::Sqrt(Posit32).0.num4\;
+                        \Posit32::Sqrt(Posit32).0.conditional12\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.1\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_14\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_17\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_15\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.3369
+                    when \Posit32::Sqrt(Posit32).0._State_18\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.11\) + (\Posit32::Sqrt(Posit32).0.binaryOperationResult.12\);
+                        \Posit32::Sqrt(Posit32).0.num6\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num7;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num7 = (ulong)(1073741824uL | (num5 << 2 >> 34));
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num5\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.15\ := SmartResize(shift_right(\Posit32::Sqrt(Posit32).0.binaryOperationResult.14\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_19\;
+                        -- Clock cycles needed to complete this state (approximation): 0.984
+                    when \Posit32::Sqrt(Posit32).0._State_19\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.16\ := to_unsigned(1073741824, 64) or (\Posit32::Sqrt(Posit32).0.binaryOperationResult.15\);
+                        \Posit32::Sqrt(Posit32).0.num7\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.16\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num8;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int remainderOperand36;
+                        -- num8 = num6 >> 1;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.17\ := shift_right(\Posit32::Sqrt(Posit32).0.num6\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
+                        \Posit32::Sqrt(Posit32).0.num8\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.17\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num9;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- remainderOperand36 = (int)(num);
+                        -- num9 = num7 << 32 + (num6 & 1);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.remainderOperand36\ := SmartResize((\Posit32::Sqrt(Posit32).0.num\), 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- num8 = (int)(remainderOperand36 - remainderOperand36 / 4 * 4);
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.16\ := \Posit32::Sqrt(Posit32).0.remainderOperand36\ / to_signed(4, 32);
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.17\ := SmartResize(\Posit32::Sqrt(Posit32).0.binaryOperationResult.16\ * to_signed(4, 32), 32);
-                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_22\;
-                        -- Clock cycles needed to complete this state (approximation): 0.92955
-                    when \Posit32::Sqrt(Posit32).0._State_18\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\ := \Posit32::Sqrt(Posit32).0.num6\ <= \Posit32::Sqrt(Posit32).0.num2\;
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_20\ and ends in state \Posit32::Sqrt(Posit32).0._State_21\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_19\.
-
-                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.9\) then 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_20\;
-                        else 
-                            -- There was no false branch, so going directly to the state after the if-else.
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_19\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.53625
-                    when \Posit32::Sqrt(Posit32).0._State_19\ => 
-                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_18\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = num2 + num2;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\ := \Posit32::Sqrt(Posit32).0.num2\ + \Posit32::Sqrt(Posit32).0.num2\;
-                        \Posit32::Sqrt(Posit32).0.num2\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.13\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- num5 = num5 >> 1;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\ := shift_right(\Posit32::Sqrt(Posit32).0.num5\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
-                        \Posit32::Sqrt(Posit32).0.num5\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.14\;
-                        -- Returning to the repeated state of the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_15\ if the loop wasn't exited with a state change.
-                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_19\) then 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_16\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.6861
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.18\ := \Posit32::Sqrt(Posit32).0.num6\ and to_signed(1, 32);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_20\;
+                        -- Clock cycles needed to complete this state (approximation): 0.6405
                     when \Posit32::Sqrt(Posit32).0._State_20\ => 
-                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_18\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	num4 = num6 + num5;
-                        -- 	num2 = num2 - num6;
-                        -- 	num3 = num3 + num5;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num4 = num6 + num5;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\ := \Posit32::Sqrt(Posit32).0.num6\ + \Posit32::Sqrt(Posit32).0.num5\;
-                        \Posit32::Sqrt(Posit32).0.num4\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = num2 - num6;
-                        -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := \Posit32::Sqrt(Posit32).0.num2\ - \Posit32::Sqrt(Posit32).0.num6\;
-                        \Posit32::Sqrt(Posit32).0.num2\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3 = num3 + num5;
-                        -- 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.19\ := to_signed(32, 32) + (\Posit32::Sqrt(Posit32).0.binaryOperationResult.18\);
                         \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_21\;
-                        -- Clock cycles needed to complete this state (approximation): 0.7545
+                        -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32::Sqrt(Posit32).0._State_21\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\ := \Posit32::Sqrt(Posit32).0.num3\ + \Posit32::Sqrt(Posit32).0.num5\;
-                        \Posit32::Sqrt(Posit32).0.num3\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\;
-                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_18\.
-                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_21\) then 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_19\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3981
-                    when \Posit32::Sqrt(Posit32).0._State_22\ => 
-                        -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.18\ := \Posit32::Sqrt(Posit32).0.remainderOperand36\ - \Posit32::Sqrt(Posit32).0.binaryOperationResult.17\;
-                        \Posit32::Sqrt(Posit32).0.num8\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.18\);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num7\, to_integer(unsigned(SmartResize(\Posit32::Sqrt(Posit32).0.binaryOperationResult.19\, 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.num9\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num8 < 0) {
-                        -- 	num7 = num7 - 1;
-                        -- 	num8 = num8 + 4;
+                        -- ulong num10;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num10 = 0uL;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num10\ := to_unsigned(0, 64);
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num11;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num11 = 0uL;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num11\ := to_unsigned(0, 64);
+                        -- The following section was transformed from the .NET statement below:
+                        -- int num12;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num12 = 0;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num12\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num12 < 29) {
+                        -- 	num11 = (num11 << 2) | (num9 >> 62);
+                        -- 	num9 = num9 << 2;
+                        -- 	num10 = num10 << 1;
+                        -- 	ulong num13;
+                        -- 	num13 = (ulong)((num10 << 1) + 1uL);
+                        -- 	if (num11 >= num13) {
+                        -- 		num11 = num11 - num13;
+                        -- 		num10 = (ulong)(num10 + 1uL);
+                        -- 	}
+                        -- 	num12 = num12 + 1;
                         -- }
                         -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.19\ := \Posit32::Sqrt(Posit32).0.num8\ < to_signed(0, 32);
-
-                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_24\ and ends in state \Posit32::Sqrt(Posit32).0._State_24\.
-                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_23\.
-
-                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.19\) then 
+                        -- Starting a while loop.
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_22\;
+                        -- Clock cycles needed to complete this state (approximation): 0.61905
+                    when \Posit32::Sqrt(Posit32).0._State_22\ => 
+                        -- Repeated state of the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_21\.
+                        -- The while loop's condition:
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\ := \Posit32::Sqrt(Posit32).0.num12\ < to_signed(29, 32);
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.21\) then 
+                            -- The following section was transformed from the .NET statement below:
+                            -- {
+                            -- 	num11 = (num11 << 2) | (num9 >> 62);
+                            -- 	num9 = num9 << 2;
+                            -- 	num10 = num10 << 1;
+                            -- 	ulong num13;
+                            -- 	num13 = (ulong)((num10 << 1) + 1uL);
+                            -- 	if (num11 >= num13) {
+                            -- 		num11 = num11 - num13;
+                            -- 		num10 = (ulong)(num10 + 1uL);
+                            -- 	}
+                            -- 	num12 = num12 + 1;
+                            -- }
+                            -- 
+                            -- The following section was transformed from the .NET statement below:
+                            -- num11 = (num11 << 2) | (num9 >> 62);
+                            -- 
+                            \Posit32::Sqrt(Posit32).0.binaryOperationResult.22\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num11\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_24\;
                         else 
-                            -- There was no false branch, so going directly to the state after the if-else.
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_23\;
                         end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.82155
+                        -- Clock cycles needed to complete this state (approximation): 0.63435
                     when \Posit32::Sqrt(Posit32).0._State_23\ => 
-                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_22\.
+                        -- State after the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_21\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object34;
+                        -- ulong num14;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object34 = new Posit32 (Posit32.AssemblePositBitsWithRounding (false, num7, (uint)num8, num3), true);
+                        -- if (num8 >= 120) {
+                        -- 	num14 = 2147483647uL;
+                        -- } else {
+                        -- 	int num15;
+                        -- 	num15 = num8 >> 2;
+                        -- 	ulong num16;
+                        -- 	ulong conditional13;
+                        -- 	if ((num15 >= 0)) {
+                        -- 		conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 	} else {
+                        -- 		conditional13 = (9223372036854775808uL >> -num15);
+                        -- 	}
+                        -- 	num16 = (conditional13);
+                        -- 	int num17;
+                        -- 	int conditional14;
+                        -- 	if ((num15 >= 0)) {
+                        -- 		conditional14 = (num15 + 2);
+                        -- 	} else {
+                        -- 		conditional14 = (1 - num15);
+                        -- 	}
+                        -- 	num17 = (conditional14);
+                        -- 	ulong num18;
+                        -- 	num18 = (ulong)((long)(num8 & 3) << 62) | (((num10 << 35) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num19;
+                        -- 	num19 = num16 | (num18 >> num17);
+                        -- 	num14 = num19 >> 33;
+                        -- 	if ((num19 & 4294967296uL) != 0uL && (num11 != 0uL || (num19 & 4294967295uL) != 0uL || (num14 & 1uL) != 0uL)) {
+                        -- 		num14 = (ulong)(num14 + 1uL);
+                        -- 	}
+                        -- }
                         -- 
-                        -- Initializing record fields to their defaults.
-                        \Posit32::Sqrt(Posit32).0.object34\.\IsNull\ := false;
-                        \Posit32::Sqrt(Posit32).0.object34\.\PositBits\ := to_unsigned(0, 32);
-                        -- Invoking the target's constructor.
-                        -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32)
-                        \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).signBit.parameter.Out.0\ <= false;
-                        \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).regimeKValue.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.num7\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).exponentBits.parameter.Out.0\ <= unsigned(\Posit32::Sqrt(Posit32).0.num8\);
-                        \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).fractionBits.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.num3\;
-                        \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Started.0\ <= true;
-                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_25\;
-                        -- Clock cycles needed to complete this state (approximation): 0
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.33\ := \Posit32::Sqrt(Posit32).0.num8\ >= to_signed(120, 32);
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_30\ and ends in state \Posit32::Sqrt(Posit32).0._State_30\.
+                        --     * The false branch starts in state \Posit32::Sqrt(Posit32).0._State_31\ and ends in state \Posit32::Sqrt(Posit32).0._State_47\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_29\.
+
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.33\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_30\;
+                        else 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_31\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \Posit32::Sqrt(Posit32).0._State_24\ => 
-                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_22\.
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.23\ := SmartResize(shift_right(\Posit32::Sqrt(Posit32).0.num9\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.24\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.22\) or (\Posit32::Sqrt(Posit32).0.binaryOperationResult.23\);
+                        \Posit32::Sqrt(Posit32).0.num11\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.24\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- num9 = num9 << 2;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.25\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num9\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.num9\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.25\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- num10 = num10 << 1;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_25\;
+                        -- Clock cycles needed to complete this state (approximation): 0.9945
+                    when \Posit32::Sqrt(Posit32).0._State_25\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.26\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num10\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.num10\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.26\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num13;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num13 = (ulong)((num10 << 1) + 1uL);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.27\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num10\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.28\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.27\) + to_unsigned(1, 64);
+                        \Posit32::Sqrt(Posit32).0.num13\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.28\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (num11 >= num13) {
+                        -- 	num11 = num11 - num13;
+                        -- 	num10 = (ulong)(num10 + 1uL);
+                        -- }
+                        -- 
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_26\;
+                        -- Clock cycles needed to complete this state (approximation): 0.79635
+                    when \Posit32::Sqrt(Posit32).0._State_26\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.29\ := \Posit32::Sqrt(Posit32).0.num11\ >= \Posit32::Sqrt(Posit32).0.num13\;
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_28\ and ends in state \Posit32::Sqrt(Posit32).0._State_28\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_27\.
+
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.29\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_28\;
+                        else 
+                            -- There was no false branch, so going directly to the state after the if-else.
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_27\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.66825
+                    when \Posit32::Sqrt(Posit32).0._State_27\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_26\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- num12 = num12 + 1;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.32\ := \Posit32::Sqrt(Posit32).0.num12\ + to_signed(1, 32);
+                        \Posit32::Sqrt(Posit32).0.num12\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.32\;
+                        -- Returning to the repeated state of the while loop which was started in state \Posit32::Sqrt(Posit32).0._State_21\ if the loop wasn't exited with a state change.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_27\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_22\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.3981
+                    when \Posit32::Sqrt(Posit32).0._State_28\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num7 = num7 - 1;
-                        -- 	num8 = num8 + 4;
+                        -- 	num11 = num11 - num13;
+                        -- 	num10 = (ulong)(num10 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7 = num7 - 1;
+                        -- num11 = num11 - num13;
                         -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\ := \Posit32::Sqrt(Posit32).0.num7\ - to_signed(1, 32);
-                        \Posit32::Sqrt(Posit32).0.num7\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.20\;
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.30\ := \Posit32::Sqrt(Posit32).0.num11\ - \Posit32::Sqrt(Posit32).0.num13\;
+                        \Posit32::Sqrt(Posit32).0.num11\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num8 = num8 + 4;
+                        -- num10 = (ulong)(num10 + 1uL);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\ := \Posit32::Sqrt(Posit32).0.num8\ + to_signed(4, 32);
-                        \Posit32::Sqrt(Posit32).0.num8\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.21\;
-                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_22\.
-                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_24\) then 
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_23\;
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.31\ := \Posit32::Sqrt(Posit32).0.num10\ + to_unsigned(1, 64);
+                        \Posit32::Sqrt(Posit32).0.num10\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.31\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_26\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_28\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_27\;
                         end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.7545
-                    when \Posit32::Sqrt(Posit32).0._State_25\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32)
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Finished.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.return.6\ := \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).return.0\;
-                            -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                            \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object34\;
-                            \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.return.6\;
-                            \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
-                            \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
-                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_26\;
+                        -- Clock cycles needed to complete this state (approximation): 0.8985
+                    when \Posit32::Sqrt(Posit32).0._State_29\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_23\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- Posit32 object27;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- object27 = new Posit32 ((uint)num14, true);
+                        -- 
+                        -- Initializing record fields to their defaults.
+                        \Posit32::Sqrt(Posit32).0.object27\.\IsNull\ := false;
+                        \Posit32::Sqrt(Posit32).0.object27\.\PositBits\ := to_unsigned(0, 32);
+                        -- Invoking the target's constructor.
+                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object27\;
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= SmartResize(\Posit32::Sqrt(Posit32).0.num14\, 32);
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_49\;
+                        -- Clock cycles needed to complete this state (approximation): 0
+                    when \Posit32::Sqrt(Posit32).0._State_30\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_23\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	num14 = 2147483647uL;
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num14 = 2147483647uL;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num14\ := to_unsigned(2147483647, 64);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_23\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_30\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_29\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::Sqrt(Posit32).0._State_26\ => 
+                    when \Posit32::Sqrt(Posit32).0._State_31\ => 
+                        -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_23\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	int num15;
+                        -- 	num15 = num8 >> 2;
+                        -- 	ulong num16;
+                        -- 	ulong conditional13;
+                        -- 	if ((num15 >= 0)) {
+                        -- 		conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 	} else {
+                        -- 		conditional13 = (9223372036854775808uL >> -num15);
+                        -- 	}
+                        -- 	num16 = (conditional13);
+                        -- 	int num17;
+                        -- 	int conditional14;
+                        -- 	if ((num15 >= 0)) {
+                        -- 		conditional14 = (num15 + 2);
+                        -- 	} else {
+                        -- 		conditional14 = (1 - num15);
+                        -- 	}
+                        -- 	num17 = (conditional14);
+                        -- 	ulong num18;
+                        -- 	num18 = (ulong)((long)(num8 & 3) << 62) | (((num10 << 35) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num19;
+                        -- 	num19 = num16 | (num18 >> num17);
+                        -- 	num14 = num19 >> 33;
+                        -- 	if ((num19 & 4294967296uL) != 0uL && (num11 != 0uL || (num19 & 4294967295uL) != 0uL || (num14 & 1uL) != 0uL)) {
+                        -- 		num14 = (ulong)(num14 + 1uL);
+                        -- 	}
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- int num15;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num15 = num8 >> 2;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.34\ := shift_right(\Posit32::Sqrt(Posit32).0.num8\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \Posit32::Sqrt(Posit32).0.num15\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.34\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num16;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong conditional13;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num15 >= 0)) {
+                        -- 	conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- } else {
+                        -- 	conditional13 = (9223372036854775808uL >> -num15);
+                        -- }
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.35\ := \Posit32::Sqrt(Posit32).0.num15\ >= to_signed(0, 32);
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_33\ and ends in state \Posit32::Sqrt(Posit32).0._State_34\.
+                        --     * The false branch starts in state \Posit32::Sqrt(Posit32).0._State_35\ and ends in state \Posit32::Sqrt(Posit32).0._State_36\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_32\.
+
+                        if ((\Posit32::Sqrt(Posit32).0.binaryOperationResult.35\)) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_33\;
+                        else 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_35\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.7563
+                    when \Posit32::Sqrt(Posit32).0._State_32\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_31\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- num16 = (conditional13);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num16\ := (\Posit32::Sqrt(Posit32).0.conditional13\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- int num17;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- int conditional14;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num15 >= 0)) {
+                        -- 	conditional14 = (num15 + 2);
+                        -- } else {
+                        -- 	conditional14 = (1 - num15);
+                        -- }
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.39\ := \Posit32::Sqrt(Posit32).0.num15\ >= to_signed(0, 32);
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_38\ and ends in state \Posit32::Sqrt(Posit32).0._State_38\.
+                        --     * The false branch starts in state \Posit32::Sqrt(Posit32).0._State_39\ and ends in state \Posit32::Sqrt(Posit32).0._State_39\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_37\.
+
+                        if ((\Posit32::Sqrt(Posit32).0.binaryOperationResult.39\)) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_38\;
+                        else 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_39\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.4818
+                    when \Posit32::Sqrt(Posit32).0._State_33\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_31\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 
+                        -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.36\ := \Posit32::Sqrt(Posit32).0.num15\ + to_signed(1, 32);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_34\;
+                        -- Clock cycles needed to complete this state (approximation): 0.60015
+                    when \Posit32::Sqrt(Posit32).0._State_34\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.37\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32::Sqrt(Posit32).0.binaryOperationResult.36\, 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0.unaryOperationResult.2\ := not((\Posit32::Sqrt(Posit32).0.binaryOperationResult.37\));
+                        \Posit32::Sqrt(Posit32).0.conditional13\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.2\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_31\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_34\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_32\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.8055
+                    when \Posit32::Sqrt(Posit32).0._State_35\ => 
+                        -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_31\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	conditional13 = (9223372036854775808uL >> -num15);
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- conditional13 = (9223372036854775808uL >> -num15);
+                        -- 
+                        -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
+                        \Posit32::Sqrt(Posit32).0.unaryOperationResult.3\ := -\Posit32::Sqrt(Posit32).0.num15\;
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_36\;
+                        -- Clock cycles needed to complete this state (approximation): 0.3369
+                    when \Posit32::Sqrt(Posit32).0._State_36\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.38\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32::Sqrt(Posit32).0.unaryOperationResult.3\, 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0.conditional13\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.38\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_31\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_36\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_32\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.8055
+                    when \Posit32::Sqrt(Posit32).0._State_37\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_32\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- num17 = (conditional14);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.num17\ := (\Posit32::Sqrt(Posit32).0.conditional14\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num18;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num18 = (ulong)((long)(num8 & 3) << 62) | (((num10 << 35) & 9223372036854775807uL) >> 1);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.42\ := SmartResize(\Posit32::Sqrt(Posit32).0.num8\ and to_signed(3, 32), 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.43\ := SmartResize(unsigned(shift_left((\Posit32::Sqrt(Posit32).0.binaryOperationResult.42\), to_integer(unsigned(SmartResize(to_signed(62, 32), 6))))), 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.44\ := SmartResize(shift_left(\Posit32::Sqrt(Posit32).0.num10\, to_integer(unsigned(SmartResize(to_signed(35, 32), 6)))), 64);
+                        -- Since the integer literal 9223372036854775807 was out of the VHDL integer range it was substituted with a binary literal (111111111111111111111111111111111111111111111111111111111111111).
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.45\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.44\) and "0111111111111111111111111111111111111111111111111111111111111111";
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_40\;
+                        -- Clock cycles needed to complete this state (approximation): 0.6303
+                    when \Posit32::Sqrt(Posit32).0._State_38\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_32\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	conditional14 = (num15 + 2);
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- conditional14 = (num15 + 2);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.40\ := \Posit32::Sqrt(Posit32).0.num15\ + to_signed(2, 32);
+                        \Posit32::Sqrt(Posit32).0.conditional14\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.40\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_32\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_38\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_37\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.3981
+                    when \Posit32::Sqrt(Posit32).0._State_39\ => 
+                        -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_32\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	conditional14 = (1 - num15);
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- conditional14 = (1 - num15);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.41\ := to_signed(1, 32) - \Posit32::Sqrt(Posit32).0.num15\;
+                        \Posit32::Sqrt(Posit32).0.conditional14\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.41\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_32\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_39\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_37\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.3564
+                    when \Posit32::Sqrt(Posit32).0._State_40\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.46\ := SmartResize(shift_right((\Posit32::Sqrt(Posit32).0.binaryOperationResult.45\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.47\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.43\) or (\Posit32::Sqrt(Posit32).0.binaryOperationResult.46\);
+                        \Posit32::Sqrt(Posit32).0.num18\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.47\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num19;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num19 = num16 | (num18 >> num17);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_41\;
+                        -- Clock cycles needed to complete this state (approximation): 0.6897
+                    when \Posit32::Sqrt(Posit32).0._State_41\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.48\ := SmartResize(shift_right(\Posit32::Sqrt(Posit32).0.num18\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32::Sqrt(Posit32).0.num17\, 64), 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_42\;
+                        -- Clock cycles needed to complete this state (approximation): 0.8055
+                    when \Posit32::Sqrt(Posit32).0._State_42\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.49\ := \Posit32::Sqrt(Posit32).0.num16\ or (\Posit32::Sqrt(Posit32).0.binaryOperationResult.48\);
+                        \Posit32::Sqrt(Posit32).0.num19\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.49\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- num14 = num19 >> 33;
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.50\ := SmartResize(shift_right(\Posit32::Sqrt(Posit32).0.num19\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
+                        \Posit32::Sqrt(Posit32).0.num14\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.50\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19 & 4294967296uL) != 0uL && (num11 != 0uL || (num19 & 4294967295uL) != 0uL || (num14 & 1uL) != 0uL)) {
+                        -- 	num14 = (ulong)(num14 + 1uL);
+                        -- }
+                        -- 
+                        -- Since the integer literal 4294967296 was out of the VHDL integer range it was substituted with a binary literal (100000000000000000000000000000000).
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_43\;
+                        -- Clock cycles needed to complete this state (approximation): 0.9195
+                    when \Posit32::Sqrt(Posit32).0._State_43\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.51\ := \Posit32::Sqrt(Posit32).0.num19\ and "0000000000000000000000000000000100000000000000000000000000000000";
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.52\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.51\) /= to_unsigned(0, 64);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_44\;
+                        -- Clock cycles needed to complete this state (approximation): 0.6591
+                    when \Posit32::Sqrt(Posit32).0._State_44\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.53\ := \Posit32::Sqrt(Posit32).0.num11\ /= to_unsigned(0, 64);
+                        -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.54\ := \Posit32::Sqrt(Posit32).0.num19\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_45\;
+                        -- Clock cycles needed to complete this state (approximation): 0.6591
+                    when \Posit32::Sqrt(Posit32).0._State_45\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.55\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.54\) /= to_unsigned(0, 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.56\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.53\ or \Posit32::Sqrt(Posit32).0.binaryOperationResult.55\;
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.57\ := \Posit32::Sqrt(Posit32).0.num14\ and to_unsigned(1, 64);
+                        \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_46\;
+                        -- Clock cycles needed to complete this state (approximation): 0.7785
+                    when \Posit32::Sqrt(Posit32).0._State_46\ => 
+                        -- This state was added because the previous state would go over one clock cycle with any more operations.
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.58\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.57\) /= to_unsigned(0, 64);
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.59\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.56\ or \Posit32::Sqrt(Posit32).0.binaryOperationResult.58\;
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.60\ := \Posit32::Sqrt(Posit32).0.binaryOperationResult.52\ and (\Posit32::Sqrt(Posit32).0.binaryOperationResult.59\);
+
+                        -- This if-else was transformed from a .NET if-else. It spans across multiple states:
+                        --     * The true branch starts in state \Posit32::Sqrt(Posit32).0._State_48\ and ends in state \Posit32::Sqrt(Posit32).0._State_48\.
+                        --     * Execution after either branch will continue in the following state: \Posit32::Sqrt(Posit32).0._State_47\.
+
+                        if (\Posit32::Sqrt(Posit32).0.binaryOperationResult.60\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_48\;
+                        else 
+                            -- There was no false branch, so going directly to the state after the if-else.
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_47\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.675
+                    when \Posit32::Sqrt(Posit32).0._State_47\ => 
+                        -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_46\.
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_23\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_47\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_29\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0
+                    when \Posit32::Sqrt(Posit32).0._State_48\ => 
+                        -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_46\.
+                        -- The following section was transformed from the .NET statement below:
+                        -- {
+                        -- 	num14 = (ulong)(num14 + 1uL);
+                        -- }
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num14 = (ulong)(num14 + 1uL);
+                        -- 
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.61\ := \Posit32::Sqrt(Posit32).0.num14\ + to_unsigned(1, 64);
+                        \Posit32::Sqrt(Posit32).0.num14\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.61\);
+                        -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_46\.
+                        if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_48\) then 
+                            \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_47\;
+                        end if;
+                        -- Clock cycles needed to complete this state (approximation): 0.49995
+                    when \Posit32::Sqrt(Posit32).0._State_49\ => 
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.object34\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32::Sqrt(Posit32).0.object27\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object34;
+                            -- return object27;
                             -- 
-                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object34\;
+                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object27\;
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5225,7 +2227,7 @@ begin
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0._State\: \Posit32 Posit32::op_Division(Posit32,Posit32).0._States\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0._State_0\;
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.object35\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
@@ -5263,14 +2265,14 @@ begin
                         \Posit32 Posit32::op_Division(Posit32,Posit32).0.left\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.left.parameter.In\;
                         \Posit32 Posit32::op_Division(Posit32,Posit32).0.right\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.right.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object35;
+                        -- Posit32 object28;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object35 = new Posit32 (Posit32.DivideBits (left.PositBits, right.PositBits), true);
+                        -- object28 = new Posit32 (Posit32.DivideBits (left.PositBits, right.PositBits), true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object35\.\IsNull\ := false;
-                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object35\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\.\IsNull\ := false;
+                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::DivideBits(System.UInt32,System.UInt32)
                         \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32).leftBits.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.left\.\PositBits\;
@@ -5284,7 +2286,7 @@ begin
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32)._Started.0\ <= false;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.return.0\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32).return.0\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object35\;
+                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.return.0\;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -5295,11 +2297,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.object35\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object35;
+                            -- return object28;
                             -- 
-                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.return\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object35\;
+                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.return\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5328,17 +2330,17 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.8\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.9\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional22\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional15\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num2\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional23\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional16\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num3\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.10\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.flag3\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.11\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional24\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional17\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.12\: boolean := false;
@@ -5348,7 +2350,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.16\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional25\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional18\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
@@ -5363,7 +2365,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.flag4\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.25\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num10\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional26\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional19\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.26\: boolean := false;
@@ -5373,7 +2375,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.29\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional27\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
@@ -5402,7 +2404,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.48\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num20\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional28\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional21\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.49\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -5410,7 +2412,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num21\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional29\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional22\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.53\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\: signed(31 downto 0) := to_signed(0, 32);
@@ -5436,7 +2438,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.73\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num24\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional30\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional23\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.75\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.return.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
@@ -5463,17 +2465,17 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.8\ := to_signed(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.9\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.num\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := to_unsigned(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional15\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.return.0\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.num2\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := to_unsigned(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional16\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.return.1\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.num3\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.10\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.flag3\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.11\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.num4\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional24\ := to_unsigned(0, 64);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional17\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num5\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.12\ := false;
@@ -5483,7 +2485,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.15\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.16\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num7\ := to_signed(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional25\ := to_signed(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional18\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\ := to_signed(0, 32);
@@ -5498,7 +2500,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.flag4\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.25\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.num10\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional26\ := to_unsigned(0, 64);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional19\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num11\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.26\ := false;
@@ -5508,7 +2510,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.29\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.30\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num13\ := to_signed(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional27\ := to_signed(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional20\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\ := to_signed(0, 32);
@@ -5537,7 +2539,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.num19\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.48\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.num20\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional28\ := to_unsigned(0, 64);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional21\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.49\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\ := to_unsigned(0, 64);
@@ -5545,7 +2547,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num21\ := to_signed(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional29\ := to_signed(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.53\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\ := to_signed(0, 32);
@@ -5571,7 +2573,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.73\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.74\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num24\ := to_unsigned(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional30\ := to_unsigned(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.75\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.return.2\ := to_unsigned(0, 32);
             else 
@@ -5709,13 +2711,13 @@ begin
                         -- ulong num;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional22;
+                        -- uint conditional15;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag) {
-                        -- 	conditional22 = Posit32.GetTwosComplement (leftBits);
+                        -- 	conditional15 = Posit32.GetTwosComplement (leftBits);
                         -- } else {
-                        -- 	conditional22 = leftBits;
+                        -- 	conditional15 = leftBits;
                         -- }
                         -- 
 
@@ -5733,20 +2735,20 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_9\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num = (conditional22);
+                        -- num = (conditional15);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional22\), 64);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional15\), 64);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num2;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional23;
+                        -- uint conditional16;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag2) {
-                        -- 	conditional23 = Posit32.GetTwosComplement (rightBits);
+                        -- 	conditional16 = Posit32.GetTwosComplement (rightBits);
                         -- } else {
-                        -- 	conditional23 = rightBits;
+                        -- 	conditional16 = rightBits;
                         -- }
                         -- 
 
@@ -5765,11 +2767,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22 = Posit32.GetTwosComplement (leftBits);
+                        -- 	conditional15 = Posit32.GetTwosComplement (leftBits);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22 = Posit32.GetTwosComplement (leftBits);
+                        -- conditional15 = Posit32.GetTwosComplement (leftBits);
                         -- 
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
                         \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.leftBits\;
@@ -5781,7 +2783,7 @@ begin
                         if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
                             \Posit32::DivideBits(UInt32,UInt32).0.return.0\ := \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := \Posit32::DivideBits(UInt32,UInt32).0.return.0\;
+                            \Posit32::DivideBits(UInt32,UInt32).0.conditional15\ := \Posit32::DivideBits(UInt32,UInt32).0.return.0\;
                             -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                             if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_11\) then 
                                 \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_9\;
@@ -5792,13 +2794,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22 = leftBits;
+                        -- 	conditional15 = leftBits;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22 = leftBits;
+                        -- conditional15 = leftBits;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := \Posit32::DivideBits(UInt32,UInt32).0.leftBits\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional15\ := \Posit32::DivideBits(UInt32,UInt32).0.leftBits\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_12\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_9\;
@@ -5807,9 +2809,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_13\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_9\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2 = (conditional23);
+                        -- num2 = (conditional16);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num2\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional23\), 64);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num2\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional16\), 64);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num3;
                         -- 
@@ -5831,13 +2833,13 @@ begin
                         -- ulong num4;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional24;
+                        -- ulong conditional17;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag3) {
-                        -- 	conditional24 = (~num3);
+                        -- 	conditional17 = (~num3);
                         -- } else {
-                        -- 	conditional24 = num3;
+                        -- 	conditional17 = num3;
                         -- }
                         -- 
 
@@ -5856,11 +2858,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_9\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional23 = Posit32.GetTwosComplement (rightBits);
+                        -- 	conditional16 = Posit32.GetTwosComplement (rightBits);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23 = Posit32.GetTwosComplement (rightBits);
+                        -- conditional16 = Posit32.GetTwosComplement (rightBits);
                         -- 
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
                         \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.rightBits\;
@@ -5872,7 +2874,7 @@ begin
                         if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
                             \Posit32::DivideBits(UInt32,UInt32).0.return.1\ := \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := \Posit32::DivideBits(UInt32,UInt32).0.return.1\;
+                            \Posit32::DivideBits(UInt32,UInt32).0.conditional16\ := \Posit32::DivideBits(UInt32,UInt32).0.return.1\;
                             -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_9\.
                             if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_15\) then 
                                 \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_13\;
@@ -5883,13 +2885,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_9\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional23 = rightBits;
+                        -- 	conditional16 = rightBits;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23 = rightBits;
+                        -- conditional16 = rightBits;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := \Posit32::DivideBits(UInt32,UInt32).0.rightBits\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional16\ := \Posit32::DivideBits(UInt32,UInt32).0.rightBits\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_9\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_16\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_13\;
@@ -5898,9 +2900,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_17\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4 = (conditional24);
+                        -- num4 = (conditional17);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num4\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional24\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num4\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional17\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num5;
                         -- 
@@ -5921,14 +2923,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional24 = (~num3);
+                        -- 	conditional17 = (~num3);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional24 = (~num3);
+                        -- conditional17 = (~num3);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\ := not(\Posit32::DivideBits(UInt32,UInt32).0.num3\);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional24\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional17\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_13\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_18\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_17\;
@@ -5938,13 +2940,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional24 = num3;
+                        -- 	conditional17 = num3;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional24 = num3;
+                        -- conditional17 = num3;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional24\ := \Posit32::DivideBits(UInt32,UInt32).0.num3\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional17\ := \Posit32::DivideBits(UInt32,UInt32).0.num3\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_13\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_19\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_17\;
@@ -6003,13 +3005,13 @@ begin
                         -- int num7;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional25;
+                        -- int conditional18;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag3) {
-                        -- 	conditional25 = (num5 - 1);
+                        -- 	conditional18 = (num5 - 1);
                         -- } else {
-                        -- 	conditional25 = (-num5);
+                        -- 	conditional18 = (-num5);
                         -- }
                         -- 
 
@@ -6027,9 +3029,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_24\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num7 = ((conditional25) << 2) + (int)(num6 >> 62);
+                        -- num7 = ((conditional18) << 2) + (int)(num6 >> 62);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional25\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional18\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.19\ := signed(SmartResize(shift_right(\Posit32::DivideBits(UInt32,UInt32).0.num6\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
@@ -6037,14 +3039,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional25 = (num5 - 1);
+                        -- 	conditional18 = (num5 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional25 = (num5 - 1);
+                        -- conditional18 = (num5 - 1);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\ := \Posit32::DivideBits(UInt32,UInt32).0.num5\ - to_signed(1, 32);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional25\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional18\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_23\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_25\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_24\;
@@ -6054,14 +3056,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional25 = (-num5);
+                        -- 	conditional18 = (-num5);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional25 = (-num5);
+                        -- conditional18 = (-num5);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\ := -\Posit32::DivideBits(UInt32,UInt32).0.num5\;
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional25\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional18\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_23\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_26\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_24\;
@@ -6110,13 +3112,13 @@ begin
                         -- ulong num10;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional26;
+                        -- ulong conditional19;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag4) {
-                        -- 	conditional26 = (~num9);
+                        -- 	conditional19 = (~num9);
                         -- } else {
-                        -- 	conditional26 = num9;
+                        -- 	conditional19 = num9;
                         -- }
                         -- 
 
@@ -6134,9 +3136,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_30\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num10 = (conditional26);
+                        -- num10 = (conditional19);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num10\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional26\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num10\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional19\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num11;
                         -- 
@@ -6157,14 +3159,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional26 = (~num9);
+                        -- 	conditional19 = (~num9);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional26 = (~num9);
+                        -- conditional19 = (~num9);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\ := not(\Posit32::DivideBits(UInt32,UInt32).0.num9\);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional26\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional19\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_29\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_31\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_30\;
@@ -6174,13 +3176,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional26 = num9;
+                        -- 	conditional19 = num9;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional26 = num9;
+                        -- conditional19 = num9;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional26\ := \Posit32::DivideBits(UInt32,UInt32).0.num9\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional19\ := \Posit32::DivideBits(UInt32,UInt32).0.num9\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_29\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_32\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_30\;
@@ -6239,13 +3241,13 @@ begin
                         -- int num13;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional27;
+                        -- int conditional20;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag4) {
-                        -- 	conditional27 = (num11 - 1);
+                        -- 	conditional20 = (num11 - 1);
                         -- } else {
-                        -- 	conditional27 = (-num11);
+                        -- 	conditional20 = (-num11);
                         -- }
                         -- 
 
@@ -6263,9 +3265,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_37\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num13 = ((conditional27) << 2) + (int)(num12 >> 62);
+                        -- num13 = ((conditional20) << 2) + (int)(num12 >> 62);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional27\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional20\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.33\ := signed(SmartResize(shift_right(\Posit32::DivideBits(UInt32,UInt32).0.num12\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_40\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
@@ -6273,14 +3275,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional27 = (num11 - 1);
+                        -- 	conditional20 = (num11 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional27 = (num11 - 1);
+                        -- conditional20 = (num11 - 1);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\ := \Posit32::DivideBits(UInt32,UInt32).0.num11\ - to_signed(1, 32);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional27\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional20\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_36\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_38\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_37\;
@@ -6290,14 +3292,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional27 = (-num11);
+                        -- 	conditional20 = (-num11);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional27 = (-num11);
+                        -- conditional20 = (-num11);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\ := -\Posit32::DivideBits(UInt32,UInt32).0.num11\;
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional27\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional20\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_36\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_39\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_37\;
@@ -6408,21 +3410,21 @@ begin
                         -- 	int num19;
                         -- 	num19 = num17 >> 2;
                         -- 	ulong num20;
-                        -- 	ulong conditional28;
+                        -- 	ulong conditional21;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional28 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 		conditional21 = (~(18446744073709551615uL >> num19 + 1));
                         -- 	} else {
-                        -- 		conditional28 = (9223372036854775808uL >> -num19);
+                        -- 		conditional21 = (9223372036854775808uL >> -num19);
                         -- 	}
-                        -- 	num20 = (conditional28);
+                        -- 	num20 = (conditional21);
                         -- 	int num21;
-                        -- 	int conditional29;
+                        -- 	int conditional22;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional29 = (num19 + 2);
+                        -- 		conditional22 = (num19 + 2);
                         -- 	} else {
-                        -- 		conditional29 = (1 - num19);
+                        -- 		conditional22 = (1 - num19);
                         -- 	}
-                        -- 	num21 = (conditional29);
+                        -- 	num21 = (conditional22);
                         -- 	ulong num22;
                         -- 	num22 = (ulong)((long)(num17 & 3) << 62) | (((num16 << 34) & 9223372036854775807uL) >> 1);
                         -- 	ulong num23;
@@ -6479,13 +3481,13 @@ begin
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.num24\ := SmartResize(\Posit32::DivideBits(UInt32,UInt32).0.num18\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional30;
+                        -- uint conditional23;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((flag != flag2)) {
-                        -- 	conditional30 = Posit32.GetTwosComplement (num24);
+                        -- 	conditional23 = Posit32.GetTwosComplement (num24);
                         -- } else {
-                        -- 	conditional30 = num24;
+                        -- 	conditional23 = num24;
                         -- }
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.75\ := \Posit32::DivideBits(UInt32,UInt32).0.flag\ /= \Posit32::DivideBits(UInt32,UInt32).0.flag2\;
@@ -6526,21 +3528,21 @@ begin
                         -- 	int num19;
                         -- 	num19 = num17 >> 2;
                         -- 	ulong num20;
-                        -- 	ulong conditional28;
+                        -- 	ulong conditional21;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional28 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 		conditional21 = (~(18446744073709551615uL >> num19 + 1));
                         -- 	} else {
-                        -- 		conditional28 = (9223372036854775808uL >> -num19);
+                        -- 		conditional21 = (9223372036854775808uL >> -num19);
                         -- 	}
-                        -- 	num20 = (conditional28);
+                        -- 	num20 = (conditional21);
                         -- 	int num21;
-                        -- 	int conditional29;
+                        -- 	int conditional22;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional29 = (num19 + 2);
+                        -- 		conditional22 = (num19 + 2);
                         -- 	} else {
-                        -- 		conditional29 = (1 - num19);
+                        -- 		conditional22 = (1 - num19);
                         -- 	}
-                        -- 	num21 = (conditional29);
+                        -- 	num21 = (conditional22);
                         -- 	ulong num22;
                         -- 	num22 = (ulong)((long)(num17 & 3) << 62) | (((num16 << 34) & 9223372036854775807uL) >> 1);
                         -- 	ulong num23;
@@ -6594,21 +3596,21 @@ begin
                         -- 	int num19;
                         -- 	num19 = num17 >> 2;
                         -- 	ulong num20;
-                        -- 	ulong conditional28;
+                        -- 	ulong conditional21;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional28 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 		conditional21 = (~(18446744073709551615uL >> num19 + 1));
                         -- 	} else {
-                        -- 		conditional28 = (9223372036854775808uL >> -num19);
+                        -- 		conditional21 = (9223372036854775808uL >> -num19);
                         -- 	}
-                        -- 	num20 = (conditional28);
+                        -- 	num20 = (conditional21);
                         -- 	int num21;
-                        -- 	int conditional29;
+                        -- 	int conditional22;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional29 = (num19 + 2);
+                        -- 		conditional22 = (num19 + 2);
                         -- 	} else {
-                        -- 		conditional29 = (1 - num19);
+                        -- 		conditional22 = (1 - num19);
                         -- 	}
-                        -- 	num21 = (conditional29);
+                        -- 	num21 = (conditional22);
                         -- 	ulong num22;
                         -- 	num22 = (ulong)((long)(num17 & 3) << 62) | (((num16 << 34) & 9223372036854775807uL) >> 1);
                         -- 	ulong num23;
@@ -6631,13 +3633,13 @@ begin
                         -- ulong num20;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional28;
+                        -- ulong conditional21;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num19 >= 0)) {
-                        -- 	conditional28 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 	conditional21 = (~(18446744073709551615uL >> num19 + 1));
                         -- } else {
-                        -- 	conditional28 = (9223372036854775808uL >> -num19);
+                        -- 	conditional21 = (9223372036854775808uL >> -num19);
                         -- }
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.49\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ >= to_signed(0, 32);
@@ -6656,20 +3658,20 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_54\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_53\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num20 = (conditional28);
+                        -- num20 = (conditional21);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num20\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional28\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num20\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional21\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num21;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional29;
+                        -- int conditional22;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num19 >= 0)) {
-                        -- 	conditional29 = (num19 + 2);
+                        -- 	conditional22 = (num19 + 2);
                         -- } else {
-                        -- 	conditional29 = (1 - num19);
+                        -- 	conditional22 = (1 - num19);
                         -- }
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.53\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ >= to_signed(0, 32);
@@ -6689,11 +3691,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_53\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional28 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 	conditional21 = (~(18446744073709551615uL >> num19 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional28 = (~(18446744073709551615uL >> num19 + 1));
+                        -- conditional21 = (~(18446744073709551615uL >> num19 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ + to_signed(1, 32);
@@ -6703,7 +3705,7 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\, 6) and "111111"))), 64);
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.4\ := not((\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\));
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional28\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.4\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional21\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.4\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_53\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_56\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_54\;
@@ -6713,11 +3715,11 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_53\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional28 = (9223372036854775808uL >> -num19);
+                        -- 	conditional21 = (9223372036854775808uL >> -num19);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional28 = (9223372036854775808uL >> -num19);
+                        -- conditional21 = (9223372036854775808uL >> -num19);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\ := -\Posit32::DivideBits(UInt32,UInt32).0.num19\;
@@ -6726,7 +3728,7 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_58\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\, 6) and "111111"))), 64);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional28\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional21\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_53\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_58\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_54\;
@@ -6735,9 +3737,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_59\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_54\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num21 = (conditional29);
+                        -- num21 = (conditional22);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num21\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional29\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num21\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional22\);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num22;
                         -- 
@@ -6755,14 +3757,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_54\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional29 = (num19 + 2);
+                        -- 	conditional22 = (num19 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional29 = (num19 + 2);
+                        -- conditional22 = (num19 + 2);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ + to_signed(2, 32);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional29\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_54\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_60\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_59\;
@@ -6772,14 +3774,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_54\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional29 = (1 - num19);
+                        -- 	conditional22 = (1 - num19);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional29 = (1 - num19);
+                        -- conditional22 = (1 - num19);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\ := to_signed(1, 32) - \Posit32::DivideBits(UInt32,UInt32).0.num19\;
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional29\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_54\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_61\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_59\;
@@ -6879,20 +3881,20 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_70\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return conditional30;
+                        -- return conditional23;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.return\ <= \Posit32::DivideBits(UInt32,UInt32).0.conditional30\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.return\ <= \Posit32::DivideBits(UInt32,UInt32).0.conditional23\;
                         \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_71\ => 
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional30 = Posit32.GetTwosComplement (num24);
+                        -- 	conditional23 = Posit32.GetTwosComplement (num24);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional30 = Posit32.GetTwosComplement (num24);
+                        -- conditional23 = Posit32.GetTwosComplement (num24);
                         -- 
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
                         \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.num24\;
@@ -6904,7 +3906,7 @@ begin
                         if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
                             \Posit32::DivideBits(UInt32,UInt32).0.return.2\ := \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::DivideBits(UInt32,UInt32).0.conditional30\ := \Posit32::DivideBits(UInt32,UInt32).0.return.2\;
+                            \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := \Posit32::DivideBits(UInt32,UInt32).0.return.2\;
                             -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_48\.
                             if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_72\) then 
                                 \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_70\;
@@ -6915,13 +3917,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional30 = num24;
+                        -- 	conditional23 = num24;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional30 = num24;
+                        -- conditional23 = num24;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional30\ := \Posit32::DivideBits(UInt32,UInt32).0.num24\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := \Posit32::DivideBits(UInt32,UInt32).0.num24\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_48\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_73\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_70\;
@@ -7153,835 +4155,6 @@ begin
     -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32) end
 
 
-    -- System.Void Hast::InternalInvocationProxy().System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32) start
-    \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32)\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := WaitingForStarted;
-                \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= false;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32).0
-                case \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\) then 
-                            \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningIndex.0\ := 0;
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._Started\ <= true;
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0.bits.parameter.In\ <= \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetMostSignificantOnePosition(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningState.0\ := AfterFinished;
-                                    \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetMostSignificantOnePosition(UInt32).0._Started\ <= false;
-                                    \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32).return.0\ <= \Posit32::GetMostSignificantOnePosition(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::EncodeRegimeBits(Int32).0.runningState.0\ := WaitingForStarted;
-                            \Posit32::EncodeRegimeBits(Int32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0
-                case \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\ := 0;
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0._Started\ <= true;
-                            \Posit32::GetMostSignificantOnePosition(UInt32).0.bits.parameter.In\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetMostSignificantOnePosition(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := AfterFinished;
-                                    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetMostSignificantOnePosition(UInt32).0._Started\ <= false;
-                                    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32).return.0\ <= \Posit32::GetMostSignificantOnePosition(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetMostSignificantOnePosition(UInt32).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := WaitingForStarted;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::GetMostSignificantOnePosition(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
-    -- System.Void Hast::InternalInvocationProxy().System.Byte Lombiq.Arithmetics.Posit32::GetMostSignificantOnePosition(System.UInt32) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32) start
-    -- Signal connections for System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0 (#0):
-    \Posit32::EncodeRegimeBits(Int32).0._Started\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Started.0\;
-    \Posit32::EncodeRegimeBits(Int32).0.regimeKValue.parameter.In\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).regimeKValue.parameter.Out.0\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32)._Finished.0\ <= \Posit32::EncodeRegimeBits(Int32).0._Finished\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::EncodeRegimeBits(Int32).return.0\ <= \Posit32::EncodeRegimeBits(Int32).0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::EncodeRegimeBits(System.Int32) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte) start
-    \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte)\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningState.0\ := WaitingForStarted;
-                \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0
-                case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\) then 
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\ := 0;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= true;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := AfterFinished;
-                                    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= true;
-                                    \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= false;
-                                    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\ <= \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.runningState.0\ := WaitingForStarted;
-                            \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0
-                case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\) then 
-                            \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningIndex.0\ := 0;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= true;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\ <= \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\ <= \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningState.0\ := AfterFinished;
-                                    \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= true;
-                                    \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= false;
-                                    \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\ <= \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::GetRegimeKValue().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0
-                case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\) then 
-                            \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningIndex.0\ := 0;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= true;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\ <= \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\ <= \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningState.0\ := AfterFinished;
-                                    \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= true;
-                                    \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= false;
-                                    \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\ <= \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::ExponentSize().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::ExponentSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0
-                case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\) then 
-                            \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningIndex.0\ := 0;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= true;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\ <= \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\ <= \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningState.0\ := AfterFinished;
-                                    \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= true;
-                                    \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= false;
-                                    \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\ <= \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSize().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::FractionSize().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck().0
-                case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\) then 
-                            \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningIndex.0\ := 0;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= true;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.bits.parameter.In\ <= \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).bits.parameter.Out.0\;
-                            \Posit32::LengthOfRunOfBits(UInt32,Byte).0.startingPosition.parameter.In\ <= \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).startingPosition.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::LengthOfRunOfBits(UInt32,Byte).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningState.0\ := AfterFinished;
-                                    \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= true;
-                                    \Posit32::LengthOfRunOfBits(UInt32,Byte).0._Started\ <= false;
-                                    \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte).return.0\ <= \Posit32::LengthOfRunOfBits(UInt32,Byte).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::LengthOfRunOfBits(UInt32,Byte).Posit32::FractionSizeWithoutSignCheck().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::FractionSizeWithoutSignCheck().0.Posit32::LengthOfRunOfBits(UInt32,Byte)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
-    -- System.Void Hast::InternalInvocationProxy().System.Byte Lombiq.Arithmetics.Posit32::LengthOfRunOfBits(System.UInt32,System.Byte) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16) start
-    -- Signal connections for System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32).0 (#0):
-    \Posit32::SetZero(UInt32,UInt16).0._Started\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Started.0\;
-    \Posit32::SetZero(UInt32,UInt16).0.bits.parameter.In\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).bits.parameter.Out.0\;
-    \Posit32::SetZero(UInt32,UInt16).0.index.parameter.In\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).index.parameter.Out.0\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16)._Finished.0\ <= \Posit32::SetZero(UInt32,UInt16).0._Finished\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.Posit32::SetZero(UInt32,UInt16).return.0\ <= \Posit32::SetZero(UInt32,UInt16).0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::SetZero(System.UInt32,System.UInt16) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsPositive() start
-    \Hast::InternalInvocationProxy().Posit32::IsPositive()\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningState.0\ := WaitingForStarted;
-                \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Finished.0\ <= false;
-                \Posit32::ExponentSize().0.Posit32::IsPositive()._Finished.0\ <= false;
-                \Posit32::GetExponentValue().0.Posit32::IsPositive()._Finished.0\ <= false;
-                \Posit32::FractionSize().0.Posit32::IsPositive()._Finished.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0
-                case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\) then 
-                            \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningIndex.0\ := 0;
-                            \Posit32::IsPositive().0._Started\ <= true;
-                            \Posit32::IsPositive().0.this.parameter.In\ <= \Posit32::GetRegimeKValue().0.Posit32::IsPositive().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::IsPositive().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningState.0\ := AfterFinished;
-                                    \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Finished.0\ <= true;
-                                    \Posit32::IsPositive().0._Started\ <= false;
-                                    \Posit32::GetRegimeKValue().0.Posit32::IsPositive().return.0\ <= \Posit32::IsPositive().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::GetRegimeKValue().0.Posit32::IsPositive()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0
-                case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\) then 
-                            \Posit32::ExponentSize().0.Posit32::IsPositive()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningIndex.0\ := 0;
-                            \Posit32::IsPositive().0._Started\ <= true;
-                            \Posit32::IsPositive().0.this.parameter.In\ <= \Posit32::ExponentSize().0.Posit32::IsPositive().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::IsPositive().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningState.0\ := AfterFinished;
-                                    \Posit32::ExponentSize().0.Posit32::IsPositive()._Finished.0\ <= true;
-                                    \Posit32::IsPositive().0._Started\ <= false;
-                                    \Posit32::ExponentSize().0.Posit32::IsPositive().return.0\ <= \Posit32::IsPositive().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::ExponentSize().0.Posit32::IsPositive()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::ExponentSize().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::ExponentSize().0.Posit32::IsPositive()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0
-                case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\) then 
-                            \Posit32::GetExponentValue().0.Posit32::IsPositive()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningIndex.0\ := 0;
-                            \Posit32::IsPositive().0._Started\ <= true;
-                            \Posit32::IsPositive().0.this.parameter.In\ <= \Posit32::GetExponentValue().0.Posit32::IsPositive().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::IsPositive().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningState.0\ := AfterFinished;
-                                    \Posit32::GetExponentValue().0.Posit32::IsPositive()._Finished.0\ <= true;
-                                    \Posit32::IsPositive().0._Started\ <= false;
-                                    \Posit32::GetExponentValue().0.Posit32::IsPositive().return.0\ <= \Posit32::IsPositive().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::GetExponentValue().0.Posit32::IsPositive()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::GetExponentValue().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::GetExponentValue().0.Posit32::IsPositive()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0
-                case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\) then 
-                            \Posit32::FractionSize().0.Posit32::IsPositive()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningIndex.0\ := 0;
-                            \Posit32::IsPositive().0._Started\ <= true;
-                            \Posit32::IsPositive().0.this.parameter.In\ <= \Posit32::FractionSize().0.Posit32::IsPositive().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::IsPositive().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningState.0\ := AfterFinished;
-                                    \Posit32::FractionSize().0.Posit32::IsPositive()._Finished.0\ <= true;
-                                    \Posit32::IsPositive().0._Started\ <= false;
-                                    \Posit32::FractionSize().0.Posit32::IsPositive().return.0\ <= \Posit32::IsPositive().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::FractionSize().0.Posit32::IsPositive()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::FractionSize().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::FractionSize().0.Posit32::IsPositive()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0
-                case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningIndex.0\ := 0;
-                            \Posit32::IsPositive().0._Started\ <= true;
-                            \Posit32::IsPositive().0.this.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::IsPositive().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::IsPositive().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningState.0\ := AfterFinished;
-                                    \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Finished.0\ <= true;
-                                    \Posit32::IsPositive().0._Started\ <= false;
-                                    \Posit32::Sqrt(Posit32).0.Posit32::IsPositive().return.0\ <= \Posit32::IsPositive().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::IsPositive().Posit32::Sqrt(Posit32).0.runningState.0\ := WaitingForStarted;
-                            \Posit32::Sqrt(Posit32).0.Posit32::IsPositive()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsPositive() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32) start
-    \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32)\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningState.0\ := WaitingForStarted;
-                \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue().0
-                case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\) then 
-                            \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningIndex.0\ := 0;
-                            \Posit32::GetTwosComplement(UInt32).0._Started\ <= true;
-                            \Posit32::GetTwosComplement(UInt32).0.bits.parameter.In\ <= \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetTwosComplement(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningState.0\ := AfterFinished;
-                                    \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetTwosComplement(UInt32).0._Started\ <= false;
-                                    \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32).return.0\ <= \Posit32::GetTwosComplement(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetRegimeKValue().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::GetRegimeKValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.Byte Lombiq.Arithmetics.Posit32::ExponentSize().0
-                case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\) then 
-                            \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningIndex.0\ := 0;
-                            \Posit32::GetTwosComplement(UInt32).0._Started\ <= true;
-                            \Posit32::GetTwosComplement(UInt32).0.bits.parameter.In\ <= \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetTwosComplement(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningState.0\ := AfterFinished;
-                                    \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetTwosComplement(UInt32).0._Started\ <= false;
-                                    \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32).return.0\ <= \Posit32::GetTwosComplement(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::ExponentSize().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::ExponentSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0
-                case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\) then 
-                            \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningIndex.0\ := 0;
-                            \Posit32::GetTwosComplement(UInt32).0._Started\ <= true;
-                            \Posit32::GetTwosComplement(UInt32).0.bits.parameter.In\ <= \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetTwosComplement(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningState.0\ := AfterFinished;
-                                    \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetTwosComplement(UInt32).0._Started\ <= false;
-                                    \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32).return.0\ <= \Posit32::GetTwosComplement(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::GetExponentValue().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::GetExponentValue().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize().0
-                case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\) then 
-                            \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningIndex.0\ := 0;
-                            \Posit32::GetTwosComplement(UInt32).0._Started\ <= true;
-                            \Posit32::GetTwosComplement(UInt32).0.bits.parameter.In\ <= \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetTwosComplement(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningState.0\ := AfterFinished;
-                                    \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetTwosComplement(UInt32).0._Started\ <= false;
-                                    \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32).return.0\ <= \Posit32::GetTwosComplement(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::FractionSize().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::FractionSize().0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::DivideBits(System.UInt32,System.UInt32).0
-                case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\) then 
-                            \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningIndex.0\ := 0;
-                            \Posit32::GetTwosComplement(UInt32).0._Started\ <= true;
-                            \Posit32::GetTwosComplement(UInt32).0.bits.parameter.In\ <= \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::GetTwosComplement(UInt32).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningState.0\ := AfterFinished;
-                                    \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= true;
-                                    \Posit32::GetTwosComplement(UInt32).0._Started\ <= false;
-                                    \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\ <= \Posit32::GetTwosComplement(UInt32).0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::GetTwosComplement(UInt32).Posit32::DivideBits(UInt32,UInt32).0.runningState.0\ := WaitingForStarted;
-                            \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue() start
-    -- Signal connections for System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor().0 (#0):
-    \Posit32::GetRegimeKValue().0._Started\ <= \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Started.0\;
-    \Posit32::GetRegimeKValue().0.this.parameter.In\ <= \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue().this.parameter.Out.0\;
-    \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue()._Finished.0\ <= \Posit32::GetRegimeKValue().0._Finished\;
-    \Posit32::CalculateScaleFactor().0.Posit32::GetRegimeKValue().return.0\ <= \Posit32::GetRegimeKValue().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.SByte Lombiq.Arithmetics.Posit32::GetRegimeKValue() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue() start
-    -- Signal connections for System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor().0 (#0):
-    \Posit32::GetExponentValue().0._Started\ <= \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Started.0\;
-    \Posit32::GetExponentValue().0.this.parameter.In\ <= \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue().this.parameter.Out.0\;
-    \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue()._Finished.0\ <= \Posit32::GetExponentValue().0._Finished\;
-    \Posit32::CalculateScaleFactor().0.Posit32::GetExponentValue().return.0\ <= \Posit32::GetExponentValue().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Byte Lombiq.Arithmetics.Posit32::ExponentSize() start
-    -- Signal connections for System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0 (#0):
-    \Posit32::ExponentSize().0._Started\ <= \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Started.0\;
-    \Posit32::ExponentSize().0.this.parameter.In\ <= \Posit32::GetExponentValue().0.Posit32::ExponentSize().this.parameter.Out.0\;
-    \Posit32::GetExponentValue().0.Posit32::ExponentSize()._Finished.0\ <= \Posit32::ExponentSize().0._Finished\;
-    \Posit32::GetExponentValue().0.Posit32::ExponentSize().return.0\ <= \Posit32::ExponentSize().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.Byte Lombiq.Arithmetics.Posit32::ExponentSize() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize() start
-    -- Signal connections for System.UInt32 Lombiq.Arithmetics.Posit32::GetExponentValue().0 (#0):
-    \Posit32::FractionSize().0._Started\ <= \Posit32::GetExponentValue().0.Posit32::FractionSize()._Started.0\;
-    \Posit32::FractionSize().0.this.parameter.In\ <= \Posit32::GetExponentValue().0.Posit32::FractionSize().this.parameter.Out.0\;
-    \Posit32::GetExponentValue().0.Posit32::FractionSize()._Finished.0\ <= \Posit32::FractionSize().0._Finished\;
-    \Posit32::GetExponentValue().0.Posit32::FractionSize().return.0\ <= \Posit32::FractionSize().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FractionSize() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck() start
-    \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck()\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningState.0\ := WaitingForStarted;
-                \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= false;
-                \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck().0
-                case \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\) then 
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningIndex.0\ := 0;
-                            \Posit32::FractionSizeWithoutSignCheck().0._Started\ <= true;
-                            \Posit32::FractionSizeWithoutSignCheck().0.this.parameter.In\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::FractionSizeWithoutSignCheck().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningState.0\ := AfterFinished;
-                                    \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= true;
-                                    \Posit32::FractionSizeWithoutSignCheck().0._Started\ <= false;
-                                    \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck().return.0\ <= \Posit32::FractionSizeWithoutSignCheck().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::FractionWithHiddenBitWithoutSignCheck().0.runningState.0\ := WaitingForStarted;
-                            \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0
-                case \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\) then 
-                            \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningIndex.0\ := 0;
-                            \Posit32::FractionSizeWithoutSignCheck().0._Started\ <= true;
-                            \Posit32::FractionSizeWithoutSignCheck().0.this.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck().this.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Posit32::FractionSizeWithoutSignCheck().0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningState.0\ := AfterFinished;
-                                    \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= true;
-                                    \Posit32::FractionSizeWithoutSignCheck().0._Started\ <= false;
-                                    \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck().return.0\ <= \Posit32::FractionSizeWithoutSignCheck().0.return\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Posit32::FractionSizeWithoutSignCheck().Posit32::Sqrt(Posit32).0.runningState.0\ := WaitingForStarted;
-                            \Posit32::Sqrt(Posit32).0.Posit32::FractionSizeWithoutSignCheck()._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FractionSizeWithoutSignCheck() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16) start
-    -- Signal connections for System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck().0 (#0):
-    \Posit32::SetOne(UInt32,UInt16).0._Started\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Started.0\;
-    \Posit32::SetOne(UInt32,UInt16).0.bits.parameter.In\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).bits.parameter.Out.0\;
-    \Posit32::SetOne(UInt32,UInt16).0.index.parameter.In\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).index.parameter.Out.0\;
-    \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16)._Finished.0\ <= \Posit32::SetOne(UInt32,UInt16).0._Finished\;
-    \Posit32::FractionWithHiddenBitWithoutSignCheck().0.Posit32::SetOne(UInt32,UInt16).return.0\ <= \Posit32::SetOne(UInt32,UInt16).0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::SetOne(System.UInt32,System.UInt16) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsNaN() start
-    -- Signal connections for Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0 (#0):
-    \Posit32::IsNaN().0._Started\ <= \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Started.0\;
-    \Posit32::IsNaN().0.this.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::IsNaN().this.parameter.Out.0\;
-    \Posit32::Sqrt(Posit32).0.Posit32::IsNaN()._Finished.0\ <= \Posit32::IsNaN().0._Finished\;
-    \Posit32::Sqrt(Posit32).0.Posit32::IsNaN().return.0\ <= \Posit32::IsNaN().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsNaN() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsZero() start
-    -- Signal connections for Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0 (#0):
-    \Posit32::IsZero().0._Started\ <= \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Started.0\;
-    \Posit32::IsZero().0.this.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::IsZero().this.parameter.Out.0\;
-    \Posit32::Sqrt(Posit32).0.Posit32::IsZero()._Finished.0\ <= \Posit32::IsZero().0._Finished\;
-    \Posit32::Sqrt(Posit32).0.Posit32::IsZero().return.0\ <= \Posit32::IsZero().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsZero() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor() start
-    -- Signal connections for Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0 (#0):
-    \Posit32::CalculateScaleFactor().0._Started\ <= \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Started.0\;
-    \Posit32::CalculateScaleFactor().0.this.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor().this.parameter.Out.0\;
-    \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor()._Finished.0\ <= \Posit32::CalculateScaleFactor().0._Finished\;
-    \Posit32::Sqrt(Posit32).0.Posit32::CalculateScaleFactor().return.0\ <= \Posit32::CalculateScaleFactor().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.Int16 Lombiq.Arithmetics.Posit32::CalculateScaleFactor() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck() start
-    -- Signal connections for Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0 (#0):
-    \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Started\ <= \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Started.0\;
-    \Posit32::FractionWithHiddenBitWithoutSignCheck().0.this.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck().this.parameter.Out.0\;
-    \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck()._Finished.0\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0._Finished\;
-    \Posit32::Sqrt(Posit32).0.Posit32::FractionWithHiddenBitWithoutSignCheck().return.0\ <= \Posit32::FractionWithHiddenBitWithoutSignCheck().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FractionWithHiddenBitWithoutSignCheck() end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32) start
-    -- Signal connections for Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).0 (#0):
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Started\ <= \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Started.0\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.signBit.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).signBit.parameter.Out.0\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.regimeKValue.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).regimeKValue.parameter.Out.0\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.exponentBits.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).exponentBits.parameter.Out.0\;
-    \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.fractionBits.parameter.In\ <= \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).fractionBits.parameter.Out.0\;
-    \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32)._Finished.0\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0._Finished\;
-    \Posit32::Sqrt(Posit32).0.Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).return.0\ <= \Posit32::AssemblePositBitsWithRounding(Boolean,Int32,UInt32,UInt32).0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::AssemblePositBitsWithRounding(System.Boolean,System.Int32,System.UInt32,System.UInt32) end
-
-
     -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::DivideBits(System.UInt32,System.UInt32) start
     -- Signal connections for Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::op_Division(Lombiq.Arithmetics.Posit32,Lombiq.Arithmetics.Posit32).0 (#0):
     \Posit32::DivideBits(UInt32,UInt32).0._Started\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32)._Started.0\;
@@ -7990,6 +4163,15 @@ begin
     \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32)._Finished.0\ <= \Posit32::DivideBits(UInt32,UInt32).0._Finished\;
     \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32).return.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.return\;
     -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::DivideBits(System.UInt32,System.UInt32) end
+
+
+    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32) start
+    -- Signal connections for System.UInt32 Lombiq.Arithmetics.Posit32::DivideBits(System.UInt32,System.UInt32).0 (#0):
+    \Posit32::GetTwosComplement(UInt32).0._Started\ <= \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\;
+    \Posit32::GetTwosComplement(UInt32).0.bits.parameter.In\ <= \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\;
+    \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\ <= \Posit32::GetTwosComplement(UInt32).0._Finished\;
+    \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\ <= \Posit32::GetTwosComplement(UInt32).0.return\;
+    -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32) end
 
 
     -- System.Void Hast::InternalInvocationProxy().System.Void Hast.Samples.SampleAssembly.Posit32AdvancedCalculator::RepeatedDivision(Hast.Transformer.SimpleMemory.SimpleMemory) start

@@ -200,6 +200,12 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositPrecisionConversionCalculator).Assembly, typeof(Posit32).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositPrecisionConversionCalculator>()));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositSqrtSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositSqrtCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositSqrtCalculator>()));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositUnarySampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),

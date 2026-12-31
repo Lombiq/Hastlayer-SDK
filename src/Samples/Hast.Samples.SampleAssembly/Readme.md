@@ -33,6 +33,12 @@ give NaR. CPU tests check all posit8 pairs and independent exact 16/32-bit bound
 and seeded pairs; the Catapult VHDL regression covers transformation. Vendor synthesis, simulation, and device execution
 remain deferred. This source-only sample is excluded from the NuGet test solution like `PositUnaryCalculator`.
 
+`PositSqrtCalculator` uses two 32-bit cells: cell 0 holds a raw `Posit8E2`, `Posit16E2`, `Posit32E2`, or `Posit32`
+encoding and cell 1 receives its square root (NaR for NaR or negative inputs). Narrow encodings occupy the low bits.
+CPU tests compare every 8/16-bit input and 32-bit square, boundary and seeded vectors with independently squared
+rounding thresholds. Catapult VHDL covers transformation; vendor synthesis, simulation and device checks remain
+deferred. This source-only sample is excluded from the NuGet test solution.
+
 `PositExp2Calculator.Exp2Posit8` reads a raw `Posit8E2` from the low byte of cell 0 and writes the correctly rounded
 binary exponential to cell 1, zero-extended to 32 bits. Allocate two cells. The CPU entry-point test checks all 256
 inputs against independent dyadic enclosures. Catapult VHDL approval checks transformation; synthesis, simulation and
