@@ -381,20 +381,6 @@ architecture Imp of Hast_IP is
     -- System.Void Lombiq.Arithmetics.Posit32::.ctor(System.Int32).0 declarations end
 
 
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 declarations start
-    -- State machine states:
-    type \Posit32::IsNaN().0._States\ is (
-        \Posit32::IsNaN().0._State_0\, 
-        \Posit32::IsNaN().0._State_1\, 
-        \Posit32::IsNaN().0._State_2\);
-    -- Signals:
-    Signal \Posit32::IsNaN().0._Finished\: boolean := false;
-    Signal \Posit32::IsNaN().0.return\: boolean := false;
-    Signal \Posit32::IsNaN().0._Started\: boolean := false;
-    Signal \Posit32::IsNaN().0.this.parameter.In\: \Lombiq.Arithmetics.Posit32\;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 declarations end
-
-
     -- System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).0 declarations start
     -- State machine states:
     type \Posit32::GetTwosComplement(UInt32).0._States\ is (
@@ -420,30 +406,12 @@ architecture Imp of Hast_IP is
         \Posit32::FusedSum(Posit32[],Quire).0._State_5\, 
         \Posit32::FusedSum(Posit32[],Quire).0._State_6\, 
         \Posit32::FusedSum(Posit32[],Quire).0._State_7\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_8\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_9\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_10\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_11\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_12\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_13\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_14\);
+        \Posit32::FusedSum(Posit32[],Quire).0._State_8\);
     -- Signals:
     Signal \Posit32::FusedSum(Posit32[],Quire).0._Finished\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.return\: \Lombiq.Arithmetics.Quire\;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.posits.parameter.Out\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
     Signal \Posit32::FusedSum(Posit32[],Quire).0.startingValue.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN().this.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Started.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
@@ -452,17 +420,6 @@ architecture Imp of Hast_IP is
     Signal \Posit32::FusedSum(Posit32[],Quire).0._Started\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.posits.parameter.In\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
     Signal \Posit32::FusedSum(Posit32[],Quire).0.startingValue.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).return.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).return.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN().return.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Finished.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\: \Lombiq.Arithmetics.Quire\;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
@@ -633,24 +590,6 @@ architecture Imp of Hast_IP is
     -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16).0 declarations end
 
 
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 declarations start
-    -- State machine states:
-    type \Quire::.ctor(UInt32,UInt16).0._States\ is (
-        \Quire::.ctor(UInt32,UInt16).0._State_0\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_1\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_2\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_3\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_4\);
-    -- Signals:
-    Signal \Quire::.ctor(UInt32,UInt16).0._Finished\: boolean := false;
-    Signal \Quire::.ctor(UInt32,UInt16).0.this.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire::.ctor(UInt32,UInt16).0._Started\: boolean := false;
-    Signal \Quire::.ctor(UInt32,UInt16).0.this.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire::.ctor(UInt32,UInt16).0.firstSegment.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Quire::.ctor(UInt32,UInt16).0.size.parameter.In\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 declarations end
-
-
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations start
     -- State machine states:
     type \Quire Quire::op_Addition(Quire,Quire).0._States\ is (
@@ -724,57 +663,6 @@ architecture Imp of Hast_IP is
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::AddOrSubtract(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire,System.Boolean).0 declarations end
 
 
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations start
-    -- State machine states:
-    type \Boolean Quire::op_Equality(Quire,Quire).0._States\ is (
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_0\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_1\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_2\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_3\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_4\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_5\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_6\);
-    -- Signals:
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0._Finished\: boolean := false;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.return\: boolean := false;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0._Started\: boolean := false;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations end
-
-
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 declarations start
-    -- State machine states:
-    type \Quire Quire::op_LeftShift(Quire,Int32).0._States\ is (
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_1\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_4\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_9\);
-    -- Signals:
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\: boolean := false;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.return\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\: boolean := false;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0._Started\: boolean := false;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.right.parameter.In\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\: boolean := false;
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 declarations end
-
-
     -- System.Void Hast::ExternalInvocationProxy() declarations start
     -- Signals:
     Signal \FinishedInternal\: boolean := false;
@@ -800,7 +688,7 @@ begin
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.array\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.quire\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.return.0\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.num2\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
@@ -826,7 +714,7 @@ begin
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.14\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.return.1\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\: \Lombiq.Arithmetics.Posit32\;
         attribute dont_touch of \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.0\: Variable is "true";
         attribute dont_touch of \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.1\: Variable is "true";
     begin 
@@ -919,17 +807,17 @@ begin
                             -- Quire quire;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32 object22;
+                            -- Posit32 object21;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- object22 = new Posit32 (0);
+                            -- object21 = new Posit32 (0);
                             -- 
                             -- Initializing record fields to their defaults.
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\IsNull\ := false;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\PositBits\ := to_unsigned(0, 32);
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\.\IsNull\ := false;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\.\PositBits\ := to_unsigned(0, 32);
                             -- Invoking the target's constructor.
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.Int32)
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).value.parameter.Out.0\ <= to_signed(0, 32);
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Started.0\ <= true;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_4\;
@@ -939,12 +827,12 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.Int32)
                         if (\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Started.0\ = \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Finished.0\) then 
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Started.0\ <= false;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.In.0\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- quire = Posit32.op_Explicit (object22);
+                            -- quire = Posit32.op_Explicit (object21);
                             -- 
                             -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_5\;
                         end if;
@@ -1113,17 +1001,17 @@ begin
                     when \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_14\ => 
                         -- State after the while loop which was started in state \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object23;
+                        -- Posit32 object22;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object23 = new Posit32 (quire);
+                        -- object22 = new Posit32 (quire);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\.\IsNull\ := false;
-                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\IsNull\ := false;
+                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(Lombiq.Arithmetics.Quire)
-                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\;
+                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\;
                         \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).q.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.quire\;
                         \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Started.0\ <= true;
                         \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_26\;
@@ -1309,15 +1197,15 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(Lombiq.Arithmetics.Quire)
                         if (\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Started.0\ = \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Finished.0\) then 
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Started.0\ <= false;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.In.0\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.In.0\;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.quire\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).q.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- memory.WriteUInt32 (0, object23.PositBits);
+                            -- memory.WriteUInt32 (0, object22.PositBits);
                             -- 
                             -- Begin SimpleMemory write.
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(0, 32);
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\.\PositBits\);
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\PositBits\);
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_27\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -2685,55 +2573,6 @@ begin
     -- System.Void Lombiq.Arithmetics.Posit32::.ctor(System.Int32).0 state machine end
 
 
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 state machine start
-    \Posit32::IsNaN().0._StateMachine\: process (\Clock\) 
-        Variable \Posit32::IsNaN().0._State\: \Posit32::IsNaN().0._States\ := \Posit32::IsNaN().0._State_0\;
-        Variable \Posit32::IsNaN().0.this\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::IsNaN().0.binaryOperationResult.0\: boolean := false;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Posit32::IsNaN().0._Finished\ <= false;
-                \Posit32::IsNaN().0.return\ <= false;
-                \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_0\;
-                \Posit32::IsNaN().0.binaryOperationResult.0\ := false;
-            else 
-                case \Posit32::IsNaN().0._State\ is 
-                    when \Posit32::IsNaN().0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Posit32::IsNaN().0._Started\ = true) then 
-                            \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsNaN().0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Posit32::IsNaN().0._Started\ = true) then 
-                            \Posit32::IsNaN().0._Finished\ <= true;
-                        else 
-                            \Posit32::IsNaN().0._Finished\ <= false;
-                            \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_0\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::IsNaN().0._State_2\ => 
-                        \Posit32::IsNaN().0.this\ := \Posit32::IsNaN().0.this.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- return @this.PositBits == 2147483648u;
-                        -- 
-                        -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::IsNaN().0.binaryOperationResult.0\ := \Posit32::IsNaN().0.this\.\PositBits\ = "10000000000000000000000000000000";
-                        \Posit32::IsNaN().0.return\ <= \Posit32::IsNaN().0.binaryOperationResult.0\;
-                        \Posit32::IsNaN().0._State\ := \Posit32::IsNaN().0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0.264
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().0 state machine end
-
-
     -- System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).0 state machine start
     \Posit32::GetTwosComplement(UInt32).0._StateMachine\: process (\Clock\) 
         Variable \Posit32::GetTwosComplement(UInt32).0._State\: \Posit32::GetTwosComplement(UInt32).0._States\ := \Posit32::GetTwosComplement(UInt32).0._State_0\;
@@ -2792,34 +2631,23 @@ begin
         Variable \Posit32::FusedSum(Posit32[],Quire).0.posits\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
         Variable \Posit32::FusedSum(Posit32[],Quire).0.startingValue\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.quire\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.object25\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.return.0\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.1\: boolean := false;
+        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.1\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.num\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.2\: boolean := false;
+        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.2\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.return.3\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.4\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
                 -- Synchronous reset
                 \Posit32::FusedSum(Posit32[],Quire).0._Finished\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\ <= to_unsigned(0, 16);
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\ <= to_signed(0, 32);
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Started.0\ <= false;
                 \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= false;
                 \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= false;
                 \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_0\;
-                \Posit32::FusedSum(Posit32[],Quire).0.return.1\ := false;
                 \Posit32::FusedSum(Posit32[],Quire).0.num\ := to_signed(0, 32);
                 \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\ := false;
-                \Posit32::FusedSum(Posit32[],Quire).0.return.2\ := false;
                 \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\ := to_signed(0, 32);
             else 
                 case \Posit32::FusedSum(Posit32[],Quire).0._State\ is 
@@ -2850,224 +2678,108 @@ begin
                         -- Quire quire;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Quire object25;
+                        -- quire = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [0]));
                         -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- object25 = new Quire (1u, 512);
-                        -- 
-                        -- Initializing record fields to their defaults.
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\IsNull\ := false;
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\Size\ := to_unsigned(0, 16);
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\Segments\ := (others => to_unsigned(0, 64));
-                        -- Invoking the target's constructor.
-                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16)
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.object25\;
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\ <= to_unsigned(1, 32);
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(512, 32)), 16);
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ <= true;
+                        -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
+                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(to_signed(0, 32)));
+                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
                         \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16)
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.object25\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.In.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- quire = Quire.op_LeftShift (object25, 511);
-                            -- 
-                            -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32)
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.object25\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\ <= to_signed(511, 32);
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ <= true;
+                        -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
+                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Finished.0\) then 
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= false;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.0\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\;
+                            -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.return.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= true;
                             \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_4\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_4\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32)
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.0\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).return.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.object25\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.return.0\;
+                        -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
+                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Finished.0\) then 
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= false;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.1\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).return.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.0\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.return.1\;
                             -- The following section was transformed from the .NET statement below:
-                            -- if (Quire.op_Equality (startingValue, quire)) {
-                            -- 	return quire;
+                            -- int num;
+                            -- 
+                            -- The following section was transformed from the .NET statement below:
+                            -- num = 1;
+                            -- 
+                            \Posit32::FusedSum(Posit32[],Quire).0.num\ := to_signed(1, 32);
+                            -- The following section was transformed from the .NET statement below:
+                            -- while (num < 160) {
+                            -- 	quire = Quire.op_Addition (quire, Posit32.op_Explicit (posits [num]));
+                            -- 	num = num + 1;
                             -- }
                             -- 
-                            -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ <= true;
+                            -- Starting a while loop.
                             \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_5\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_5\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.1\ := \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).return.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.In.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::FusedSum(Posit32[],Quire).0._State_7\ and ends in state \Posit32::FusedSum(Posit32[],Quire).0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::FusedSum(Posit32[],Quire).0._State_6\.
-
-                            if (\Posit32::FusedSum(Posit32[],Quire).0.return.1\) then 
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_7\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_6\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_6\ => 
-                        -- State after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 0;
-                        -- 
-                        \Posit32::FusedSum(Posit32[],Quire).0.num\ := to_signed(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while (num < 160) {
-                        -- 	if (Lombiq.Arithmetics.Posit32.IsNaN (posits [num])) {
-                        -- 		return quire;
-                        -- 	}
-                        -- 	startingValue = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [num]));
-                        -- 	num = num + 1;
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_8\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_7\ => 
-                        -- True branch of the if-else started in state \Posit32::FusedSum(Posit32[],Quire).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	return quire;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- return quire;
-                        -- 
-                        \Posit32::FusedSum(Posit32[],Quire).0.return\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_5\.
-                        if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_7\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_6\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_8\ => 
-                        -- Repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_6\.
+                        -- Repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_4\.
                         -- The while loop's condition:
                         \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\ := \Posit32::FusedSum(Posit32[],Quire).0.num\ < to_signed(160, 32);
                         if (\Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	if (Lombiq.Arithmetics.Posit32.IsNaN (posits [num])) {
-                            -- 		return quire;
-                            -- 	}
-                            -- 	startingValue = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [num]));
+                            -- 	quire = Quire.op_Addition (quire, Posit32.op_Explicit (posits [num]));
                             -- 	num = num + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if (Lombiq.Arithmetics.Posit32.IsNaN (posits [num])) {
-                            -- 	return quire;
-                            -- }
+                            -- quire = Quire.op_Addition (quire, Posit32.op_Explicit (posits [num]));
                             -- 
-                            -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Posit32::IsNaN()
-                            \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN().this.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(\Posit32::FusedSum(Posit32[],Quire).0.num\));
-                            \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Started.0\ <= true;
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_10\;
+                            -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(\Posit32::FusedSum(Posit32[],Quire).0.num\));
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
+                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_7\;
                         else 
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_9\;
+                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_6\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.2753
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_9\ => 
-                        -- State after the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_6\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return startingValue;
-                        -- 
-                        \Posit32::FusedSum(Posit32[],Quire).0.return\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_10\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Posit32::IsNaN()
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.2\ := \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN().return.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::FusedSum(Posit32[],Quire).0._State_12\ and ends in state \Posit32::FusedSum(Posit32[],Quire).0._State_12\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::FusedSum(Posit32[],Quire).0._State_11\.
-
-                            if (\Posit32::FusedSum(Posit32[],Quire).0.return.2\) then 
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_12\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_11\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_11\ => 
-                        -- State after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_10\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- startingValue = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [num]));
-                        -- 
-                        -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(\Posit32::FusedSum(Posit32[],Quire).0.num\));
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_13\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_12\ => 
-                        -- True branch of the if-else started in state \Posit32::FusedSum(Posit32[],Quire).0._State_10\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	return quire;
-                        -- }
-                        -- 
+                    when \Posit32::FusedSum(Posit32[],Quire).0._State_6\ => 
+                        -- State after the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- return quire;
                         -- 
                         \Posit32::FusedSum(Posit32[],Quire).0.return\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
                         \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_10\.
-                        if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_12\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_11\;
-                        end if;
                         -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_13\ => 
+                    when \Posit32::FusedSum(Posit32[],Quire).0._State_7\ => 
                         -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
                         if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Finished.0\) then 
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.3\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.2\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\;
                             -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.return.3\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.return.2\;
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= true;
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_14\;
+                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_8\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_14\ => 
+                    when \Posit32::FusedSum(Posit32[],Quire).0._State_8\ => 
                         -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
                         if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Finished.0\) then 
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.4\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).return.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.3\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.return.4\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.3\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).return.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.2\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.return.3\;
                             -- The following section was transformed from the .NET statement below:
                             -- num = num + 1;
                             -- 
                             \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\ := \Posit32::FusedSum(Posit32[],Quire).0.num\ + to_signed(1, 32);
                             \Posit32::FusedSum(Posit32[],Quire).0.num\ := \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\;
-                            -- Returning to the repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_6\ if the loop wasn't exited with a state change.
-                            if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_14\) then 
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_8\;
+                            -- Returning to the repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_4\ if the loop wasn't exited with a state change.
+                            if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_8\) then 
+                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_5\;
                             end if;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.3263
@@ -5173,127 +4885,6 @@ begin
     -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16).0 state machine end
 
 
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 state machine start
-    \Quire::.ctor(UInt32,UInt16).0._StateMachine\: process (\Clock\) 
-        Variable \Quire::.ctor(UInt32,UInt16).0._State\: \Quire::.ctor(UInt32,UInt16).0._States\ := \Quire::.ctor(UInt32,UInt16).0._State_0\;
-        Variable \Quire::.ctor(UInt32,UInt16).0.this\: \Lombiq.Arithmetics.Quire\;
-        Variable \Quire::.ctor(UInt32,UInt16).0.firstSegment\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Quire::.ctor(UInt32,UInt16).0.size\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire::.ctor(UInt32,UInt16).0.conditional18\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire::.ctor(UInt32,UInt16).0.num\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\: boolean := false;
-        Variable \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Quire::.ctor(UInt32,UInt16).0._Finished\ <= false;
-                \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_0\;
-                \Quire::.ctor(UInt32,UInt16).0.firstSegment\ := to_unsigned(0, 32);
-                \Quire::.ctor(UInt32,UInt16).0.size\ := to_unsigned(0, 16);
-                \Quire::.ctor(UInt32,UInt16).0.conditional18\ := to_signed(0, 32);
-                \Quire::.ctor(UInt32,UInt16).0.num\ := to_signed(0, 32);
-                \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\ := false;
-                \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\ := to_signed(0, 32);
-            else 
-                case \Quire::.ctor(UInt32,UInt16).0._State\ is 
-                    when \Quire::.ctor(UInt32,UInt16).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Quire::.ctor(UInt32,UInt16).0._Started\ = true) then 
-                            \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire::.ctor(UInt32,UInt16).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Quire::.ctor(UInt32,UInt16).0._Started\ = true) then 
-                            \Quire::.ctor(UInt32,UInt16).0._Finished\ <= true;
-                        else 
-                            \Quire::.ctor(UInt32,UInt16).0._Finished\ <= false;
-                            \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_0\;
-                        end if;
-                        -- Writing back out-flowing parameters so any changes made in this state machine will be reflected in the invoking one too.
-                        \Quire::.ctor(UInt32,UInt16).0.this.parameter.Out\ <= \Quire::.ctor(UInt32,UInt16).0.this\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire::.ctor(UInt32,UInt16).0._State_2\ => 
-                        \Quire::.ctor(UInt32,UInt16).0.this\ := \Quire::.ctor(UInt32,UInt16).0.this.parameter.In\;
-                        \Quire::.ctor(UInt32,UInt16).0.firstSegment\ := \Quire::.ctor(UInt32,UInt16).0.firstSegment.parameter.In\;
-                        \Quire::.ctor(UInt32,UInt16).0.size\ := \Quire::.ctor(UInt32,UInt16).0.size.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.Size = 512;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\Size\ := SmartResize(unsigned(to_signed(512, 32)), 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional18;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = 0;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.conditional18\ := to_signed(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.SegmentCount = 8;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\SegmentCount\ := to_unsigned(8, 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.Segments = new ulong[8];
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\Segments\ := (others => to_unsigned(0, 64));
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.Segments [0] = 1u;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\Segments\(to_integer(to_signed(0, 32))) := SmartResize(to_unsigned(1, 32), 64);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 1;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.num\ := to_signed(1, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num) < 8) {
-                        -- 	@this.Segments [num] = 0uL;
-                        -- 	num = num + 1;
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire::.ctor(UInt32,UInt16).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Quire::.ctor(UInt32,UInt16).0._State_2\.
-                        -- The while loop's condition:
-                        \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\ := (\Quire::.ctor(UInt32,UInt16).0.num\) < to_signed(8, 32);
-                        if (\Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	@this.Segments [num] = 0uL;
-                            -- 	num = num + 1;
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- @this.Segments [num] = 0uL;
-                            -- 
-                            \Quire::.ctor(UInt32,UInt16).0.this\.\Segments\(to_integer(\Quire::.ctor(UInt32,UInt16).0.num\)) := to_unsigned(0, 64);
-                            -- The following section was transformed from the .NET statement below:
-                            -- num = num + 1;
-                            -- 
-                            \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\ := \Quire::.ctor(UInt32,UInt16).0.num\ + to_signed(1, 32);
-                            \Quire::.ctor(UInt32,UInt16).0.num\ := \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\;
-                        else 
-                            \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.6016
-                    when \Quire::.ctor(UInt32,UInt16).0._State_4\ => 
-                        -- State after the while loop which was started in state \Quire::.ctor(UInt32,UInt16).0._State_2\.
-                        \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 state machine end
-
-
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine start
     \Quire Quire::op_Addition(Quire,Quire).0._StateMachine\: process (\Clock\) 
         Variable \Quire Quire::op_Addition(Quire,Quire).0._State\: \Quire Quire::op_Addition(Quire,Quire).0._States\ := \Quire Quire::op_Addition(Quire,Quire).0._State_0\;
@@ -5378,7 +4969,7 @@ begin
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num2\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num3\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional18\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.6\: boolean := false;
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num6\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -5387,13 +4978,13 @@ begin
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.8\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num8\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.10\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num9\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment28\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment26\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.11\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional21\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.12\: boolean := false;
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.13\: boolean := false;
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.14\: boolean := false;
@@ -5424,7 +5015,7 @@ begin
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num12\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.31\: boolean := false;
         Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\: \Lombiq.Arithmetics.Quire\;
+        Variable \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\: \Lombiq.Arithmetics.Quire\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -5446,7 +5037,7 @@ begin
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num2\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num3\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num4\ := to_unsigned(0, 64);
-                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\ := to_signed(0, 32);
+                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional18\ := to_signed(0, 32);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num5\ := to_signed(0, 32);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.6\ := false;
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num6\ := to_unsigned(0, 64);
@@ -5455,13 +5046,13 @@ begin
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.8\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.9\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num8\ := to_unsigned(0, 64);
-                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\ := to_unsigned(0, 64);
+                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.unaryOperationResult.0\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.10\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num9\ := to_unsigned(0, 64);
-                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment28\ := to_unsigned(0, 64);
+                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment26\ := to_unsigned(0, 64);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.11\ := to_unsigned(0, 64);
-                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional21\ := to_signed(0, 32);
+                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\ := to_signed(0, 32);
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.12\ := false;
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.13\ := false;
                 \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.14\ := false;
@@ -5579,12 +5170,12 @@ begin
                         -- ulong num4;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional19;
+                        -- int conditional18;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19 = 0;
+                        -- conditional18 = 0;
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\ := to_signed(0, 32);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional18\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
                         -- num4 = 0uL;
                         -- 
@@ -5607,25 +5198,25 @@ begin
                         -- 		num3 = num3 | num7;
                         -- 	}
                         -- 	ulong num8;
-                        -- 	ulong conditional20;
+                        -- 	ulong conditional19;
                         -- 	if (subtract) {
-                        -- 		conditional20 = (~num7);
+                        -- 		conditional19 = (~num7);
                         -- 	} else {
-                        -- 		conditional20 = num7;
+                        -- 		conditional19 = num7;
                         -- 	}
-                        -- 	num8 = num6 + (conditional20);
+                        -- 	num8 = num6 + (conditional19);
                         -- 	ulong num9;
-                        -- 	ulong assignment28;
-                        -- 	assignment28 = num8 + num4;
-                        -- 	array [num5] = assignment28;
-                        -- 	num9 = (assignment28);
-                        -- 	int conditional21;
+                        -- 	ulong assignment26;
+                        -- 	assignment26 = num8 + num4;
+                        -- 	array [num5] = assignment26;
+                        -- 	num9 = (assignment26);
+                        -- 	int conditional20;
                         -- 	if ((num8 < num6 || num9 < num8)) {
-                        -- 		conditional21 = 1;
+                        -- 		conditional20 = 1;
                         -- 	} else {
-                        -- 		conditional21 = 0;
+                        -- 		conditional20 = 0;
                         -- 	}
-                        -- 	num4 = (ulong)(conditional21);
+                        -- 	num4 = (ulong)(conditional20);
                         -- 	num5 = num5 + 1;
                         -- }
                         -- 
@@ -5664,25 +5255,25 @@ begin
                             -- 		num3 = num3 | num7;
                             -- 	}
                             -- 	ulong num8;
-                            -- 	ulong conditional20;
+                            -- 	ulong conditional19;
                             -- 	if (subtract) {
-                            -- 		conditional20 = (~num7);
+                            -- 		conditional19 = (~num7);
                             -- 	} else {
-                            -- 		conditional20 = num7;
+                            -- 		conditional19 = num7;
                             -- 	}
-                            -- 	num8 = num6 + (conditional20);
+                            -- 	num8 = num6 + (conditional19);
                             -- 	ulong num9;
-                            -- 	ulong assignment28;
-                            -- 	assignment28 = num8 + num4;
-                            -- 	array [num5] = assignment28;
-                            -- 	num9 = (assignment28);
-                            -- 	int conditional21;
+                            -- 	ulong assignment26;
+                            -- 	assignment26 = num8 + num4;
+                            -- 	array [num5] = assignment26;
+                            -- 	num9 = (assignment26);
+                            -- 	int conditional20;
                             -- 	if ((num8 < num6 || num9 < num8)) {
-                            -- 		conditional21 = 1;
+                            -- 		conditional20 = 1;
                             -- 	} else {
-                            -- 		conditional21 = 0;
+                            -- 		conditional20 = 0;
                             -- 	}
-                            -- 	num4 = (ulong)(conditional21);
+                            -- 	num4 = (ulong)(conditional20);
                             -- 	num5 = num5 + 1;
                             -- }
                             -- 
@@ -5765,13 +5356,13 @@ begin
                         -- ulong num8;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional20;
+                        -- ulong conditional19;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (subtract) {
-                        -- 	conditional20 = (~num7);
+                        -- 	conditional19 = (~num7);
                         -- } else {
-                        -- 	conditional20 = num7;
+                        -- 	conditional19 = num7;
                         -- }
                         -- 
 
@@ -5812,37 +5403,37 @@ begin
                     when \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_10\ => 
                         -- State after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num8 = num6 + (conditional20);
+                        -- num8 = num6 + (conditional19);
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.10\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num6\ + (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.10\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num6\ + (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\);
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num8\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.10\;
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num9;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong assignment28;
+                        -- ulong assignment26;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- assignment28 = num8 + num4;
+                        -- assignment26 = num8 + num4;
                         -- 
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.11\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num8\ + \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num4\;
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment28\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.11\;
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment26\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.binaryOperationResult.11\;
                         -- The following section was transformed from the .NET statement below:
-                        -- array [num5] = assignment28;
+                        -- array [num5] = assignment26;
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.array\(to_integer(\Quire::AddOrSubtract(Quire,Quire,Boolean).0.num5\)) := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment28\;
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.array\(to_integer(\Quire::AddOrSubtract(Quire,Quire,Boolean).0.num5\)) := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9 = (assignment28);
+                        -- num9 = (assignment26);
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num9\ := (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment28\);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num9\ := (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.assignment26\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional21;
+                        -- int conditional20;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num8 < num6 || num9 < num8)) {
-                        -- 	conditional21 = 1;
+                        -- 	conditional20 = 1;
                         -- } else {
-                        -- 	conditional21 = 0;
+                        -- 	conditional20 = 0;
                         -- }
                         -- 
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_13\;
@@ -5851,14 +5442,14 @@ begin
                         -- True branch of the if-else started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20 = (~num7);
+                        -- 	conditional19 = (~num7);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20 = (~num7);
+                        -- conditional19 = (~num7);
                         -- 
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0.unaryOperationResult.0\ := not(\Quire::AddOrSubtract(Quire,Quire,Boolean).0.num7\);
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\ := (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.unaryOperationResult.0\);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\ := (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_8\.
                         if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ = \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_11\) then 
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_10\;
@@ -5868,13 +5459,13 @@ begin
                         -- False branch of the if-else started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20 = num7;
+                        -- 	conditional19 = num7;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20 = num7;
+                        -- conditional19 = num7;
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num7\;
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional19\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num7\;
                         -- Going to the state after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_8\.
                         if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ = \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_12\) then 
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_10\;
@@ -5900,9 +5491,9 @@ begin
                     when \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_14\ => 
                         -- State after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4 = (ulong)(conditional21);
+                        -- num4 = (ulong)(conditional20);
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num4\ := ToUnsignedAndExpand((\Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional21\), 64);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.num4\ := ToUnsignedAndExpand((\Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\), 64);
                         -- The following section was transformed from the .NET statement below:
                         -- num5 = num5 + 1;
                         -- 
@@ -5917,13 +5508,13 @@ begin
                         -- True branch of the if-else started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21 = 1;
+                        -- 	conditional20 = 1;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21 = 1;
+                        -- conditional20 = 1;
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional21\ := to_signed(1, 32);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\ := to_signed(1, 32);
                         -- Going to the state after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_13\.
                         if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ = \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_15\) then 
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_14\;
@@ -5933,13 +5524,13 @@ begin
                         -- False branch of the if-else started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21 = 0;
+                        -- 	conditional20 = 0;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21 = 0;
+                        -- conditional20 = 0;
                         -- 
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional21\ := to_signed(0, 32);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.conditional20\ := to_signed(0, 32);
                         -- Going to the state after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_13\.
                         if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ = \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_16\) then 
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_14\;
@@ -6024,19 +5615,19 @@ begin
                     when \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_20\ => 
                         -- State after the if-else which was started in state \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Quire object26;
+                        -- Quire object25;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object26 = new Quire (array, 0);
+                        -- object25 = new Quire (array, 0);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\.\IsNull\ := false;
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\.\Size\ := to_unsigned(0, 16);
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\.\Segments\ := (others => to_unsigned(0, 64));
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\.\IsNull\ := false;
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\.\Size\ := to_unsigned(0, 16);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\.\SegmentCount\ := to_unsigned(0, 16);
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\.\Segments\ := (others => to_unsigned(0, 64));
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
-                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\;
+                        \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\;
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.array\;
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(0, 32)), 16);
                         \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= true;
@@ -6111,12 +5702,12 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
                         if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\) then 
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
-                            \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\;
+                            \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\;
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0.array\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object26;
+                            -- return object25;
                             -- 
-                            \Quire::AddOrSubtract(Quire,Quire,Boolean).0.return\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object26\;
+                            \Quire::AddOrSubtract(Quire,Quire,Boolean).0.return\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.object25\;
                             \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State\ := \Quire::AddOrSubtract(Quire,Quire,Boolean).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6125,452 +5716,6 @@ begin
         end if;
     end process;
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::AddOrSubtract(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire,System.Boolean).0 state machine end
-
-
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine start
-    \Boolean Quire::op_Equality(Quire,Quire).0._StateMachine\: process (\Clock\) 
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0._State\: \Boolean Quire::op_Equality(Quire,Quire).0._States\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_0\;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.left\: \Lombiq.Arithmetics.Quire\;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.right\: \Lombiq.Arithmetics.Quire\;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.num\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\: boolean := false;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\: boolean := false;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Boolean Quire::op_Equality(Quire,Quire).0._Finished\ <= false;
-                \Boolean Quire::op_Equality(Quire,Quire).0.return\ <= false;
-                \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_0\;
-                \Boolean Quire::op_Equality(Quire,Quire).0.num\ := to_unsigned(0, 16);
-                \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\ := false;
-                \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\ := false;
-                \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\ := to_unsigned(0, 16);
-            else 
-                case \Boolean Quire::op_Equality(Quire,Quire).0._State\ is 
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._Started\ = true) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._Started\ = true) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._Finished\ <= true;
-                        else 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._Finished\ <= false;
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_0\;
-                        end if;
-                        -- Writing back out-flowing parameters so any changes made in this state machine will be reflected in the invoking one too.
-                        \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.Out\ <= \Boolean Quire::op_Equality(Quire,Quire).0.left\;
-                        \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.Out\ <= \Boolean Quire::op_Equality(Quire,Quire).0.right\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_2\ => 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.left\ := \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.In\;
-                        \Boolean Quire::op_Equality(Quire,Quire).0.right\ := \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- ushort num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 0;
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.num\ := SmartResize(unsigned(to_signed(0, 32)), 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num) < 8) {
-                        -- 	if (left.Segments [num] != right.Segments [num]) {
-                        -- 		return false;
-                        -- 	}
-                        -- 	num = (ushort)((int)(num) + 1);
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_2\.
-                        -- The while loop's condition:
-                        \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\ := signed(SmartResize((\Boolean Quire::op_Equality(Quire,Quire).0.num\), 32)) < to_signed(8, 32);
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	if (left.Segments [num] != right.Segments [num]) {
-                            -- 		return false;
-                            -- 	}
-                            -- 	num = (ushort)((int)(num) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (left.Segments [num] != right.Segments [num]) {
-                            -- 	return false;
-                            -- }
-                            -- 
-                            \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\ := \Boolean Quire::op_Equality(Quire,Quire).0.left\.\Segments\(to_integer(\Boolean Quire::op_Equality(Quire,Quire).0.num\)) /= \Boolean Quire::op_Equality(Quire,Quire).0.right\.\Segments\(to_integer(\Boolean Quire::op_Equality(Quire,Quire).0.num\));
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Boolean Quire::op_Equality(Quire,Quire).0._State_6\ and ends in state \Boolean Quire::op_Equality(Quire,Quire).0._State_6\.
-                            --     * Execution after either branch will continue in the following state: \Boolean Quire::op_Equality(Quire,Quire).0._State_5\.
-
-                            if (\Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\) then 
-                                \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_6\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_5\;
-                            end if;
-                        else 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.557
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_4\ => 
-                        -- State after the while loop which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return true;
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.return\ <= true;
-                        \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_5\ => 
-                        -- State after the if-else which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (ushort)((int)(num) + 1);
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\ := SmartResize(unsigned(signed(SmartResize((\Boolean Quire::op_Equality(Quire,Quire).0.num\), 32)) + to_signed(1, 32)), 16);
-                        \Boolean Quire::op_Equality(Quire,Quire).0.num\ := (\Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\);
-                        -- Returning to the repeated state of the while loop which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_2\ if the loop wasn't exited with a state change.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._State\ = \Boolean Quire::op_Equality(Quire,Quire).0._State_5\) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3263
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_6\ => 
-                        -- True branch of the if-else started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	return false;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- return false;
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.return\ <= false;
-                        \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_3\.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._State\ = \Boolean Quire::op_Equality(Quire,Quire).0._State_6\) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine end
-
-
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 state machine start
-    \Quire Quire::op_LeftShift(Quire,Int32).0._StateMachine\: process (\Clock\) 
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0._State\: \Quire Quire::op_LeftShift(Quire,Int32).0._States\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.left\: \Lombiq.Arithmetics.Quire\;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.right\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.array\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.num\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.flag\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.num2\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.object27\: \Lombiq.Arithmetics.Quire\;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\ <= false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= (others => to_unsigned(0, 64));
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.right\ := to_signed(0, 32);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := (others => to_unsigned(0, 64));
-                \Quire Quire::op_LeftShift(Quire,Int32).0.num\ := to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.flag\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.num2\ := to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\ := to_unsigned(0, 64);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\ := to_unsigned(0, 64);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\ := to_unsigned(0, 64);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\ := to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\ := to_unsigned(0, 16);
-            else 
-                case \Quire Quire::op_LeftShift(Quire,Int32).0._State\ is 
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._Started\ = true) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._Started\ = true) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\ <= true;
-                        else 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\ <= false;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\;
-                        end if;
-                        -- Writing back out-flowing parameters so any changes made in this state machine will be reflected in the invoking one too.
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.Out\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.left\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\ => 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.left\ := \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.In\;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.right\ := \Quire Quire::op_LeftShift(Quire,Int32).0.right.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- right = 511;
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.right\ := to_signed(511, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong[] array;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- array = new ulong[8];
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := (others => to_unsigned(0, 64));
-                        -- The following section was transformed from the .NET statement below:
-                        -- Array.Copy (left.Segments, array, 8);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := \Quire Quire::op_LeftShift(Quire,Int32).0.left\.\Segments\(0 to 7);
-                        -- The following section was transformed from the .NET statement below:
-                        -- ushort num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 0;
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.num\ := SmartResize(unsigned(to_signed(0, 32)), 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num) < (int)(right)) {
-                        -- 	bool flag;
-                        -- 	flag = false;
-                        -- 	ushort num2;
-                        -- 	num2 = 0;
-                        -- 	while ((int)(num2) < 8) {
-                        -- 		bool flag2;
-                        -- 		flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                        -- 		array [num2] = array [num2] << 1;
-                        -- 		if (flag) {
-                        -- 			array [num2] = (ulong)(array [num2] | 1uL);
-                        -- 		}
-                        -- 		flag = flag2;
-                        -- 		num2 = (ushort)((int)(num2) + 1);
-                        -- 	}
-                        -- 	num = (ushort)((int)(num) + 1);
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\.
-                        -- The while loop's condition:
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\ := signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num\), 32)) < (\Quire Quire::op_LeftShift(Quire,Int32).0.right\);
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	bool flag;
-                            -- 	flag = false;
-                            -- 	ushort num2;
-                            -- 	num2 = 0;
-                            -- 	while ((int)(num2) < 8) {
-                            -- 		bool flag2;
-                            -- 		flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 		array [num2] = array [num2] << 1;
-                            -- 		if (flag) {
-                            -- 			array [num2] = (ulong)(array [num2] | 1uL);
-                            -- 		}
-                            -- 		flag = flag2;
-                            -- 		num2 = (ushort)((int)(num2) + 1);
-                            -- 	}
-                            -- 	num = (ushort)((int)(num) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bool flag;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- flag = false;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.flag\ := false;
-                            -- The following section was transformed from the .NET statement below:
-                            -- ushort num2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- num2 = 0;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.num2\ := SmartResize(unsigned(to_signed(0, 32)), 16);
-                            -- The following section was transformed from the .NET statement below:
-                            -- while ((int)(num2) < 8) {
-                            -- 	bool flag2;
-                            -- 	flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 	array [num2] = array [num2] << 1;
-                            -- 	if (flag) {
-                            -- 		array [num2] = (ulong)(array [num2] | 1uL);
-                            -- 	}
-                            -- 	flag = flag2;
-                            -- 	num2 = (ushort)((int)(num2) + 1);
-                            -- }
-                            -- 
-                            -- Starting a while loop.
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\;
-                        else 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.2753
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_4\ => 
-                        -- State after the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- Quire object27;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- object27 = new Quire (array, 0);
-                        -- 
-                        -- Initializing record fields to their defaults.
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\IsNull\ := false;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\Size\ := to_unsigned(0, 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\Segments\ := (others => to_unsigned(0, 64));
-                        -- Invoking the target's constructor.
-                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.object27\;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.array\;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(0, 32)), 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= true;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_9\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\ => 
-                        -- Repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\.
-                        -- The while loop's condition:
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\ := signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num2\), 32)) < to_signed(8, 32);
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	bool flag2;
-                            -- 	flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 	array [num2] = array [num2] << 1;
-                            -- 	if (flag) {
-                            -- 		array [num2] = (ulong)(array [num2] | 1uL);
-                            -- 	}
-                            -- 	flag = flag2;
-                            -- 	num2 = (ushort)((int)(num2) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bool flag2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 
-                            -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\ := \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) and "1000000000000000000000000000000000000000000000000000000000000000";
-                            -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\ := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\) = "1000000000000000000000000000000000000000000000000000000000000000";
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\ := \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- array [num2] = array [num2] << 1;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\ := SmartResize(shift_left(\Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)), to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) := \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (flag) {
-                            -- 	array [num2] = (ulong)(array [num2] | 1uL);
-                            -- }
-                            -- 
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\ and ends in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\.
-                            --     * Execution after either branch will continue in the following state: \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\.
-
-                            if (\Quire Quire::op_LeftShift(Quire,Int32).0.flag\) then 
-                                \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\;
-                            end if;
-                        else 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.8351
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\ => 
-                        -- State after the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (ushort)((int)(num) + 1);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\ := SmartResize(unsigned(signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num\), 32)) + to_signed(1, 32)), 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.num\ := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\);
-                        -- Returning to the repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\ if the loop wasn't exited with a state change.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._State\ = \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3263
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\ => 
-                        -- State after the if-else which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- flag = flag2;
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.flag\ := \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = (ushort)((int)(num2) + 1);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\ := SmartResize(unsigned(signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num2\), 32)) + to_signed(1, 32)), 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.num2\ := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\);
-                        -- Returning to the repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\ if the loop wasn't exited with a state change.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._State\ = \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3263
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\ => 
-                        -- True branch of the if-else started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	array [num2] = (ulong)(array [num2] | 1uL);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- array [num2] = (ulong)(array [num2] | 1uL);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\ := \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) or to_unsigned(1, 64);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\);
-                        -- Going to the state after the if-else which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._State\ = \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.1734
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_9\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.object27\ := \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- return object27;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.return\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.object27\;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_1\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 state machine end
 
 
     -- System.Void Hast::ExternalInvocationProxy() start
@@ -6859,49 +6004,6 @@ begin
     -- System.Void Hast::InternalInvocationProxy().System.UInt32 Lombiq.Arithmetics.Posit32::FromIntegerBits(System.UInt64,System.UInt64,System.Boolean) end
 
 
-    -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16) start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Quire::.ctor(UInt32,UInt16).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\;
-    \Quire::.ctor(UInt32,UInt16).0.this.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.Out.0\;
-    \Quire::.ctor(UInt32,UInt16).0.firstSegment.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\;
-    \Quire::.ctor(UInt32,UInt16).0.size.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Finished.0\ <= \Quire::.ctor(UInt32,UInt16).0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt32,UInt16).0.this.parameter.Out\;
-    -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32) start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Quire Quire::op_LeftShift(Quire,Int32).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\;
-    \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.Out.0\;
-    \Quire Quire::op_LeftShift(Quire,Int32).0.right.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Finished.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).return.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.return\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.In.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.Out\;
-    -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire) start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Boolean Quire::op_Equality(Quire,Quire).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\;
-    \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.Out.0\;
-    \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Finished.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).return.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0.return\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.In.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.Out\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.In.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.Out\;
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsNaN() start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Posit32::IsNaN().0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Started.0\;
-    \Posit32::IsNaN().0.this.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN().this.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN()._Finished.0\ <= \Posit32::IsNaN().0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Posit32::IsNaN().return.0\ <= \Posit32::IsNaN().0.return\;
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Posit32::IsNaN() end
-
-
     -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire) start
     -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
     \Quire Quire::op_Addition(Quire,Quire).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\;
@@ -6947,89 +6049,14 @@ begin
 
 
     -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16) start
-    \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16)\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := WaitingForStarted;
-                \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::AddOrSubtract(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire,System.Boolean).0
-                case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Started.0\) then 
-                            \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningIndex.0\ := 0;
-                            \Quire::.ctor(UInt64[],UInt16).0._Started\ <= true;
-                            \Quire::.ctor(UInt64[],UInt16).0.this.parameter.In\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.In\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.size.parameter.In\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Quire::.ctor(UInt64[],UInt16).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningState.0\ := AfterFinished;
-                                    \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= true;
-                                    \Quire::.ctor(UInt64[],UInt16).0._Started\ <= false;
-                                    \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.this.parameter.Out\;
-                                    \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.Out\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire::AddOrSubtract(Quire,Quire,Boolean).0.runningState.0\ := WaitingForStarted;
-                            \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0
-                case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\ := 0;
-                            \Quire::.ctor(UInt64[],UInt16).0._Started\ <= true;
-                            \Quire::.ctor(UInt64[],UInt16).0.this.parameter.In\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.In\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.size.parameter.In\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Quire::.ctor(UInt64[],UInt16).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := AfterFinished;
-                                    \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= true;
-                                    \Quire::.ctor(UInt64[],UInt16).0._Started\ <= false;
-                                    \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.this.parameter.Out\;
-                                    \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.Out\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := WaitingForStarted;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
+    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::AddOrSubtract(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire,System.Boolean).0 (#0):
+    \Quire::.ctor(UInt64[],UInt16).0._Started\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Started.0\;
+    \Quire::.ctor(UInt64[],UInt16).0.this.parameter.In\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\;
+    \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.In\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\;
+    \Quire::.ctor(UInt64[],UInt16).0.size.parameter.In\ <= \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\;
+    \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= \Quire::.ctor(UInt64[],UInt16).0._Finished\;
+    \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.this.parameter.Out\;
+    \Quire::AddOrSubtract(Quire,Quire,Boolean).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.Out\;
     -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16) end
 
 
@@ -7465,27 +6492,12 @@ architecture Imp of Hast_IP is
         \Posit32::FusedSum(Posit32[],Quire).0._State_5\, 
         \Posit32::FusedSum(Posit32[],Quire).0._State_6\, 
         \Posit32::FusedSum(Posit32[],Quire).0._State_7\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_8\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_9\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_10\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_11\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_12\, 
-        \Posit32::FusedSum(Posit32[],Quire).0._State_13\);
+        \Posit32::FusedSum(Posit32[],Quire).0._State_8\);
     -- Signals:
     Signal \Posit32::FusedSum(Posit32[],Quire).0._Finished\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.return\: \Lombiq.Arithmetics.Quire\;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.posits.parameter.Out\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
     Signal \Posit32::FusedSum(Posit32[],Quire).0.startingValue.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\: \Lombiq.Arithmetics.Posit32\;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
@@ -7494,15 +6506,6 @@ architecture Imp of Hast_IP is
     Signal \Posit32::FusedSum(Posit32[],Quire).0._Started\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.posits.parameter.In\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
     Signal \Posit32::FusedSum(Posit32[],Quire).0.startingValue.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).return.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Finished.0\: boolean := false;
-    Signal \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).return.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Finished.0\: boolean := false;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\: \Lombiq.Arithmetics.Quire\;
     Signal \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
@@ -7599,24 +6602,6 @@ architecture Imp of Hast_IP is
     -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16).0 declarations end
 
 
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 declarations start
-    -- State machine states:
-    type \Quire::.ctor(UInt32,UInt16).0._States\ is (
-        \Quire::.ctor(UInt32,UInt16).0._State_0\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_1\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_2\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_3\, 
-        \Quire::.ctor(UInt32,UInt16).0._State_4\);
-    -- Signals:
-    Signal \Quire::.ctor(UInt32,UInt16).0._Finished\: boolean := false;
-    Signal \Quire::.ctor(UInt32,UInt16).0.this.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire::.ctor(UInt32,UInt16).0._Started\: boolean := false;
-    Signal \Quire::.ctor(UInt32,UInt16).0.this.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire::.ctor(UInt32,UInt16).0.firstSegment.parameter.In\: unsigned(31 downto 0) := to_unsigned(0, 32);
-    Signal \Quire::.ctor(UInt32,UInt16).0.size.parameter.In\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 declarations end
-
-
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations start
     -- State machine states:
     type \Quire Quire::op_Addition(Quire,Quire).0._States\ is (
@@ -7663,57 +6648,6 @@ architecture Imp of Hast_IP is
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations end
 
 
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations start
-    -- State machine states:
-    type \Boolean Quire::op_Equality(Quire,Quire).0._States\ is (
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_0\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_1\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_2\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_3\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_4\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_5\, 
-        \Boolean Quire::op_Equality(Quire,Quire).0._State_6\);
-    -- Signals:
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0._Finished\: boolean := false;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.return\: boolean := false;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0._Started\: boolean := false;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 declarations end
-
-
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 declarations start
-    -- State machine states:
-    type \Quire Quire::op_LeftShift(Quire,Int32).0._States\ is (
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_1\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_4\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\, 
-        \Quire Quire::op_LeftShift(Quire,Int32).0._State_9\);
-    -- Signals:
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\: boolean := false;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.return\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.Out\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\: boolean := false;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0._Started\: boolean := false;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.In\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.right.parameter.In\: signed(31 downto 0) := to_signed(0, 32);
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\: \Lombiq.Arithmetics.Quire\;
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-    Signal \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\: boolean := false;
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 declarations end
-
-
     -- System.Void Hast::ExternalInvocationProxy() declarations start
     -- Signals:
     Signal \FinishedInternal\: boolean := false;
@@ -7739,7 +6673,7 @@ begin
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.array\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.quire\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.return.0\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.num2\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
@@ -7765,7 +6699,7 @@ begin
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.14\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.return.1\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\: \Lombiq.Arithmetics.Posit32\;
         attribute dont_touch of \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.0\: Variable is "true";
         attribute dont_touch of \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.binaryOperationResult.1\: Variable is "true";
     begin 
@@ -7858,17 +6792,17 @@ begin
                             -- Quire quire;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32 object22;
+                            -- Posit32 object21;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- object22 = new Posit32 (0);
+                            -- object21 = new Posit32 (0);
                             -- 
                             -- Initializing record fields to their defaults.
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\IsNull\ := false;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\PositBits\ := to_unsigned(0, 32);
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\.\IsNull\ := false;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\.\PositBits\ := to_unsigned(0, 32);
                             -- Invoking the target's constructor.
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.Int32)
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).value.parameter.Out.0\ <= to_signed(0, 32);
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Started.0\ <= true;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_4\;
@@ -7878,12 +6812,12 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.Int32)
                         if (\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Started.0\ = \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Finished.0\) then 
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32)._Started.0\ <= false;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.In.0\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Int32).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- quire = Posit32.op_Explicit (object22);
+                            -- quire = Posit32.op_Explicit (object21);
                             -- 
                             -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object21\;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_5\;
                         end if;
@@ -8052,17 +6986,17 @@ begin
                     when \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_14\ => 
                         -- State after the while loop which was started in state \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object23;
+                        -- Posit32 object22;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object23 = new Posit32 (quire);
+                        -- object22 = new Posit32 (quire);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\.\IsNull\ := false;
-                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\IsNull\ := false;
+                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(Lombiq.Arithmetics.Quire)
-                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\;
+                        \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\;
                         \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).q.parameter.Out.0\ <= \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.quire\;
                         \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Started.0\ <= true;
                         \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_26\;
@@ -8248,15 +7182,15 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(Lombiq.Arithmetics.Quire)
                         if (\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Started.0\ = \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Finished.0\) then 
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire)._Started.0\ <= false;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.In.0\;
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).this.parameter.In.0\;
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.quire\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.Posit32::.ctor(Quire).q.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- memory.WriteUInt32 (0, object23.PositBits);
+                            -- memory.WriteUInt32 (0, object22.PositBits);
                             -- 
                             -- Begin SimpleMemory write.
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(0, 32);
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object23\.\PositBits\);
+                            \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0.object22\.\PositBits\);
                             \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State\ := \Posit32FusedCalculator::CalculateFusedSum(SimpleMemory).0._State_27\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -8420,8 +7354,8 @@ begin
         Variable \Posit32::.ctor(Quire).0.binaryOperationResult.54\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Quire).0.num15\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(Quire).0.conditional6\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::.ctor(Quire).0.bits_30\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::.ctor(Quire).0.return_30\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Quire).0.bits_28\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Quire).0.return_28\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(Quire).0.unaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(Quire).0.binaryOperationResult.55\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
@@ -8509,8 +7443,8 @@ begin
                 \Posit32::.ctor(Quire).0.binaryOperationResult.54\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Quire).0.num15\ := to_unsigned(0, 32);
                 \Posit32::.ctor(Quire).0.conditional6\ := to_unsigned(0, 32);
-                \Posit32::.ctor(Quire).0.bits_30\ := to_unsigned(0, 32);
-                \Posit32::.ctor(Quire).0.return_30\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Quire).0.bits_28\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Quire).0.return_28\ := to_unsigned(0, 32);
                 \Posit32::.ctor(Quire).0.unaryOperationResult.3\ := to_unsigned(0, 32);
                 \Posit32::.ctor(Quire).0.binaryOperationResult.55\ := to_unsigned(0, 32);
             else 
@@ -9111,12 +8045,12 @@ begin
                         -- if (flag) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_30;
-                        -- 	bits_30 = num15;
-                        -- 	uint return_30;
-                        -- 	return_30 = (uint)((long)(~bits_30) + 1L);
+                        -- 	uint bits_28;
+                        -- 	bits_28 = num15;
+                        -- 	uint return_28;
+                        -- 	return_28 = (uint)((long)(~bits_28) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional6 = return_30;
+                        -- 	conditional6 = return_28;
                         -- } else {
                         -- 	conditional6 = num15;
                         -- }
@@ -9522,12 +8456,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_30;
-                        -- 	bits_30 = num15;
-                        -- 	uint return_30;
-                        -- 	return_30 = (uint)((long)(~bits_30) + 1L);
+                        -- 	uint bits_28;
+                        -- 	bits_28 = num15;
+                        -- 	uint return_28;
+                        -- 	return_28 = (uint)((long)(~bits_28) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional6 = return_30;
+                        -- 	conditional6 = return_28;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -9535,26 +8469,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_30;
+                        -- uint bits_28;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_30 = num15;
+                        -- bits_28 = num15;
                         -- 
-                        \Posit32::.ctor(Quire).0.bits_30\ := \Posit32::.ctor(Quire).0.num15\;
+                        \Posit32::.ctor(Quire).0.bits_28\ := \Posit32::.ctor(Quire).0.num15\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_30;
+                        -- uint return_28;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_30 = (uint)((long)(~bits_30) + 1L);
+                        -- return_28 = (uint)((long)(~bits_28) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32::.ctor(Quire).0.unaryOperationResult.3\ := not(\Posit32::.ctor(Quire).0.bits_30\);
+                        \Posit32::.ctor(Quire).0.unaryOperationResult.3\ := not(\Posit32::.ctor(Quire).0.bits_28\);
                         \Posit32::.ctor(Quire).0.binaryOperationResult.55\ := SmartResize(unsigned(signed(SmartResize((\Posit32::.ctor(Quire).0.unaryOperationResult.3\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32::.ctor(Quire).0.return_30\ := (\Posit32::.ctor(Quire).0.binaryOperationResult.55\);
+                        \Posit32::.ctor(Quire).0.return_28\ := (\Posit32::.ctor(Quire).0.binaryOperationResult.55\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional6 = return_30;
+                        -- conditional6 = return_28;
                         -- 
-                        \Posit32::.ctor(Quire).0.conditional6\ := \Posit32::.ctor(Quire).0.return_30\;
+                        \Posit32::.ctor(Quire).0.conditional6\ := \Posit32::.ctor(Quire).0.return_28\;
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Quire).0._State_22\.
                         if (\Posit32::.ctor(Quire).0._State\ = \Posit32::.ctor(Quire).0._State_44\) then 
                             \Posit32::.ctor(Quire).0._State\ := \Posit32::.ctor(Quire).0._State_43\;
@@ -9588,47 +8522,47 @@ begin
         Variable \Posit32::.ctor(Int32).0._State\: \Posit32::.ctor(Int32).0._States\ := \Posit32::.ctor(Int32).0._State_0\;
         Variable \Posit32::.ctor(Int32).0.this\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::.ctor(Int32).0.value\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::.ctor(Int32).0.bits_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.signBit_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.signed_32\: boolean := false;
-        Variable \Posit32::.ctor(Int32).0.return_32\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Int32).0.bits_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.signBit_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.signed_30\: boolean := false;
+        Variable \Posit32::.ctor(Int32).0.return_30\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.0\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.1\: boolean := false;
-        Variable \Posit32::.ctor(Int32).0.flag_32\: boolean := false;
+        Variable \Posit32::.ctor(Int32).0.flag_30\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.2\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.3\: boolean := false;
-        Variable \Posit32::.ctor(Int32).0.num_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.conditional11_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.num_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.conditional11_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.4\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.5\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.num2_32\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::.ctor(Int32).0.num2_30\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.6\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.7\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::.ctor(Int32).0.num3_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.num3_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.9\: boolean := false;
-        Variable \Posit32::.ctor(Int32).0.num4_32\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::.ctor(Int32).0.num4_30\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::.ctor(Int32).0.num5_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.conditional12_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.num5_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.conditional12_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.11\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.12\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.13\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.14\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.num6_32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::.ctor(Int32).0.conditional13_32\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::.ctor(Int32).0.num6_30\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::.ctor(Int32).0.conditional13_30\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.15\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::.ctor(Int32).0.num7_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.num7_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.18\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.19\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.20\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.21\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.22\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.num8_32\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::.ctor(Int32).0.num8_30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.23\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.25\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -9644,10 +8578,10 @@ begin
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.35\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.36\: boolean := false;
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::.ctor(Int32).0.num9_32\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::.ctor(Int32).0.conditional14_32\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::.ctor(Int32).0.bits_39\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::.ctor(Int32).0.return_39\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Int32).0.num9_30\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Int32).0.conditional14_30\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Int32).0.bits_36\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(Int32).0.return_36\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(Int32).0.unaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(Int32).0.binaryOperationResult.38\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
@@ -9657,47 +8591,47 @@ begin
                 \Posit32::.ctor(Int32).0._Finished\ <= false;
                 \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_0\;
                 \Posit32::.ctor(Int32).0.value\ := to_signed(0, 32);
-                \Posit32::.ctor(Int32).0.bits_32\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.signBit_32\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.signed_32\ := false;
-                \Posit32::.ctor(Int32).0.return_32\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Int32).0.bits_30\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.signBit_30\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.signed_30\ := false;
+                \Posit32::.ctor(Int32).0.return_30\ := to_unsigned(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.0\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.1\ := false;
-                \Posit32::.ctor(Int32).0.flag_32\ := false;
+                \Posit32::.ctor(Int32).0.flag_30\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.2\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.3\ := false;
-                \Posit32::.ctor(Int32).0.num_32\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.conditional11_32\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.num_30\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.conditional11_30\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.4\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.5\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.num2_32\ := to_signed(0, 32);
+                \Posit32::.ctor(Int32).0.num2_30\ := to_signed(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.6\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.7\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.8\ := to_signed(0, 32);
-                \Posit32::.ctor(Int32).0.num3_32\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.num3_30\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.9\ := false;
-                \Posit32::.ctor(Int32).0.num4_32\ := to_signed(0, 32);
+                \Posit32::.ctor(Int32).0.num4_30\ := to_signed(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.10\ := to_signed(0, 32);
-                \Posit32::.ctor(Int32).0.num5_32\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.conditional12_32\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.num5_30\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.conditional12_30\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.11\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.12\ := to_signed(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.13\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.unaryOperationResult.0\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.14\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.num6_32\ := to_signed(0, 32);
-                \Posit32::.ctor(Int32).0.conditional13_32\ := to_signed(0, 32);
+                \Posit32::.ctor(Int32).0.num6_30\ := to_signed(0, 32);
+                \Posit32::.ctor(Int32).0.conditional13_30\ := to_signed(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.15\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.16\ := to_signed(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.17\ := to_signed(0, 32);
-                \Posit32::.ctor(Int32).0.num7_32\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.num7_30\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.18\ := to_signed(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.19\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.20\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.21\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.22\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.num8_32\ := to_unsigned(0, 64);
+                \Posit32::.ctor(Int32).0.num8_30\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.23\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.24\ := to_unsigned(0, 64);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.25\ := to_unsigned(0, 64);
@@ -9713,10 +8647,10 @@ begin
                 \Posit32::.ctor(Int32).0.binaryOperationResult.35\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.36\ := false;
                 \Posit32::.ctor(Int32).0.binaryOperationResult.37\ := to_unsigned(0, 64);
-                \Posit32::.ctor(Int32).0.num9_32\ := to_unsigned(0, 32);
-                \Posit32::.ctor(Int32).0.conditional14_32\ := to_unsigned(0, 32);
-                \Posit32::.ctor(Int32).0.bits_39\ := to_unsigned(0, 32);
-                \Posit32::.ctor(Int32).0.return_39\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Int32).0.num9_30\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Int32).0.conditional14_30\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Int32).0.bits_36\ := to_unsigned(0, 32);
+                \Posit32::.ctor(Int32).0.return_36\ := to_unsigned(0, 32);
                 \Posit32::.ctor(Int32).0.unaryOperationResult.2\ := to_unsigned(0, 32);
                 \Posit32::.ctor(Int32).0.binaryOperationResult.38\ := to_unsigned(0, 32);
             else 
@@ -9748,37 +8682,37 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::FromIntegerBits(System.UInt64,System.UInt64,System.Boolean).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong bits_32;
+                        -- ulong bits_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_32 = (uint)value;
+                        -- bits_30 = (uint)value;
                         -- 
-                        \Posit32::.ctor(Int32).0.bits_32\ := SmartResize(unsigned(\Posit32::.ctor(Int32).0.value\), 64);
+                        \Posit32::.ctor(Int32).0.bits_30\ := SmartResize(unsigned(\Posit32::.ctor(Int32).0.value\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong signBit_32;
+                        -- ulong signBit_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- signBit_32 = 2147483648uL;
+                        -- signBit_30 = 2147483648uL;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::.ctor(Int32).0.signBit_32\ := "0000000000000000000000000000000010000000000000000000000000000000";
+                        \Posit32::.ctor(Int32).0.signBit_30\ := "0000000000000000000000000000000010000000000000000000000000000000";
                         -- The following section was transformed from the .NET statement below:
-                        -- bool signed_32;
+                        -- bool signed_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- signed_32 = true;
+                        -- signed_30 = true;
                         -- 
-                        \Posit32::.ctor(Int32).0.signed_32\ := true;
+                        \Posit32::.ctor(Int32).0.signed_30\ := true;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_32;
+                        -- uint return_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (bits_32 == signBit_32) {
-                        -- 	return_32 = 2147483648u;
-                        -- 	goto Exit_32;
+                        -- if (bits_30 == signBit_30) {
+                        -- 	return_30 = 2147483648u;
+                        -- 	goto Exit_30;
                         -- }
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.0\ := \Posit32::.ctor(Int32).0.bits_32\ = \Posit32::.ctor(Int32).0.signBit_32\;
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.0\ := \Posit32::.ctor(Int32).0.bits_30\ = \Posit32::.ctor(Int32).0.signBit_30\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32::.ctor(Int32).0._State_5\ and ends in state \Posit32::.ctor(Int32).0._State_6\.
@@ -9792,22 +8726,22 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.2817
                     when \Posit32::.ctor(Int32).0._State_3\ => 
-                        -- State for the label Exit_32.
+                        -- State for the label Exit_30.
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = return_32;
+                        -- @this.PositBits = return_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.this\.\PositBits\ := \Posit32::.ctor(Int32).0.return_32\;
+                        \Posit32::.ctor(Int32).0.this\.\PositBits\ := \Posit32::.ctor(Int32).0.return_30\;
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::.ctor(Int32).0._State_4\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (bits_32 == 0uL) {
-                        -- 	return_32 = 0u;
-                        -- 	goto Exit_32;
+                        -- if (bits_30 == 0uL) {
+                        -- 	return_30 = 0u;
+                        -- 	goto Exit_30;
                         -- }
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.1\ := \Posit32::.ctor(Int32).0.bits_32\ = to_unsigned(0, 64);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.1\ := \Posit32::.ctor(Int32).0.bits_30\ = to_unsigned(0, 64);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32::.ctor(Int32).0._State_8\ and ends in state \Posit32::.ctor(Int32).0._State_9\.
@@ -9824,17 +8758,17 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_32 = 2147483648u;
-                        -- 	goto Exit_32;
+                        -- 	return_30 = 2147483648u;
+                        -- 	goto Exit_30;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_32 = 2147483648u;
+                        -- return_30 = 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32::.ctor(Int32).0.return_32\ := "10000000000000000000000000000000";
+                        \Posit32::.ctor(Int32).0.return_30\ := "10000000000000000000000000000000";
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_32;
+                        -- goto Exit_30;
                         -- 
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -9847,25 +8781,25 @@ begin
                     when \Posit32::.ctor(Int32).0._State_7\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag_32;
+                        -- bool flag_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_32 = signed_32 && bits_32 > signBit_32;
+                        -- flag_30 = signed_30 && bits_30 > signBit_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.2\ := \Posit32::.ctor(Int32).0.bits_32\ > \Posit32::.ctor(Int32).0.signBit_32\;
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.3\ := \Posit32::.ctor(Int32).0.signed_32\ and \Posit32::.ctor(Int32).0.binaryOperationResult.2\;
-                        \Posit32::.ctor(Int32).0.flag_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.3\;
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.2\ := \Posit32::.ctor(Int32).0.bits_30\ > \Posit32::.ctor(Int32).0.signBit_30\;
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.3\ := \Posit32::.ctor(Int32).0.signed_30\ and \Posit32::.ctor(Int32).0.binaryOperationResult.2\;
+                        \Posit32::.ctor(Int32).0.flag_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.3\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num_32;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional11_32;
+                        -- ulong num_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_32) {
-                        -- 	conditional11_32 = ((signBit_32 << 1) - bits_32);
+                        -- ulong conditional11_30;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag_30) {
+                        -- 	conditional11_30 = ((signBit_30 << 1) - bits_30);
                         -- } else {
-                        -- 	conditional11_32 = bits_32;
+                        -- 	conditional11_30 = bits_30;
                         -- }
                         -- 
 
@@ -9874,7 +8808,7 @@ begin
                         --     * The false branch starts in state \Posit32::.ctor(Int32).0._State_12\ and ends in state \Posit32::.ctor(Int32).0._State_12\.
                         --     * Execution after either branch will continue in the following state: \Posit32::.ctor(Int32).0._State_10\.
 
-                        if (\Posit32::.ctor(Int32).0.flag_32\) then 
+                        if (\Posit32::.ctor(Int32).0.flag_30\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_11\;
                         else 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_12\;
@@ -9884,16 +8818,16 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_32 = 0u;
-                        -- 	goto Exit_32;
+                        -- 	return_30 = 0u;
+                        -- 	goto Exit_30;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_32 = 0u;
+                        -- return_30 = 0u;
                         -- 
-                        \Posit32::.ctor(Int32).0.return_32\ := to_unsigned(0, 32);
+                        \Posit32::.ctor(Int32).0.return_30\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_32;
+                        -- goto Exit_30;
                         -- 
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -9906,20 +8840,20 @@ begin
                     when \Posit32::.ctor(Int32).0._State_10\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num_32 = (conditional11_32);
+                        -- num_30 = (conditional11_30);
                         -- 
-                        \Posit32::.ctor(Int32).0.num_32\ := (\Posit32::.ctor(Int32).0.conditional11_32\);
+                        \Posit32::.ctor(Int32).0.num_30\ := (\Posit32::.ctor(Int32).0.conditional11_30\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num2_32;
+                        -- int num2_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_32 = 63;
+                        -- num2_30 = 63;
                         -- 
-                        \Posit32::.ctor(Int32).0.num2_32\ := to_signed(63, 32);
+                        \Posit32::.ctor(Int32).0.num2_30\ := to_signed(63, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num_32 < 9223372036854775808uL) {
-                        -- 	num_32 = num_32 << 1;
-                        -- 	num2_32 = num2_32 - 1;
+                        -- while (num_30 < 9223372036854775808uL) {
+                        -- 	num_30 = num_30 << 1;
+                        -- 	num2_30 = num2_30 - 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -9929,15 +8863,15 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional11_32 = ((signBit_32 << 1) - bits_32);
+                        -- 	conditional11_30 = ((signBit_30 << 1) - bits_30);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional11_32 = ((signBit_32 << 1) - bits_32);
+                        -- conditional11_30 = ((signBit_30 << 1) - bits_30);
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.4\ := SmartResize(shift_left(\Posit32::.ctor(Int32).0.signBit_32\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.5\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.4\) - \Posit32::.ctor(Int32).0.bits_32\;
-                        \Posit32::.ctor(Int32).0.conditional11_32\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.5\);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.4\ := SmartResize(shift_left(\Posit32::.ctor(Int32).0.signBit_30\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.5\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.4\) - \Posit32::.ctor(Int32).0.bits_30\;
+                        \Posit32::.ctor(Int32).0.conditional11_30\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.5\);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_7\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_11\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_10\;
@@ -9947,13 +8881,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::.ctor(Int32).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional11_32 = bits_32;
+                        -- 	conditional11_30 = bits_30;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional11_32 = bits_32;
+                        -- conditional11_30 = bits_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.conditional11_32\ := \Posit32::.ctor(Int32).0.bits_32\;
+                        \Posit32::.ctor(Int32).0.conditional11_30\ := \Posit32::.ctor(Int32).0.bits_30\;
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_7\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_12\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_10\;
@@ -9963,24 +8897,24 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit32::.ctor(Int32).0._State_10\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.6\ := \Posit32::.ctor(Int32).0.num_32\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.6\ := \Posit32::.ctor(Int32).0.num_30\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\Posit32::.ctor(Int32).0.binaryOperationResult.6\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num_32 = num_32 << 1;
-                            -- 	num2_32 = num2_32 - 1;
+                            -- 	num_30 = num_30 << 1;
+                            -- 	num2_30 = num2_30 - 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num_32 = num_32 << 1;
+                            -- num_30 = num_30 << 1;
                             -- 
-                            \Posit32::.ctor(Int32).0.binaryOperationResult.7\ := SmartResize(shift_left(\Posit32::.ctor(Int32).0.num_32\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Posit32::.ctor(Int32).0.num_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.7\;
+                            \Posit32::.ctor(Int32).0.binaryOperationResult.7\ := SmartResize(shift_left(\Posit32::.ctor(Int32).0.num_30\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Posit32::.ctor(Int32).0.num_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.7\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num2_32 = num2_32 - 1;
+                            -- num2_30 = num2_30 - 1;
                             -- 
-                            \Posit32::.ctor(Int32).0.binaryOperationResult.8\ := \Posit32::.ctor(Int32).0.num2_32\ - to_signed(1, 32);
-                            \Posit32::.ctor(Int32).0.num2_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.8\;
+                            \Posit32::.ctor(Int32).0.binaryOperationResult.8\ := \Posit32::.ctor(Int32).0.num2_30\ - to_signed(1, 32);
+                            \Posit32::.ctor(Int32).0.num2_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.8\;
                         else 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_14\;
                         end if;
@@ -9988,41 +8922,41 @@ begin
                     when \Posit32::.ctor(Int32).0._State_14\ => 
                         -- State after the while loop which was started in state \Posit32::.ctor(Int32).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_32;
+                        -- ulong num3_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num2_32 >= 120) {
-                        -- 	num3_32 = 2147483647uL;
+                        -- if (num2_30 >= 120) {
+                        -- 	num3_30 = 2147483647uL;
                         -- } else {
-                        -- 	int num4_32;
-                        -- 	num4_32 = num2_32 >> 2;
-                        -- 	ulong num5_32;
-                        -- 	ulong conditional12_32;
-                        -- 	if ((num4_32 >= 0)) {
-                        -- 		conditional12_32 = (~(18446744073709551615uL >> num4_32 + 1));
+                        -- 	int num4_30;
+                        -- 	num4_30 = num2_30 >> 2;
+                        -- 	ulong num5_30;
+                        -- 	ulong conditional12_30;
+                        -- 	if ((num4_30 >= 0)) {
+                        -- 		conditional12_30 = (~(18446744073709551615uL >> num4_30 + 1));
                         -- 	} else {
-                        -- 		conditional12_32 = (9223372036854775808uL >> -num4_32);
+                        -- 		conditional12_30 = (9223372036854775808uL >> -num4_30);
                         -- 	}
-                        -- 	num5_32 = (conditional12_32);
-                        -- 	int num6_32;
-                        -- 	int conditional13_32;
-                        -- 	if ((num4_32 >= 0)) {
-                        -- 		conditional13_32 = (num4_32 + 2);
+                        -- 	num5_30 = (conditional12_30);
+                        -- 	int num6_30;
+                        -- 	int conditional13_30;
+                        -- 	if ((num4_30 >= 0)) {
+                        -- 		conditional13_30 = (num4_30 + 2);
                         -- 	} else {
-                        -- 		conditional13_32 = (1 - num4_32);
+                        -- 		conditional13_30 = (1 - num4_30);
                         -- 	}
-                        -- 	num6_32 = (conditional13_32);
-                        -- 	ulong num7_32;
-                        -- 	num7_32 = (ulong)((long)(num2_32 & 3) << 62) | ((num_32 & 9223372036854775807uL) >> 1);
-                        -- 	ulong num8_32;
-                        -- 	num8_32 = num5_32 | (num7_32 >> num6_32);
-                        -- 	num3_32 = num8_32 >> 33;
-                        -- 	if ((num8_32 & 4294967296uL) != 0uL && ((num_32 & 4294967295uL) != 0uL || (num8_32 & 4294967295uL) != 0uL || (num3_32 & 1uL) != 0uL)) {
-                        -- 		num3_32 = (ulong)(num3_32 + 1uL);
+                        -- 	num6_30 = (conditional13_30);
+                        -- 	ulong num7_30;
+                        -- 	num7_30 = (ulong)((long)(num2_30 & 3) << 62) | ((num_30 & 9223372036854775807uL) >> 1);
+                        -- 	ulong num8_30;
+                        -- 	num8_30 = num5_30 | (num7_30 >> num6_30);
+                        -- 	num3_30 = num8_30 >> 33;
+                        -- 	if ((num8_30 & 4294967296uL) != 0uL && ((num_30 & 4294967295uL) != 0uL || (num8_30 & 4294967295uL) != 0uL || (num3_30 & 1uL) != 0uL)) {
+                        -- 		num3_30 = (ulong)(num3_30 + 1uL);
                         -- 	}
                         -- }
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.9\ := \Posit32::.ctor(Int32).0.num2_32\ >= to_signed(120, 32);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.9\ := \Posit32::.ctor(Int32).0.num2_30\ >= to_signed(120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32::.ctor(Int32).0._State_16\ and ends in state \Posit32::.ctor(Int32).0._State_16\.
@@ -10038,27 +8972,27 @@ begin
                     when \Posit32::.ctor(Int32).0._State_15\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num9_32;
+                        -- uint num9_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_32 = (uint)num3_32;
+                        -- num9_30 = (uint)num3_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.num9_32\ := SmartResize(\Posit32::.ctor(Int32).0.num3_32\, 32);
+                        \Posit32::.ctor(Int32).0.num9_30\ := SmartResize(\Posit32::.ctor(Int32).0.num3_30\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional14_32;
+                        -- uint conditional14_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_32) {
+                        -- if (flag_30) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_39;
-                        -- 	bits_39 = num9_32;
-                        -- 	uint return_39;
-                        -- 	return_39 = (uint)((long)(~bits_39) + 1L);
+                        -- 	uint bits_36;
+                        -- 	bits_36 = num9_30;
+                        -- 	uint return_36;
+                        -- 	return_36 = (uint)((long)(~bits_36) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional14_32 = return_39;
+                        -- 	conditional14_30 = return_36;
                         -- } else {
-                        -- 	conditional14_32 = num9_32;
+                        -- 	conditional14_30 = num9_30;
                         -- }
                         -- 
 
@@ -10067,7 +9001,7 @@ begin
                         --     * The false branch starts in state \Posit32::.ctor(Int32).0._State_34\ and ends in state \Posit32::.ctor(Int32).0._State_34\.
                         --     * Execution after either branch will continue in the following state: \Posit32::.ctor(Int32).0._State_32\.
 
-                        if (\Posit32::.ctor(Int32).0.flag_32\) then 
+                        if (\Posit32::.ctor(Int32).0.flag_30\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_33\;
                         else 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_34\;
@@ -10077,13 +9011,13 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num3_32 = 2147483647uL;
+                        -- 	num3_30 = 2147483647uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_32 = 2147483647uL;
+                        -- num3_30 = 2147483647uL;
                         -- 
-                        \Posit32::.ctor(Int32).0.num3_32\ := to_unsigned(2147483647, 64);
+                        \Posit32::.ctor(Int32).0.num3_30\ := to_unsigned(2147483647, 64);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_14\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_16\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_15\;
@@ -10093,56 +9027,56 @@ begin
                         -- False branch of the if-else started in state \Posit32::.ctor(Int32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num4_32;
-                        -- 	num4_32 = num2_32 >> 2;
-                        -- 	ulong num5_32;
-                        -- 	ulong conditional12_32;
-                        -- 	if ((num4_32 >= 0)) {
-                        -- 		conditional12_32 = (~(18446744073709551615uL >> num4_32 + 1));
+                        -- 	int num4_30;
+                        -- 	num4_30 = num2_30 >> 2;
+                        -- 	ulong num5_30;
+                        -- 	ulong conditional12_30;
+                        -- 	if ((num4_30 >= 0)) {
+                        -- 		conditional12_30 = (~(18446744073709551615uL >> num4_30 + 1));
                         -- 	} else {
-                        -- 		conditional12_32 = (9223372036854775808uL >> -num4_32);
+                        -- 		conditional12_30 = (9223372036854775808uL >> -num4_30);
                         -- 	}
-                        -- 	num5_32 = (conditional12_32);
-                        -- 	int num6_32;
-                        -- 	int conditional13_32;
-                        -- 	if ((num4_32 >= 0)) {
-                        -- 		conditional13_32 = (num4_32 + 2);
+                        -- 	num5_30 = (conditional12_30);
+                        -- 	int num6_30;
+                        -- 	int conditional13_30;
+                        -- 	if ((num4_30 >= 0)) {
+                        -- 		conditional13_30 = (num4_30 + 2);
                         -- 	} else {
-                        -- 		conditional13_32 = (1 - num4_32);
+                        -- 		conditional13_30 = (1 - num4_30);
                         -- 	}
-                        -- 	num6_32 = (conditional13_32);
-                        -- 	ulong num7_32;
-                        -- 	num7_32 = (ulong)((long)(num2_32 & 3) << 62) | ((num_32 & 9223372036854775807uL) >> 1);
-                        -- 	ulong num8_32;
-                        -- 	num8_32 = num5_32 | (num7_32 >> num6_32);
-                        -- 	num3_32 = num8_32 >> 33;
-                        -- 	if ((num8_32 & 4294967296uL) != 0uL && ((num_32 & 4294967295uL) != 0uL || (num8_32 & 4294967295uL) != 0uL || (num3_32 & 1uL) != 0uL)) {
-                        -- 		num3_32 = (ulong)(num3_32 + 1uL);
+                        -- 	num6_30 = (conditional13_30);
+                        -- 	ulong num7_30;
+                        -- 	num7_30 = (ulong)((long)(num2_30 & 3) << 62) | ((num_30 & 9223372036854775807uL) >> 1);
+                        -- 	ulong num8_30;
+                        -- 	num8_30 = num5_30 | (num7_30 >> num6_30);
+                        -- 	num3_30 = num8_30 >> 33;
+                        -- 	if ((num8_30 & 4294967296uL) != 0uL && ((num_30 & 4294967295uL) != 0uL || (num8_30 & 4294967295uL) != 0uL || (num3_30 & 1uL) != 0uL)) {
+                        -- 		num3_30 = (ulong)(num3_30 + 1uL);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num4_32;
+                        -- int num4_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_32 = num2_32 >> 2;
+                        -- num4_30 = num2_30 >> 2;
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.10\ := shift_right(\Posit32::.ctor(Int32).0.num2_32\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \Posit32::.ctor(Int32).0.num4_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.10\;
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.10\ := shift_right(\Posit32::.ctor(Int32).0.num2_30\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \Posit32::.ctor(Int32).0.num4_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.10\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num5_32;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional12_32;
+                        -- ulong num5_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num4_32 >= 0)) {
-                        -- 	conditional12_32 = (~(18446744073709551615uL >> num4_32 + 1));
+                        -- ulong conditional12_30;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num4_30 >= 0)) {
+                        -- 	conditional12_30 = (~(18446744073709551615uL >> num4_30 + 1));
                         -- } else {
-                        -- 	conditional12_32 = (9223372036854775808uL >> -num4_32);
+                        -- 	conditional12_30 = (9223372036854775808uL >> -num4_30);
                         -- }
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.11\ := \Posit32::.ctor(Int32).0.num4_32\ >= to_signed(0, 32);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.11\ := \Posit32::.ctor(Int32).0.num4_30\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32::.ctor(Int32).0._State_19\ and ends in state \Posit32::.ctor(Int32).0._State_20\.
@@ -10158,23 +9092,23 @@ begin
                     when \Posit32::.ctor(Int32).0._State_18\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_32 = (conditional12_32);
+                        -- num5_30 = (conditional12_30);
                         -- 
-                        \Posit32::.ctor(Int32).0.num5_32\ := (\Posit32::.ctor(Int32).0.conditional12_32\);
+                        \Posit32::.ctor(Int32).0.num5_30\ := (\Posit32::.ctor(Int32).0.conditional12_30\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num6_32;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional13_32;
+                        -- int num6_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num4_32 >= 0)) {
-                        -- 	conditional13_32 = (num4_32 + 2);
+                        -- int conditional13_30;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num4_30 >= 0)) {
+                        -- 	conditional13_30 = (num4_30 + 2);
                         -- } else {
-                        -- 	conditional13_32 = (1 - num4_32);
+                        -- 	conditional13_30 = (1 - num4_30);
                         -- }
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.15\ := \Posit32::.ctor(Int32).0.num4_32\ >= to_signed(0, 32);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.15\ := \Posit32::.ctor(Int32).0.num4_30\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32::.ctor(Int32).0._State_24\ and ends in state \Posit32::.ctor(Int32).0._State_24\.
@@ -10191,21 +9125,21 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional12_32 = (~(18446744073709551615uL >> num4_32 + 1));
+                        -- 	conditional12_30 = (~(18446744073709551615uL >> num4_30 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional12_32 = (~(18446744073709551615uL >> num4_32 + 1));
+                        -- conditional12_30 = (~(18446744073709551615uL >> num4_30 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.12\ := \Posit32::.ctor(Int32).0.num4_32\ + to_signed(1, 32);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.12\ := \Posit32::.ctor(Int32).0.num4_30\ + to_signed(1, 32);
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_20\;
                         -- Clock cycles needed to complete this state (approximation): 0.4704
                     when \Posit32::.ctor(Int32).0._State_20\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::.ctor(Int32).0.binaryOperationResult.13\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32::.ctor(Int32).0.binaryOperationResult.12\, 6) and "111111"))), 64);
                         \Posit32::.ctor(Int32).0.unaryOperationResult.0\ := not((\Posit32::.ctor(Int32).0.binaryOperationResult.13\));
-                        \Posit32::.ctor(Int32).0.conditional12_32\ := (\Posit32::.ctor(Int32).0.unaryOperationResult.0\);
+                        \Posit32::.ctor(Int32).0.conditional12_30\ := (\Posit32::.ctor(Int32).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_17\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_20\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_18\;
@@ -10215,20 +9149,20 @@ begin
                         -- False branch of the if-else started in state \Posit32::.ctor(Int32).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional12_32 = (9223372036854775808uL >> -num4_32);
+                        -- 	conditional12_30 = (9223372036854775808uL >> -num4_30);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional12_32 = (9223372036854775808uL >> -num4_32);
+                        -- conditional12_30 = (9223372036854775808uL >> -num4_30);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32::.ctor(Int32).0.unaryOperationResult.1\ := -\Posit32::.ctor(Int32).0.num4_32\;
+                        \Posit32::.ctor(Int32).0.unaryOperationResult.1\ := -\Posit32::.ctor(Int32).0.num4_30\;
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_22\;
                         -- Clock cycles needed to complete this state (approximation): 0.3119
                     when \Posit32::.ctor(Int32).0._State_22\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::.ctor(Int32).0.binaryOperationResult.14\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32::.ctor(Int32).0.unaryOperationResult.1\, 6) and "111111"))), 64);
-                        \Posit32::.ctor(Int32).0.conditional12_32\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.14\);
+                        \Posit32::.ctor(Int32).0.conditional12_30\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.14\);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_17\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_22\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_18\;
@@ -10237,27 +9171,27 @@ begin
                     when \Posit32::.ctor(Int32).0._State_23\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_18\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_32 = (conditional13_32);
+                        -- num6_30 = (conditional13_30);
                         -- 
-                        \Posit32::.ctor(Int32).0.num6_32\ := (\Posit32::.ctor(Int32).0.conditional13_32\);
+                        \Posit32::.ctor(Int32).0.num6_30\ := (\Posit32::.ctor(Int32).0.conditional13_30\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num7_32;
+                        -- ulong num7_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_32 = (ulong)((long)(num2_32 & 3) << 62) | ((num_32 & 9223372036854775807uL) >> 1);
+                        -- num7_30 = (ulong)((long)(num2_30 & 3) << 62) | ((num_30 & 9223372036854775807uL) >> 1);
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.18\ := SmartResize(\Posit32::.ctor(Int32).0.num2_32\ and to_signed(3, 32), 64);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.18\ := SmartResize(\Posit32::.ctor(Int32).0.num2_30\ and to_signed(3, 32), 64);
                         \Posit32::.ctor(Int32).0.binaryOperationResult.19\ := SmartResize(unsigned(shift_left((\Posit32::.ctor(Int32).0.binaryOperationResult.18\), to_integer(unsigned(SmartResize(to_signed(62, 32), 6))))), 64);
                         -- Since the integer literal 9223372036854775807 was out of the VHDL integer range it was substituted with a binary literal (111111111111111111111111111111111111111111111111111111111111111).
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.20\ := \Posit32::.ctor(Int32).0.num_32\ and "0111111111111111111111111111111111111111111111111111111111111111";
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.20\ := \Posit32::.ctor(Int32).0.num_30\ and "0111111111111111111111111111111111111111111111111111111111111111";
                         \Posit32::.ctor(Int32).0.binaryOperationResult.21\ := SmartResize(shift_right((\Posit32::.ctor(Int32).0.binaryOperationResult.20\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111"))), 64);
                         \Posit32::.ctor(Int32).0.binaryOperationResult.22\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.19\) or (\Posit32::.ctor(Int32).0.binaryOperationResult.21\);
-                        \Posit32::.ctor(Int32).0.num7_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.22\;
+                        \Posit32::.ctor(Int32).0.num7_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num8_32;
+                        -- ulong num8_30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_32 = num5_32 | (num7_32 >> num6_32);
+                        -- num8_30 = num5_30 | (num7_30 >> num6_30);
                         -- 
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_26\;
                         -- Clock cycles needed to complete this state (approximation): 0.9038
@@ -10265,14 +9199,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_18\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_32 = (num4_32 + 2);
+                        -- 	conditional13_30 = (num4_30 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_32 = (num4_32 + 2);
+                        -- conditional13_30 = (num4_30 + 2);
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.16\ := \Posit32::.ctor(Int32).0.num4_32\ + to_signed(2, 32);
-                        \Posit32::.ctor(Int32).0.conditional13_32\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.16\);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.16\ := \Posit32::.ctor(Int32).0.num4_30\ + to_signed(2, 32);
+                        \Posit32::.ctor(Int32).0.conditional13_30\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.16\);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_18\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_24\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_23\;
@@ -10282,14 +9216,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::.ctor(Int32).0._State_18\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_32 = (1 - num4_32);
+                        -- 	conditional13_30 = (1 - num4_30);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_32 = (1 - num4_32);
+                        -- conditional13_30 = (1 - num4_30);
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.17\ := to_signed(1, 32) - \Posit32::.ctor(Int32).0.num4_32\;
-                        \Posit32::.ctor(Int32).0.conditional13_32\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.17\);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.17\ := to_signed(1, 32) - \Posit32::.ctor(Int32).0.num4_30\;
+                        \Posit32::.ctor(Int32).0.conditional13_30\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.17\);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_18\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_25\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_23\;
@@ -10297,42 +9231,42 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3263
                     when \Posit32::.ctor(Int32).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.23\ := SmartResize(shift_right(\Posit32::.ctor(Int32).0.num7_32\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32::.ctor(Int32).0.num6_32\, 64), 6) and "111111"))), 64);
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.24\ := \Posit32::.ctor(Int32).0.num5_32\ or (\Posit32::.ctor(Int32).0.binaryOperationResult.23\);
-                        \Posit32::.ctor(Int32).0.num8_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.24\;
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.23\ := SmartResize(shift_right(\Posit32::.ctor(Int32).0.num7_30\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32::.ctor(Int32).0.num6_30\, 64), 6) and "111111"))), 64);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.24\ := \Posit32::.ctor(Int32).0.num5_30\ or (\Posit32::.ctor(Int32).0.binaryOperationResult.23\);
+                        \Posit32::.ctor(Int32).0.num8_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_32 = num8_32 >> 33;
+                        -- num3_30 = num8_30 >> 33;
                         -- 
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.9145
                     when \Posit32::.ctor(Int32).0._State_27\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.25\ := SmartResize(shift_right(\Posit32::.ctor(Int32).0.num8_32\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
-                        \Posit32::.ctor(Int32).0.num3_32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.25\;
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.25\ := SmartResize(shift_right(\Posit32::.ctor(Int32).0.num8_30\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
+                        \Posit32::.ctor(Int32).0.num3_30\ := \Posit32::.ctor(Int32).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num8_32 & 4294967296uL) != 0uL && ((num_32 & 4294967295uL) != 0uL || (num8_32 & 4294967295uL) != 0uL || (num3_32 & 1uL) != 0uL)) {
-                        -- 	num3_32 = (ulong)(num3_32 + 1uL);
+                        -- if ((num8_30 & 4294967296uL) != 0uL && ((num_30 & 4294967295uL) != 0uL || (num8_30 & 4294967295uL) != 0uL || (num3_30 & 1uL) != 0uL)) {
+                        -- 	num3_30 = (ulong)(num3_30 + 1uL);
                         -- }
                         -- 
                         -- Since the integer literal 4294967296 was out of the VHDL integer range it was substituted with a binary literal (100000000000000000000000000000000).
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.26\ := \Posit32::.ctor(Int32).0.num8_32\ and "0000000000000000000000000000000100000000000000000000000000000000";
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.26\ := \Posit32::.ctor(Int32).0.num8_30\ and "0000000000000000000000000000000100000000000000000000000000000000";
                         \Posit32::.ctor(Int32).0.binaryOperationResult.27\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.26\) /= to_unsigned(0, 64);
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_28\;
                         -- Clock cycles needed to complete this state (approximation): 0.8298
                     when \Posit32::.ctor(Int32).0._State_28\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.28\ := \Posit32::.ctor(Int32).0.num_32\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.28\ := \Posit32::.ctor(Int32).0.num_30\ and "0000000000000000000000000000000011111111111111111111111111111111";
                         \Posit32::.ctor(Int32).0.binaryOperationResult.29\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.28\) /= to_unsigned(0, 64);
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.30\ := \Posit32::.ctor(Int32).0.num8_32\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.30\ := \Posit32::.ctor(Int32).0.num8_30\ and "0000000000000000000000000000000011111111111111111111111111111111";
                         \Posit32::.ctor(Int32).0.binaryOperationResult.31\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.30\) /= to_unsigned(0, 64);
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_29\;
                         -- Clock cycles needed to complete this state (approximation): 0.9102
                     when \Posit32::.ctor(Int32).0._State_29\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::.ctor(Int32).0.binaryOperationResult.32\ := \Posit32::.ctor(Int32).0.binaryOperationResult.29\ or \Posit32::.ctor(Int32).0.binaryOperationResult.31\;
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.33\ := \Posit32::.ctor(Int32).0.num3_32\ and to_unsigned(1, 64);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.33\ := \Posit32::.ctor(Int32).0.num3_30\ and to_unsigned(1, 64);
                         \Posit32::.ctor(Int32).0.binaryOperationResult.34\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.33\) /= to_unsigned(0, 64);
                         \Posit32::.ctor(Int32).0.binaryOperationResult.35\ := \Posit32::.ctor(Int32).0.binaryOperationResult.32\ or \Posit32::.ctor(Int32).0.binaryOperationResult.34\;
                         \Posit32::.ctor(Int32).0.binaryOperationResult.36\ := \Posit32::.ctor(Int32).0.binaryOperationResult.27\ and (\Posit32::.ctor(Int32).0.binaryOperationResult.35\);
@@ -10359,14 +9293,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::.ctor(Int32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num3_32 = (ulong)(num3_32 + 1uL);
+                        -- 	num3_30 = (ulong)(num3_30 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_32 = (ulong)(num3_32 + 1uL);
+                        -- num3_30 = (ulong)(num3_30 + 1uL);
                         -- 
-                        \Posit32::.ctor(Int32).0.binaryOperationResult.37\ := \Posit32::.ctor(Int32).0.num3_32\ + to_unsigned(1, 64);
-                        \Posit32::.ctor(Int32).0.num3_32\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.37\);
+                        \Posit32::.ctor(Int32).0.binaryOperationResult.37\ := \Posit32::.ctor(Int32).0.num3_30\ + to_unsigned(1, 64);
+                        \Posit32::.ctor(Int32).0.num3_30\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.37\);
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_29\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_31\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_30\;
@@ -10375,11 +9309,11 @@ begin
                     when \Posit32::.ctor(Int32).0._State_32\ => 
                         -- State after the if-else which was started in state \Posit32::.ctor(Int32).0._State_15\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_32 = conditional14_32;
+                        -- return_30 = conditional14_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.return_32\ := \Posit32::.ctor(Int32).0.conditional14_32\;
+                        \Posit32::.ctor(Int32).0.return_30\ := \Posit32::.ctor(Int32).0.conditional14_30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_32:
+                        -- Exit_30:
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::FromIntegerBits(System.UInt64,System.UInt64,System.Boolean).
                         -- 
                         \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_3\;
@@ -10390,12 +9324,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_39;
-                        -- 	bits_39 = num9_32;
-                        -- 	uint return_39;
-                        -- 	return_39 = (uint)((long)(~bits_39) + 1L);
+                        -- 	uint bits_36;
+                        -- 	bits_36 = num9_30;
+                        -- 	uint return_36;
+                        -- 	return_36 = (uint)((long)(~bits_36) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional14_32 = return_39;
+                        -- 	conditional14_30 = return_36;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -10403,26 +9337,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_39;
+                        -- uint bits_36;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_39 = num9_32;
+                        -- bits_36 = num9_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.bits_39\ := \Posit32::.ctor(Int32).0.num9_32\;
+                        \Posit32::.ctor(Int32).0.bits_36\ := \Posit32::.ctor(Int32).0.num9_30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_39;
+                        -- uint return_36;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_39 = (uint)((long)(~bits_39) + 1L);
+                        -- return_36 = (uint)((long)(~bits_36) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32::.ctor(Int32).0.unaryOperationResult.2\ := not(\Posit32::.ctor(Int32).0.bits_39\);
+                        \Posit32::.ctor(Int32).0.unaryOperationResult.2\ := not(\Posit32::.ctor(Int32).0.bits_36\);
                         \Posit32::.ctor(Int32).0.binaryOperationResult.38\ := SmartResize(unsigned(signed(SmartResize((\Posit32::.ctor(Int32).0.unaryOperationResult.2\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32::.ctor(Int32).0.return_39\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.38\);
+                        \Posit32::.ctor(Int32).0.return_36\ := (\Posit32::.ctor(Int32).0.binaryOperationResult.38\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_32 = return_39;
+                        -- conditional14_30 = return_36;
                         -- 
-                        \Posit32::.ctor(Int32).0.conditional14_32\ := \Posit32::.ctor(Int32).0.return_39\;
+                        \Posit32::.ctor(Int32).0.conditional14_30\ := \Posit32::.ctor(Int32).0.return_36\;
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_15\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_33\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_32\;
@@ -10432,13 +9366,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::.ctor(Int32).0._State_15\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14_32 = num9_32;
+                        -- 	conditional14_30 = num9_30;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_32 = num9_32;
+                        -- conditional14_30 = num9_30;
                         -- 
-                        \Posit32::.ctor(Int32).0.conditional14_32\ := \Posit32::.ctor(Int32).0.num9_32\;
+                        \Posit32::.ctor(Int32).0.conditional14_30\ := \Posit32::.ctor(Int32).0.num9_30\;
                         -- Going to the state after the if-else which was started in state \Posit32::.ctor(Int32).0._State_15\.
                         if (\Posit32::.ctor(Int32).0._State\ = \Posit32::.ctor(Int32).0._State_34\) then 
                             \Posit32::.ctor(Int32).0._State\ := \Posit32::.ctor(Int32).0._State_32\;
@@ -10457,37 +9391,24 @@ begin
         Variable \Posit32::FusedSum(Posit32[],Quire).0.posits\: \Lombiq.Arithmetics.Posit32_Array\(0 to 159);
         Variable \Posit32::FusedSum(Posit32[],Quire).0.startingValue\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.quire\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.object25\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.return.0\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.1\: boolean := false;
+        Variable \Posit32::FusedSum(Posit32[],Quire).0.return.1\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.num\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.this_33\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.return_33\: boolean := false;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\: boolean := false;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.return.2\: \Lombiq.Arithmetics.Quire\;
         Variable \Posit32::FusedSum(Posit32[],Quire).0.return.3\: \Lombiq.Arithmetics.Quire\;
-        Variable \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
                 -- Synchronous reset
                 \Posit32::FusedSum(Posit32[],Quire).0._Finished\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\ <= to_unsigned(0, 32);
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\ <= to_unsigned(0, 16);
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\ <= to_signed(0, 32);
-                \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ <= false;
-                \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ <= false;
                 \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= false;
                 \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= false;
                 \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_0\;
-                \Posit32::FusedSum(Posit32[],Quire).0.return.1\ := false;
                 \Posit32::FusedSum(Posit32[],Quire).0.num\ := to_signed(0, 32);
                 \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\ := false;
-                \Posit32::FusedSum(Posit32[],Quire).0.return_33\ := false;
-                \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\ := false;
-                \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.2\ := to_signed(0, 32);
+                \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\ := to_signed(0, 32);
             else 
                 case \Posit32::FusedSum(Posit32[],Quire).0._State\ is 
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_0\ => 
@@ -10517,248 +9438,108 @@ begin
                         -- Quire quire;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Quire object25;
+                        -- quire = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [0]));
                         -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- object25 = new Quire (1u, 512);
-                        -- 
-                        -- Initializing record fields to their defaults.
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\IsNull\ := false;
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\Size\ := to_unsigned(0, 16);
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Posit32::FusedSum(Posit32[],Quire).0.object25\.\Segments\ := (others => to_unsigned(0, 64));
-                        -- Invoking the target's constructor.
-                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16)
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.object25\;
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\ <= to_unsigned(1, 32);
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(512, 32)), 16);
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ <= true;
+                        -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
+                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(to_signed(0, 32)));
+                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
                         \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_3\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16)
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.object25\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.In.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- quire = Quire.op_LeftShift (object25, 511);
-                            -- 
-                            -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32)
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.object25\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\ <= to_signed(511, 32);
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ <= true;
+                        -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
+                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Finished.0\) then 
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= false;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.0\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\;
+                            -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.return.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= true;
                             \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_4\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_4\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32)
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.0\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).return.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.object25\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.return.0\;
+                        -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
+                        if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Finished.0\) then 
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= false;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.1\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).return.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.return.0\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.return.1\;
                             -- The following section was transformed from the .NET statement below:
-                            -- if (Quire.op_Equality (startingValue, quire)) {
-                            -- 	return quire;
+                            -- int num;
+                            -- 
+                            -- The following section was transformed from the .NET statement below:
+                            -- num = 1;
+                            -- 
+                            \Posit32::FusedSum(Posit32[],Quire).0.num\ := to_signed(1, 32);
+                            -- The following section was transformed from the .NET statement below:
+                            -- while (num < 160) {
+                            -- 	quire = Quire.op_Addition (quire, Posit32.op_Explicit (posits [num]));
+                            -- 	num = num + 1;
                             -- }
                             -- 
-                            -- Starting state machine invocation for the following method: System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ <= true;
+                            -- Starting a while loop.
                             \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_5\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::FusedSum(Posit32[],Quire).0._State_5\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
-                        if (\Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Finished.0\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\ <= false;
-                            \Posit32::FusedSum(Posit32[],Quire).0.return.1\ := \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).return.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.In.0\;
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::FusedSum(Posit32[],Quire).0._State_7\ and ends in state \Posit32::FusedSum(Posit32[],Quire).0._State_7\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::FusedSum(Posit32[],Quire).0._State_6\.
-
-                            if (\Posit32::FusedSum(Posit32[],Quire).0.return.1\) then 
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_7\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_6\;
-                            end if;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_6\ => 
-                        -- State after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 0;
-                        -- 
-                        \Posit32::FusedSum(Posit32[],Quire).0.num\ := to_signed(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while (num < 160) {
-                        -- 	;
-                        -- 	// Starting inlined block of the method System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().
-                        -- 	Lombiq.Arithmetics.Posit32 this_33;
-                        -- 	this_33 = posits [num];
-                        -- 	bool return_33;
-                        -- 	return_33 = this_33.PositBits == 2147483648u;
-                        -- 	// Ending inlined block of the method System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().
-                        -- 	if (return_33) {
-                        -- 		return quire;
-                        -- 	}
-                        -- 	startingValue = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [num]));
-                        -- 	num = num + 1;
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_8\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_7\ => 
-                        -- True branch of the if-else started in state \Posit32::FusedSum(Posit32[],Quire).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	return quire;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- return quire;
-                        -- 
-                        \Posit32::FusedSum(Posit32[],Quire).0.return\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_5\.
-                        if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_7\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_6\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_8\ => 
-                        -- Repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_6\.
+                        -- Repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_4\.
                         -- The while loop's condition:
                         \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\ := \Posit32::FusedSum(Posit32[],Quire).0.num\ < to_signed(160, 32);
                         if (\Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.0\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	;
-                            -- 	// Starting inlined block of the method System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().
-                            -- 	Lombiq.Arithmetics.Posit32 this_33;
-                            -- 	this_33 = posits [num];
-                            -- 	bool return_33;
-                            -- 	return_33 = this_33.PositBits == 2147483648u;
-                            -- 	// Ending inlined block of the method System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().
-                            -- 	if (return_33) {
-                            -- 		return quire;
-                            -- 	}
-                            -- 	startingValue = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [num]));
+                            -- 	quire = Quire.op_Addition (quire, Posit32.op_Explicit (posits [num]));
                             -- 	num = num + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- ;
-                            -- // Starting inlined block of the method System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().
+                            -- quire = Quire.op_Addition (quire, Posit32.op_Explicit (posits [num]));
                             -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- Lombiq.Arithmetics.Posit32 this_33;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- this_33 = posits [num];
-                            -- 
-                            \Posit32::FusedSum(Posit32[],Quire).0.this_33\ := \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(\Posit32::FusedSum(Posit32[],Quire).0.num\));
-                            -- The following section was transformed from the .NET statement below:
-                            -- bool return_33;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- return_33 = this_33.PositBits == 2147483648u;
-                            -- // Ending inlined block of the method System.Boolean Lombiq.Arithmetics.Posit32::IsNaN().
-                            -- 
-                            -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                            \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\ := \Posit32::FusedSum(Posit32[],Quire).0.this_33\.\PositBits\ = "10000000000000000000000000000000";
-                            \Posit32::FusedSum(Posit32[],Quire).0.return_33\ := \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (return_33) {
-                            -- 	return quire;
-                            -- }
-                            -- 
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Posit32::FusedSum(Posit32[],Quire).0._State_11\ and ends in state \Posit32::FusedSum(Posit32[],Quire).0._State_11\.
-                            --     * Execution after either branch will continue in the following state: \Posit32::FusedSum(Posit32[],Quire).0._State_10\.
-
-                            if (\Posit32::FusedSum(Posit32[],Quire).0.return_33\) then 
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_11\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_10\;
-                            end if;
+                            -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(\Posit32::FusedSum(Posit32[],Quire).0.num\));
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
+                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_7\;
                         else 
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_9\;
+                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_6\;
                         end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.5393
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_9\ => 
-                        -- State after the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_6\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return startingValue;
-                        -- 
-                        \Posit32::FusedSum(Posit32[],Quire).0.return\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_10\ => 
-                        -- State after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_8\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- startingValue = Quire.op_Addition (startingValue, Posit32.op_Explicit (posits [num]));
-                        -- 
-                        -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).x.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.posits\(to_integer(\Posit32::FusedSum(Posit32[],Quire).0.num\));
-                        \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= true;
-                        \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_12\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_11\ => 
-                        -- True branch of the if-else started in state \Posit32::FusedSum(Posit32[],Quire).0._State_8\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	return quire;
-                        -- }
-                        -- 
+                        -- Clock cycles needed to complete this state (approximation): 0.2753
+                    when \Posit32::FusedSum(Posit32[],Quire).0._State_6\ => 
+                        -- State after the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- return quire;
                         -- 
                         \Posit32::FusedSum(Posit32[],Quire).0.return\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
                         \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_8\.
-                        if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_11\) then 
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_10\;
-                        end if;
                         -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_12\ => 
+                    when \Posit32::FusedSum(Posit32[],Quire).0._State_7\ => 
                         -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::op_Explicit(Lombiq.Arithmetics.Posit32)
                         if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Finished.0\) then 
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32)._Started.0\ <= false;
                             \Posit32::FusedSum(Posit32[],Quire).0.return.2\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Posit32::op_Explicit(Posit32).return.0\;
                             -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
-                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.startingValue\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.quire\;
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.Out.0\ <= \Posit32::FusedSum(Posit32[],Quire).0.return.2\;
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= true;
-                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_13\;
+                            \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_8\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
-                    when \Posit32::FusedSum(Posit32[],Quire).0._State_13\ => 
+                    when \Posit32::FusedSum(Posit32[],Quire).0._State_8\ => 
                         -- Waiting for the state machine invocation of the following method to finish: Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire)
                         if (\Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ = \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Finished.0\) then 
                             \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\ <= false;
                             \Posit32::FusedSum(Posit32[],Quire).0.return.3\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).return.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).left.parameter.In.0\;
                             \Posit32::FusedSum(Posit32[],Quire).0.return.2\ := \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire).right.parameter.In.0\;
-                            \Posit32::FusedSum(Posit32[],Quire).0.startingValue\ := \Posit32::FusedSum(Posit32[],Quire).0.return.3\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.quire\ := \Posit32::FusedSum(Posit32[],Quire).0.return.3\;
                             -- The following section was transformed from the .NET statement below:
                             -- num = num + 1;
                             -- 
-                            \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.2\ := \Posit32::FusedSum(Posit32[],Quire).0.num\ + to_signed(1, 32);
-                            \Posit32::FusedSum(Posit32[],Quire).0.num\ := \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.2\;
-                            -- Returning to the repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_6\ if the loop wasn't exited with a state change.
-                            if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_13\) then 
-                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_8\;
+                            \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\ := \Posit32::FusedSum(Posit32[],Quire).0.num\ + to_signed(1, 32);
+                            \Posit32::FusedSum(Posit32[],Quire).0.num\ := \Posit32::FusedSum(Posit32[],Quire).0.binaryOperationResult.1\;
+                            -- Returning to the repeated state of the while loop which was started in state \Posit32::FusedSum(Posit32[],Quire).0._State_4\ if the loop wasn't exited with a state change.
+                            if (\Posit32::FusedSum(Posit32[],Quire).0._State\ = \Posit32::FusedSum(Posit32[],Quire).0._State_8\) then 
+                                \Posit32::FusedSum(Posit32[],Quire).0._State\ := \Posit32::FusedSum(Posit32[],Quire).0._State_5\;
                             end if;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.3263
@@ -10773,51 +9554,51 @@ begin
     \Quire Posit32::op_Explicit(Posit32).0._StateMachine\: process (\Clock\) 
         Variable \Quire Posit32::op_Explicit(Posit32).0._State\: \Quire Posit32::op_Explicit(Posit32).0._States\ := \Quire Posit32::op_Explicit(Posit32).0._State_0\;
         Variable \Quire Posit32::op_Explicit(Posit32).0.x\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Quire Posit32::op_Explicit(Posit32).0.bits_34\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.quire_34\: \Lombiq.Arithmetics.Quire\;
+        Variable \Quire Posit32::op_Explicit(Posit32).0.bits_31\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.quire_31\: \Lombiq.Arithmetics.Quire\;
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.1\: boolean := false;
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.2\: boolean := false;
-        Variable \Quire Posit32::op_Explicit(Posit32).0.flag_34\: boolean := false;
+        Variable \Quire Posit32::op_Explicit(Posit32).0.flag_31\: boolean := false;
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.3\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.4\: boolean := false;
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional7_34\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.bits_40\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.return_40\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional7_31\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.bits_37\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.return_37\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.5\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num2_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num2_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.6\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.flag2_34\: boolean := false;
+        Variable \Quire Posit32::op_Explicit(Posit32).0.flag2_31\: boolean := false;
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.7\: boolean := false;
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num3_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional8_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num3_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional8_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.1\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num4_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num4_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.8\: boolean := false;
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num5_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num5_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.12\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num6_34\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional9_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num6_31\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional9_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.13\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.2\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.14\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num7_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num7_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.17\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.18\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.19\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num8_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num8_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.21\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num9_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num9_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.22\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num10_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num10_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.23\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.25\: signed(31 downto 0) := to_signed(0, 32);
@@ -10826,11 +9607,11 @@ begin
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.28\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.29\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.30\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.flag3_34\: boolean := false;
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num11_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.flag3_31\: boolean := false;
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num11_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.31\: boolean := false;
-        Variable \Quire Posit32::op_Explicit(Posit32).0.num12_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional10_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.num12_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Posit32::op_Explicit(Posit32).0.conditional10_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.32\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.3\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.33\: boolean := false;
@@ -10844,50 +9625,50 @@ begin
                 \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16).size.parameter.Out.0\ <= to_unsigned(0, 16);
                 \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16)._Started.0\ <= false;
                 \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_0\;
-                \Quire Posit32::op_Explicit(Posit32).0.bits_34\ := to_unsigned(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.bits_31\ := to_unsigned(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.0\ := to_signed(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.1\ := false;
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.2\ := false;
-                \Quire Posit32::op_Explicit(Posit32).0.flag_34\ := false;
+                \Quire Posit32::op_Explicit(Posit32).0.flag_31\ := false;
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.3\ := to_signed(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.4\ := false;
-                \Quire Posit32::op_Explicit(Posit32).0.num_34\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.conditional7_34\ := to_unsigned(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.bits_40\ := to_unsigned(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.return_40\ := to_unsigned(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.num_31\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.conditional7_31\ := to_unsigned(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.bits_37\ := to_unsigned(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.return_37\ := to_unsigned(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.0\ := to_unsigned(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.5\ := to_unsigned(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.num2_34\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.num2_31\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.6\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.flag2_34\ := false;
+                \Quire Posit32::op_Explicit(Posit32).0.flag2_31\ := false;
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.7\ := false;
-                \Quire Posit32::op_Explicit(Posit32).0.num3_34\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.conditional8_34\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.num3_31\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.conditional8_31\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.1\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.num4_34\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.num4_31\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.8\ := false;
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.9\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.10\ := to_signed(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.num5_34\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.num5_31\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.11\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.12\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.num6_34\ := to_signed(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.conditional9_34\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.num6_31\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.conditional9_31\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.13\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.2\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.14\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.15\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.16\ := to_signed(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.num7_34\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.num7_31\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.17\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.18\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.19\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.num8_34\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.num8_31\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.20\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.21\ := to_signed(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.num9_34\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.num9_31\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.22\ := to_signed(0, 32);
-                \Quire Posit32::op_Explicit(Posit32).0.num10_34\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.num10_31\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.23\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.24\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.25\ := to_signed(0, 32);
@@ -10896,11 +9677,11 @@ begin
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.28\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.29\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.30\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.flag3_34\ := false;
-                \Quire Posit32::op_Explicit(Posit32).0.num11_34\ := to_signed(0, 32);
+                \Quire Posit32::op_Explicit(Posit32).0.flag3_31\ := false;
+                \Quire Posit32::op_Explicit(Posit32).0.num11_31\ := to_signed(0, 32);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.31\ := false;
-                \Quire Posit32::op_Explicit(Posit32).0.num12_34\ := to_unsigned(0, 64);
-                \Quire Posit32::op_Explicit(Posit32).0.conditional10_34\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.num12_31\ := to_unsigned(0, 64);
+                \Quire Posit32::op_Explicit(Posit32).0.conditional10_31\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.32\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.3\ := to_unsigned(0, 64);
                 \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.33\ := false;
@@ -10932,26 +9713,26 @@ begin
                         -- // Starting inlined block of the method Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::ToQuire(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_34;
+                        -- uint bits_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_34 = x.PositBits;
+                        -- bits_31 = x.PositBits;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.bits_34\ := \Quire Posit32::op_Explicit(Posit32).0.x\.\PositBits\;
+                        \Quire Posit32::op_Explicit(Posit32).0.bits_31\ := \Quire Posit32::op_Explicit(Posit32).0.x\.\PositBits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Quire quire_34;
+                        -- Quire quire_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- quire_34 = new Quire (512);
+                        -- quire_31 = new Quire (512);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\IsNull\ := false;
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Size\ := to_unsigned(0, 16);
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Segments\ := (others => to_unsigned(0, 64));
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\IsNull\ := false;
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Size\ := to_unsigned(0, 16);
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\SegmentCount\ := to_unsigned(0, 16);
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Segments\ := (others => to_unsigned(0, 64));
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt16)
-                        \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16).this.parameter.Out.0\ <= \Quire Posit32::op_Explicit(Posit32).0.quire_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16).this.parameter.Out.0\ <= \Quire Posit32::op_Explicit(Posit32).0.quire_31\;
                         \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(512, 32)), 16);
                         \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16)._Started.0\ <= true;
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_3\;
@@ -10960,92 +9741,92 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt16)
                         if (\Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16)._Started.0\ = \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16)._Finished.0\) then 
                             \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16)._Started.0\ <= false;
-                            \Quire Posit32::op_Explicit(Posit32).0.quire_34\ := \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16).this.parameter.In.0\;
+                            \Quire Posit32::op_Explicit(Posit32).0.quire_31\ := \Quire Posit32::op_Explicit(Posit32).0.Quire::.ctor(UInt16).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- if (((long)(bits_34) & 2147483647L) == 0L) {
-                            -- 	if (bits_34 == 2147483648u) {
-                            -- 		quire_34.Segments [7] = 9223372036854775808uL;
+                            -- if (((long)(bits_31) & 2147483647L) == 0L) {
+                            -- 	if (bits_31 == 2147483648u) {
+                            -- 		quire_31.Segments [7] = 9223372036854775808uL;
                             -- 	}
                             -- } else {
-                            -- 	bool flag_34;
-                            -- 	flag_34 = (long)((bits_34 & 0x80000000u)) != 0L;
-                            -- 	ulong num_34;
-                            -- 	uint conditional7_34;
-                            -- 	if (flag_34) {
+                            -- 	bool flag_31;
+                            -- 	flag_31 = (long)((bits_31 & 0x80000000u)) != 0L;
+                            -- 	ulong num_31;
+                            -- 	uint conditional7_31;
+                            -- 	if (flag_31) {
                             -- 		;
                             -- 		// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                            -- 		uint bits_40;
-                            -- 		bits_40 = bits_34;
-                            -- 		uint return_40;
-                            -- 		return_40 = (uint)((long)(~bits_40) + 1L);
+                            -- 		uint bits_37;
+                            -- 		bits_37 = bits_31;
+                            -- 		uint return_37;
+                            -- 		return_37 = (uint)((long)(~bits_37) + 1L);
                             -- 		// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                            -- 		conditional7_34 = return_40;
+                            -- 		conditional7_31 = return_37;
                             -- 	} else {
-                            -- 		conditional7_34 = bits_34;
+                            -- 		conditional7_31 = bits_31;
                             -- 	}
-                            -- 	num_34 = (conditional7_34);
-                            -- 	ulong num2_34;
-                            -- 	num2_34 = num_34 << 33;
-                            -- 	bool flag2_34;
-                            -- 	flag2_34 = num2_34 >= 9223372036854775808uL;
-                            -- 	ulong num3_34;
-                            -- 	ulong conditional8_34;
-                            -- 	if (flag2_34) {
-                            -- 		conditional8_34 = (~num2_34);
+                            -- 	num_31 = (conditional7_31);
+                            -- 	ulong num2_31;
+                            -- 	num2_31 = num_31 << 33;
+                            -- 	bool flag2_31;
+                            -- 	flag2_31 = num2_31 >= 9223372036854775808uL;
+                            -- 	ulong num3_31;
+                            -- 	ulong conditional8_31;
+                            -- 	if (flag2_31) {
+                            -- 		conditional8_31 = (~num2_31);
                             -- 	} else {
-                            -- 		conditional8_34 = num2_34;
+                            -- 		conditional8_31 = num2_31;
                             -- 	}
-                            -- 	num3_34 = (conditional8_34);
-                            -- 	int num4_34;
-                            -- 	num4_34 = 0;
-                            -- 	while (num3_34 < 9223372036854775808uL) {
-                            -- 		num3_34 = num3_34 << 1;
-                            -- 		num4_34 = num4_34 + 1;
+                            -- 	num3_31 = (conditional8_31);
+                            -- 	int num4_31;
+                            -- 	num4_31 = 0;
+                            -- 	while (num3_31 < 9223372036854775808uL) {
+                            -- 		num3_31 = num3_31 << 1;
+                            -- 		num4_31 = num4_31 + 1;
                             -- 	}
-                            -- 	ulong num5_34;
-                            -- 	num5_34 = num2_34 << num4_34 + 1;
-                            -- 	int num6_34;
-                            -- 	int conditional9_34;
-                            -- 	if (flag2_34) {
-                            -- 		conditional9_34 = (num4_34 - 1);
+                            -- 	ulong num5_31;
+                            -- 	num5_31 = num2_31 << num4_31 + 1;
+                            -- 	int num6_31;
+                            -- 	int conditional9_31;
+                            -- 	if (flag2_31) {
+                            -- 		conditional9_31 = (num4_31 - 1);
                             -- 	} else {
-                            -- 		conditional9_34 = (-num4_34);
+                            -- 		conditional9_31 = (-num4_31);
                             -- 	}
-                            -- 	num6_34 = ((conditional9_34) << 2) + (int)(num5_34 >> 62);
-                            -- 	ulong num7_34;
-                            -- 	num7_34 = (ulong)(1073741824uL | (num5_34 << 2 >> 34));
-                            -- 	int num8_34;
-                            -- 	num8_34 = 240 + num6_34 - 30;
-                            -- 	int num9_34;
-                            -- 	num9_34 = num8_34 >> 6;
-                            -- 	int num10_34;
-                            -- 	num10_34 = num8_34 & 0x3F;
-                            -- 	quire_34.Segments [num9_34] = num7_34 << num10_34;
-                            -- 	if (num10_34 + 32 - 1 > 64) {
-                            -- 		quire_34.Segments [num9_34 + 1] = num7_34 >> 64 - num10_34;
+                            -- 	num6_31 = ((conditional9_31) << 2) + (int)(num5_31 >> 62);
+                            -- 	ulong num7_31;
+                            -- 	num7_31 = (ulong)(1073741824uL | (num5_31 << 2 >> 34));
+                            -- 	int num8_31;
+                            -- 	num8_31 = 240 + num6_31 - 30;
+                            -- 	int num9_31;
+                            -- 	num9_31 = num8_31 >> 6;
+                            -- 	int num10_31;
+                            -- 	num10_31 = num8_31 & 0x3F;
+                            -- 	quire_31.Segments [num9_31] = num7_31 << num10_31;
+                            -- 	if (num10_31 + 32 - 1 > 64) {
+                            -- 		quire_31.Segments [num9_31 + 1] = num7_31 >> 64 - num10_31;
                             -- 	}
-                            -- 	if (flag_34) {
-                            -- 		bool flag3_34;
-                            -- 		flag3_34 = true;
-                            -- 		int num11_34;
-                            -- 		num11_34 = num9_34;
-                            -- 		while (num11_34 < 8) {
-                            -- 			ulong num12_34;
-                            -- 			num12_34 = quire_34.Segments [num11_34];
-                            -- 			ulong conditional10_34;
-                            -- 			if (flag3_34) {
-                            -- 				conditional10_34 = ((ulong)(0uL - num12_34));
+                            -- 	if (flag_31) {
+                            -- 		bool flag3_31;
+                            -- 		flag3_31 = true;
+                            -- 		int num11_31;
+                            -- 		num11_31 = num9_31;
+                            -- 		while (num11_31 < 8) {
+                            -- 			ulong num12_31;
+                            -- 			num12_31 = quire_31.Segments [num11_31];
+                            -- 			ulong conditional10_31;
+                            -- 			if (flag3_31) {
+                            -- 				conditional10_31 = ((ulong)(0uL - num12_31));
                             -- 			} else {
-                            -- 				conditional10_34 = (~num12_34);
+                            -- 				conditional10_31 = (~num12_31);
                             -- 			}
-                            -- 			quire_34.Segments [num11_34] = (conditional10_34);
-                            -- 			flag3_34 = flag3_34 && num12_34 == 0uL;
-                            -- 			num11_34 = num11_34 + 1;
+                            -- 			quire_31.Segments [num11_31] = (conditional10_31);
+                            -- 			flag3_31 = flag3_31 && num12_31 == 0uL;
+                            -- 			num11_31 = num11_31 + 1;
                             -- 		}
                             -- 	}
                             -- }
                             -- 
-                            \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.0\ := signed(SmartResize((\Quire Posit32::op_Explicit(Posit32).0.bits_34\), 64)) and to_signed(2147483647, 64);
+                            \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.0\ := signed(SmartResize((\Quire Posit32::op_Explicit(Posit32).0.bits_31\), 64)) and to_signed(2147483647, 64);
                             \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.1\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.0\) = to_signed(0, 64);
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -11063,27 +9844,27 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_4\ => 
                         -- State after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_3\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return quire_34;
+                        -- return quire_31;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.return\ <= \Quire Posit32::op_Explicit(Posit32).0.quire_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.return\ <= \Quire Posit32::op_Explicit(Posit32).0.quire_31\;
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Quire Posit32::op_Explicit(Posit32).0._State_5\ => 
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_3\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	if (bits_34 == 2147483648u) {
-                        -- 		quire_34.Segments [7] = 9223372036854775808uL;
+                        -- 	if (bits_31 == 2147483648u) {
+                        -- 		quire_31.Segments [7] = 9223372036854775808uL;
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (bits_34 == 2147483648u) {
-                        -- 	quire_34.Segments [7] = 9223372036854775808uL;
+                        -- if (bits_31 == 2147483648u) {
+                        -- 	quire_31.Segments [7] = 9223372036854775808uL;
                         -- }
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.2\ := \Quire Posit32::op_Explicit(Posit32).0.bits_34\ = "10000000000000000000000000000000";
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.2\ := \Quire Posit32::op_Explicit(Posit32).0.bits_31\ = "10000000000000000000000000000000";
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Quire Posit32::op_Explicit(Posit32).0._State_7\ and ends in state \Quire Posit32::op_Explicit(Posit32).0._State_7\.
@@ -11107,14 +9888,14 @@ begin
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	quire_34.Segments [7] = 9223372036854775808uL;
+                        -- 	quire_31.Segments [7] = 9223372036854775808uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- quire_34.Segments [7] = 9223372036854775808uL;
+                        -- quire_31.Segments [7] = 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Segments\(to_integer(to_signed(7, 32))) := "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Segments\(to_integer(to_signed(7, 32))) := "1000000000000000000000000000000000000000000000000000000000000000";
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_5\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_7\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_6\;
@@ -11124,112 +9905,112 @@ begin
                         -- False branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_3\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	bool flag_34;
-                        -- 	flag_34 = (long)((bits_34 & 0x80000000u)) != 0L;
-                        -- 	ulong num_34;
-                        -- 	uint conditional7_34;
-                        -- 	if (flag_34) {
+                        -- 	bool flag_31;
+                        -- 	flag_31 = (long)((bits_31 & 0x80000000u)) != 0L;
+                        -- 	ulong num_31;
+                        -- 	uint conditional7_31;
+                        -- 	if (flag_31) {
                         -- 		;
                         -- 		// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 		uint bits_40;
-                        -- 		bits_40 = bits_34;
-                        -- 		uint return_40;
-                        -- 		return_40 = (uint)((long)(~bits_40) + 1L);
+                        -- 		uint bits_37;
+                        -- 		bits_37 = bits_31;
+                        -- 		uint return_37;
+                        -- 		return_37 = (uint)((long)(~bits_37) + 1L);
                         -- 		// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 		conditional7_34 = return_40;
+                        -- 		conditional7_31 = return_37;
                         -- 	} else {
-                        -- 		conditional7_34 = bits_34;
+                        -- 		conditional7_31 = bits_31;
                         -- 	}
-                        -- 	num_34 = (conditional7_34);
-                        -- 	ulong num2_34;
-                        -- 	num2_34 = num_34 << 33;
-                        -- 	bool flag2_34;
-                        -- 	flag2_34 = num2_34 >= 9223372036854775808uL;
-                        -- 	ulong num3_34;
-                        -- 	ulong conditional8_34;
-                        -- 	if (flag2_34) {
-                        -- 		conditional8_34 = (~num2_34);
+                        -- 	num_31 = (conditional7_31);
+                        -- 	ulong num2_31;
+                        -- 	num2_31 = num_31 << 33;
+                        -- 	bool flag2_31;
+                        -- 	flag2_31 = num2_31 >= 9223372036854775808uL;
+                        -- 	ulong num3_31;
+                        -- 	ulong conditional8_31;
+                        -- 	if (flag2_31) {
+                        -- 		conditional8_31 = (~num2_31);
                         -- 	} else {
-                        -- 		conditional8_34 = num2_34;
+                        -- 		conditional8_31 = num2_31;
                         -- 	}
-                        -- 	num3_34 = (conditional8_34);
-                        -- 	int num4_34;
-                        -- 	num4_34 = 0;
-                        -- 	while (num3_34 < 9223372036854775808uL) {
-                        -- 		num3_34 = num3_34 << 1;
-                        -- 		num4_34 = num4_34 + 1;
+                        -- 	num3_31 = (conditional8_31);
+                        -- 	int num4_31;
+                        -- 	num4_31 = 0;
+                        -- 	while (num3_31 < 9223372036854775808uL) {
+                        -- 		num3_31 = num3_31 << 1;
+                        -- 		num4_31 = num4_31 + 1;
                         -- 	}
-                        -- 	ulong num5_34;
-                        -- 	num5_34 = num2_34 << num4_34 + 1;
-                        -- 	int num6_34;
-                        -- 	int conditional9_34;
-                        -- 	if (flag2_34) {
-                        -- 		conditional9_34 = (num4_34 - 1);
+                        -- 	ulong num5_31;
+                        -- 	num5_31 = num2_31 << num4_31 + 1;
+                        -- 	int num6_31;
+                        -- 	int conditional9_31;
+                        -- 	if (flag2_31) {
+                        -- 		conditional9_31 = (num4_31 - 1);
                         -- 	} else {
-                        -- 		conditional9_34 = (-num4_34);
+                        -- 		conditional9_31 = (-num4_31);
                         -- 	}
-                        -- 	num6_34 = ((conditional9_34) << 2) + (int)(num5_34 >> 62);
-                        -- 	ulong num7_34;
-                        -- 	num7_34 = (ulong)(1073741824uL | (num5_34 << 2 >> 34));
-                        -- 	int num8_34;
-                        -- 	num8_34 = 240 + num6_34 - 30;
-                        -- 	int num9_34;
-                        -- 	num9_34 = num8_34 >> 6;
-                        -- 	int num10_34;
-                        -- 	num10_34 = num8_34 & 0x3F;
-                        -- 	quire_34.Segments [num9_34] = num7_34 << num10_34;
-                        -- 	if (num10_34 + 32 - 1 > 64) {
-                        -- 		quire_34.Segments [num9_34 + 1] = num7_34 >> 64 - num10_34;
+                        -- 	num6_31 = ((conditional9_31) << 2) + (int)(num5_31 >> 62);
+                        -- 	ulong num7_31;
+                        -- 	num7_31 = (ulong)(1073741824uL | (num5_31 << 2 >> 34));
+                        -- 	int num8_31;
+                        -- 	num8_31 = 240 + num6_31 - 30;
+                        -- 	int num9_31;
+                        -- 	num9_31 = num8_31 >> 6;
+                        -- 	int num10_31;
+                        -- 	num10_31 = num8_31 & 0x3F;
+                        -- 	quire_31.Segments [num9_31] = num7_31 << num10_31;
+                        -- 	if (num10_31 + 32 - 1 > 64) {
+                        -- 		quire_31.Segments [num9_31 + 1] = num7_31 >> 64 - num10_31;
                         -- 	}
-                        -- 	if (flag_34) {
-                        -- 		bool flag3_34;
-                        -- 		flag3_34 = true;
-                        -- 		int num11_34;
-                        -- 		num11_34 = num9_34;
-                        -- 		while (num11_34 < 8) {
-                        -- 			ulong num12_34;
-                        -- 			num12_34 = quire_34.Segments [num11_34];
-                        -- 			ulong conditional10_34;
-                        -- 			if (flag3_34) {
-                        -- 				conditional10_34 = ((ulong)(0uL - num12_34));
+                        -- 	if (flag_31) {
+                        -- 		bool flag3_31;
+                        -- 		flag3_31 = true;
+                        -- 		int num11_31;
+                        -- 		num11_31 = num9_31;
+                        -- 		while (num11_31 < 8) {
+                        -- 			ulong num12_31;
+                        -- 			num12_31 = quire_31.Segments [num11_31];
+                        -- 			ulong conditional10_31;
+                        -- 			if (flag3_31) {
+                        -- 				conditional10_31 = ((ulong)(0uL - num12_31));
                         -- 			} else {
-                        -- 				conditional10_34 = (~num12_34);
+                        -- 				conditional10_31 = (~num12_31);
                         -- 			}
-                        -- 			quire_34.Segments [num11_34] = (conditional10_34);
-                        -- 			flag3_34 = flag3_34 && num12_34 == 0uL;
-                        -- 			num11_34 = num11_34 + 1;
+                        -- 			quire_31.Segments [num11_31] = (conditional10_31);
+                        -- 			flag3_31 = flag3_31 && num12_31 == 0uL;
+                        -- 			num11_31 = num11_31 + 1;
                         -- 		}
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag_34;
+                        -- bool flag_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_34 = (long)((bits_34 & 0x80000000u)) != 0L;
+                        -- flag_31 = (long)((bits_31 & 0x80000000u)) != 0L;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.3\ := signed(SmartResize(\Quire Posit32::op_Explicit(Posit32).0.bits_34\ and "10000000000000000000000000000000", 64));
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.3\ := signed(SmartResize(\Quire Posit32::op_Explicit(Posit32).0.bits_31\ and "10000000000000000000000000000000", 64));
                         \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.4\ := signed(SmartResize(((\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.3\)), 64)) /= to_signed(0, 64);
-                        \Quire Posit32::op_Explicit(Posit32).0.flag_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.4\;
+                        \Quire Posit32::op_Explicit(Posit32).0.flag_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.4\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num_34;
+                        -- ulong num_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional7_34;
+                        -- uint conditional7_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_34) {
+                        -- if (flag_31) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_40;
-                        -- 	bits_40 = bits_34;
-                        -- 	uint return_40;
-                        -- 	return_40 = (uint)((long)(~bits_40) + 1L);
+                        -- 	uint bits_37;
+                        -- 	bits_37 = bits_31;
+                        -- 	uint return_37;
+                        -- 	return_37 = (uint)((long)(~bits_37) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional7_34 = return_40;
+                        -- 	conditional7_31 = return_37;
                         -- } else {
-                        -- 	conditional7_34 = bits_34;
+                        -- 	conditional7_31 = bits_31;
                         -- }
                         -- 
 
@@ -11238,7 +10019,7 @@ begin
                         --     * The false branch starts in state \Quire Posit32::op_Explicit(Posit32).0._State_11\ and ends in state \Quire Posit32::op_Explicit(Posit32).0._State_11\.
                         --     * Execution after either branch will continue in the following state: \Quire Posit32::op_Explicit(Posit32).0._State_9\.
 
-                        if (\Quire Posit32::op_Explicit(Posit32).0.flag_34\) then 
+                        if (\Quire Posit32::op_Explicit(Posit32).0.flag_31\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_10\;
                         else 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_11\;
@@ -11247,37 +10028,37 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_9\ => 
                         -- State after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num_34 = (conditional7_34);
+                        -- num_31 = (conditional7_31);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.num_34\ := SmartResize((\Quire Posit32::op_Explicit(Posit32).0.conditional7_34\), 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.num_31\ := SmartResize((\Quire Posit32::op_Explicit(Posit32).0.conditional7_31\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num2_34;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2_34 = num_34 << 33;
-                        -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.6\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num_34\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \Quire Posit32::op_Explicit(Posit32).0.num2_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.6\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag2_34;
+                        -- ulong num2_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag2_34 = num2_34 >= 9223372036854775808uL;
+                        -- num2_31 = num_31 << 33;
+                        -- 
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.6\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num_31\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.num2_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.6\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag2_31;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag2_31 = num2_31 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.7\ := \Quire Posit32::op_Explicit(Posit32).0.num2_34\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Quire Posit32::op_Explicit(Posit32).0.flag2_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.7\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.7\ := \Quire Posit32::op_Explicit(Posit32).0.num2_31\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Posit32::op_Explicit(Posit32).0.flag2_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.7\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_34;
+                        -- ulong num3_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional8_34;
+                        -- ulong conditional8_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag2_34) {
-                        -- 	conditional8_34 = (~num2_34);
+                        -- if (flag2_31) {
+                        -- 	conditional8_31 = (~num2_31);
                         -- } else {
-                        -- 	conditional8_34 = num2_34;
+                        -- 	conditional8_31 = num2_31;
                         -- }
                         -- 
 
@@ -11286,7 +10067,7 @@ begin
                         --     * The false branch starts in state \Quire Posit32::op_Explicit(Posit32).0._State_14\ and ends in state \Quire Posit32::op_Explicit(Posit32).0._State_14\.
                         --     * Execution after either branch will continue in the following state: \Quire Posit32::op_Explicit(Posit32).0._State_12\.
 
-                        if (\Quire Posit32::op_Explicit(Posit32).0.flag2_34\) then 
+                        if (\Quire Posit32::op_Explicit(Posit32).0.flag2_31\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_13\;
                         else 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_14\;
@@ -11298,12 +10079,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_40;
-                        -- 	bits_40 = bits_34;
-                        -- 	uint return_40;
-                        -- 	return_40 = (uint)((long)(~bits_40) + 1L);
+                        -- 	uint bits_37;
+                        -- 	bits_37 = bits_31;
+                        -- 	uint return_37;
+                        -- 	return_37 = (uint)((long)(~bits_37) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional7_34 = return_40;
+                        -- 	conditional7_31 = return_37;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -11311,26 +10092,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_40;
+                        -- uint bits_37;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_40 = bits_34;
+                        -- bits_37 = bits_31;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.bits_40\ := \Quire Posit32::op_Explicit(Posit32).0.bits_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.bits_37\ := \Quire Posit32::op_Explicit(Posit32).0.bits_31\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_40;
+                        -- uint return_37;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_40 = (uint)((long)(~bits_40) + 1L);
+                        -- return_37 = (uint)((long)(~bits_37) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.0\ := not(\Quire Posit32::op_Explicit(Posit32).0.bits_40\);
+                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.0\ := not(\Quire Posit32::op_Explicit(Posit32).0.bits_37\);
                         \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.5\ := SmartResize(unsigned(signed(SmartResize((\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.0\), 64)) + to_signed(1, 64)), 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.return_40\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.5\);
+                        \Quire Posit32::op_Explicit(Posit32).0.return_37\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.5\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional7_34 = return_40;
+                        -- conditional7_31 = return_37;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional7_34\ := \Quire Posit32::op_Explicit(Posit32).0.return_40\;
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional7_31\ := \Quire Posit32::op_Explicit(Posit32).0.return_37\;
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_8\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_10\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_9\;
@@ -11340,13 +10121,13 @@ begin
                         -- False branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional7_34 = bits_34;
+                        -- 	conditional7_31 = bits_31;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional7_34 = bits_34;
+                        -- conditional7_31 = bits_31;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional7_34\ := \Quire Posit32::op_Explicit(Posit32).0.bits_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional7_31\ := \Quire Posit32::op_Explicit(Posit32).0.bits_31\;
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_8\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_11\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_9\;
@@ -11355,20 +10136,20 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_12\ => 
                         -- State after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_9\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_34 = (conditional8_34);
+                        -- num3_31 = (conditional8_31);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.num3_34\ := (\Quire Posit32::op_Explicit(Posit32).0.conditional8_34\);
+                        \Quire Posit32::op_Explicit(Posit32).0.num3_31\ := (\Quire Posit32::op_Explicit(Posit32).0.conditional8_31\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num4_34;
+                        -- int num4_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_34 = 0;
+                        -- num4_31 = 0;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.num4_34\ := to_signed(0, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.num4_31\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num3_34 < 9223372036854775808uL) {
-                        -- 	num3_34 = num3_34 << 1;
-                        -- 	num4_34 = num4_34 + 1;
+                        -- while (num3_31 < 9223372036854775808uL) {
+                        -- 	num3_31 = num3_31 << 1;
+                        -- 	num4_31 = num4_31 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -11378,14 +10159,14 @@ begin
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_9\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional8_34 = (~num2_34);
+                        -- 	conditional8_31 = (~num2_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional8_34 = (~num2_34);
+                        -- conditional8_31 = (~num2_31);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.1\ := not(\Quire Posit32::op_Explicit(Posit32).0.num2_34\);
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional8_34\ := (\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.1\);
+                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.1\ := not(\Quire Posit32::op_Explicit(Posit32).0.num2_31\);
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional8_31\ := (\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_9\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_13\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_12\;
@@ -11395,13 +10176,13 @@ begin
                         -- False branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_9\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional8_34 = num2_34;
+                        -- 	conditional8_31 = num2_31;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional8_34 = num2_34;
+                        -- conditional8_31 = num2_31;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional8_34\ := \Quire Posit32::op_Explicit(Posit32).0.num2_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional8_31\ := \Quire Posit32::op_Explicit(Posit32).0.num2_31\;
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_9\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_14\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_12\;
@@ -11411,24 +10192,24 @@ begin
                         -- Repeated state of the while loop which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_12\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.8\ := \Quire Posit32::op_Explicit(Posit32).0.num3_34\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.8\ := \Quire Posit32::op_Explicit(Posit32).0.num3_31\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.8\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num3_34 = num3_34 << 1;
-                            -- 	num4_34 = num4_34 + 1;
+                            -- 	num3_31 = num3_31 << 1;
+                            -- 	num4_31 = num4_31 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num3_34 = num3_34 << 1;
+                            -- num3_31 = num3_31 << 1;
                             -- 
-                            \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.9\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num3_34\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Quire Posit32::op_Explicit(Posit32).0.num3_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.9\;
+                            \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.9\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num3_31\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Quire Posit32::op_Explicit(Posit32).0.num3_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.9\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_34 = num4_34 + 1;
+                            -- num4_31 = num4_31 + 1;
                             -- 
-                            \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.10\ := \Quire Posit32::op_Explicit(Posit32).0.num4_34\ + to_signed(1, 32);
-                            \Quire Posit32::op_Explicit(Posit32).0.num4_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.10\;
+                            \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.10\ := \Quire Posit32::op_Explicit(Posit32).0.num4_31\ + to_signed(1, 32);
+                            \Quire Posit32::op_Explicit(Posit32).0.num4_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.10\;
                         else 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_16\;
                         end if;
@@ -11436,25 +10217,25 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_16\ => 
                         -- State after the while loop which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num5_34;
+                        -- ulong num5_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_34 = num2_34 << num4_34 + 1;
+                        -- num5_31 = num2_31 << num4_31 + 1;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.11\ := \Quire Posit32::op_Explicit(Posit32).0.num4_34\ + to_signed(1, 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.12\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num2_34\, to_integer(unsigned(SmartResize(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.11\, 6)))), 64);
-                        \Quire Posit32::op_Explicit(Posit32).0.num5_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.12\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.11\ := \Quire Posit32::op_Explicit(Posit32).0.num4_31\ + to_signed(1, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.12\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num2_31\, to_integer(unsigned(SmartResize(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.11\, 6)))), 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.num5_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.12\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num6_34;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional9_34;
+                        -- int num6_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag2_34) {
-                        -- 	conditional9_34 = (num4_34 - 1);
+                        -- int conditional9_31;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag2_31) {
+                        -- 	conditional9_31 = (num4_31 - 1);
                         -- } else {
-                        -- 	conditional9_34 = (-num4_34);
+                        -- 	conditional9_31 = (-num4_31);
                         -- }
                         -- 
 
@@ -11463,7 +10244,7 @@ begin
                         --     * The false branch starts in state \Quire Posit32::op_Explicit(Posit32).0._State_19\ and ends in state \Quire Posit32::op_Explicit(Posit32).0._State_19\.
                         --     * Execution after either branch will continue in the following state: \Quire Posit32::op_Explicit(Posit32).0._State_17\.
 
-                        if (\Quire Posit32::op_Explicit(Posit32).0.flag2_34\) then 
+                        if (\Quire Posit32::op_Explicit(Posit32).0.flag2_31\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_18\;
                         else 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_19\;
@@ -11472,24 +10253,24 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_17\ => 
                         -- State after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_16\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_34 = ((conditional9_34) << 2) + (int)(num5_34 >> 62);
+                        -- num6_31 = ((conditional9_31) << 2) + (int)(num5_31 >> 62);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.14\ := shift_left((\Quire Posit32::op_Explicit(Posit32).0.conditional9_34\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.15\ := signed(SmartResize(shift_right(\Quire Posit32::op_Explicit(Posit32).0.num5_34\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.14\ := shift_left((\Quire Posit32::op_Explicit(Posit32).0.conditional9_31\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.15\ := signed(SmartResize(shift_right(\Quire Posit32::op_Explicit(Posit32).0.num5_31\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_20\;
                         -- Clock cycles needed to complete this state (approximation): 0.7662
                     when \Quire Posit32::op_Explicit(Posit32).0._State_18\ => 
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_16\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional9_34 = (num4_34 - 1);
+                        -- 	conditional9_31 = (num4_31 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional9_34 = (num4_34 - 1);
+                        -- conditional9_31 = (num4_31 - 1);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.13\ := \Quire Posit32::op_Explicit(Posit32).0.num4_34\ - to_signed(1, 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional9_34\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.13\);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.13\ := \Quire Posit32::op_Explicit(Posit32).0.num4_31\ - to_signed(1, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional9_31\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.13\);
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_16\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_18\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_17\;
@@ -11499,14 +10280,14 @@ begin
                         -- False branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_16\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional9_34 = (-num4_34);
+                        -- 	conditional9_31 = (-num4_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional9_34 = (-num4_34);
+                        -- conditional9_31 = (-num4_31);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.2\ := -\Quire Posit32::op_Explicit(Posit32).0.num4_34\;
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional9_34\ := (\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.2\);
+                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.2\ := -\Quire Posit32::op_Explicit(Posit32).0.num4_31\;
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional9_31\ := (\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_16\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_19\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_17\;
@@ -11515,65 +10296,65 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_20\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.16\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.14\) + (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.15\);
-                        \Quire Posit32::op_Explicit(Posit32).0.num6_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.16\;
+                        \Quire Posit32::op_Explicit(Posit32).0.num6_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.16\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num7_34;
+                        -- ulong num7_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_34 = (ulong)(1073741824uL | (num5_34 << 2 >> 34));
+                        -- num7_31 = (ulong)(1073741824uL | (num5_31 << 2 >> 34));
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.17\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num5_34\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.17\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num5_31\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.18\ := SmartResize(shift_right(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.17\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_21\;
                         -- Clock cycles needed to complete this state (approximation): 0.9123
                     when \Quire Posit32::op_Explicit(Posit32).0._State_21\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.19\ := to_unsigned(1073741824, 64) or (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.18\);
-                        \Quire Posit32::op_Explicit(Posit32).0.num7_34\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.19\);
+                        \Quire Posit32::op_Explicit(Posit32).0.num7_31\ := (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.19\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num8_34;
+                        -- int num8_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_34 = 240 + num6_34 - 30;
+                        -- num8_31 = 240 + num6_31 - 30;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.20\ := to_signed(240, 32) + \Quire Posit32::op_Explicit(Posit32).0.num6_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.20\ := to_signed(240, 32) + \Quire Posit32::op_Explicit(Posit32).0.num6_31\;
                         \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.21\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.20\ - to_signed(30, 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.num8_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.21\;
+                        \Quire Posit32::op_Explicit(Posit32).0.num8_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.21\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num9_34;
+                        -- int num9_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_34 = num8_34 >> 6;
+                        -- num9_31 = num8_31 >> 6;
                         -- 
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_22\;
                         -- Clock cycles needed to complete this state (approximation): 0.826
                     when \Quire Posit32::op_Explicit(Posit32).0._State_22\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.22\ := shift_right(\Quire Posit32::op_Explicit(Posit32).0.num8_34\, to_integer(unsigned(SmartResize(to_signed(6, 32), 5) and "11111")));
-                        \Quire Posit32::op_Explicit(Posit32).0.num9_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.22\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.22\ := shift_right(\Quire Posit32::op_Explicit(Posit32).0.num8_31\, to_integer(unsigned(SmartResize(to_signed(6, 32), 5) and "11111")));
+                        \Quire Posit32::op_Explicit(Posit32).0.num9_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num10_34;
+                        -- int num10_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_34 = num8_34 & 0x3F;
+                        -- num10_31 = num8_31 & 0x3F;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.23\ := \Quire Posit32::op_Explicit(Posit32).0.num8_34\ and to_signed(63, 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.num10_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.23\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.23\ := \Quire Posit32::op_Explicit(Posit32).0.num8_31\ and to_signed(63, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.num10_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.23\;
                         -- The following section was transformed from the .NET statement below:
-                        -- quire_34.Segments [num9_34] = num7_34 << num10_34;
+                        -- quire_31.Segments [num9_31] = num7_31 << num10_31;
                         -- 
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.4523
                     when \Quire Posit32::op_Explicit(Posit32).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.24\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num7_34\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Quire Posit32::op_Explicit(Posit32).0.num10_34\, 64), 6)))), 64);
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.num9_34\)) := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.24\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.24\ := SmartResize(shift_left(\Quire Posit32::op_Explicit(Posit32).0.num7_31\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Quire Posit32::op_Explicit(Posit32).0.num10_31\, 64), 6)))), 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.num9_31\)) := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num10_34 + 32 - 1 > 64) {
-                        -- 	quire_34.Segments [num9_34 + 1] = num7_34 >> 64 - num10_34;
+                        -- if (num10_31 + 32 - 1 > 64) {
+                        -- 	quire_31.Segments [num9_31 + 1] = num7_31 >> 64 - num10_31;
                         -- }
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.25\ := \Quire Posit32::op_Explicit(Posit32).0.num10_34\ + to_signed(32, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.25\ := \Quire Posit32::op_Explicit(Posit32).0.num10_31\ + to_signed(32, 32);
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_24\;
                         -- Clock cycles needed to complete this state (approximation): 0.8863
                     when \Quire Posit32::op_Explicit(Posit32).0._State_24\ => 
@@ -11595,23 +10376,23 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_25\ => 
                         -- State after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_24\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_34) {
-                        -- 	bool flag3_34;
-                        -- 	flag3_34 = true;
-                        -- 	int num11_34;
-                        -- 	num11_34 = num9_34;
-                        -- 	while (num11_34 < 8) {
-                        -- 		ulong num12_34;
-                        -- 		num12_34 = quire_34.Segments [num11_34];
-                        -- 		ulong conditional10_34;
-                        -- 		if (flag3_34) {
-                        -- 			conditional10_34 = ((ulong)(0uL - num12_34));
+                        -- if (flag_31) {
+                        -- 	bool flag3_31;
+                        -- 	flag3_31 = true;
+                        -- 	int num11_31;
+                        -- 	num11_31 = num9_31;
+                        -- 	while (num11_31 < 8) {
+                        -- 		ulong num12_31;
+                        -- 		num12_31 = quire_31.Segments [num11_31];
+                        -- 		ulong conditional10_31;
+                        -- 		if (flag3_31) {
+                        -- 			conditional10_31 = ((ulong)(0uL - num12_31));
                         -- 		} else {
-                        -- 			conditional10_34 = (~num12_34);
+                        -- 			conditional10_31 = (~num12_31);
                         -- 		}
-                        -- 		quire_34.Segments [num11_34] = (conditional10_34);
-                        -- 		flag3_34 = flag3_34 && num12_34 == 0uL;
-                        -- 		num11_34 = num11_34 + 1;
+                        -- 		quire_31.Segments [num11_31] = (conditional10_31);
+                        -- 		flag3_31 = flag3_31 && num12_31 == 0uL;
+                        -- 		num11_31 = num11_31 + 1;
                         -- 	}
                         -- }
                         -- 
@@ -11620,7 +10401,7 @@ begin
                         --     * The true branch starts in state \Quire Posit32::op_Explicit(Posit32).0._State_29\ and ends in state \Quire Posit32::op_Explicit(Posit32).0._State_31\.
                         --     * Execution after either branch will continue in the following state: \Quire Posit32::op_Explicit(Posit32).0._State_28\.
 
-                        if (\Quire Posit32::op_Explicit(Posit32).0.flag_34\) then 
+                        if (\Quire Posit32::op_Explicit(Posit32).0.flag_31\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_29\;
                         else 
                             -- There was no false branch, so going directly to the state after the if-else.
@@ -11631,20 +10412,20 @@ begin
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_24\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	quire_34.Segments [num9_34 + 1] = num7_34 >> 64 - num10_34;
+                        -- 	quire_31.Segments [num9_31 + 1] = num7_31 >> 64 - num10_31;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- quire_34.Segments [num9_34 + 1] = num7_34 >> 64 - num10_34;
+                        -- quire_31.Segments [num9_31 + 1] = num7_31 >> 64 - num10_31;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.28\ := \Quire Posit32::op_Explicit(Posit32).0.num9_34\ + to_signed(1, 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.29\ := to_signed(64, 32) - \Quire Posit32::op_Explicit(Posit32).0.num10_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.28\ := \Quire Posit32::op_Explicit(Posit32).0.num9_31\ + to_signed(1, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.29\ := to_signed(64, 32) - \Quire Posit32::op_Explicit(Posit32).0.num10_31\;
                         \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.6526
                     when \Quire Posit32::op_Explicit(Posit32).0._State_27\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.30\ := SmartResize(shift_right(\Quire Posit32::op_Explicit(Posit32).0.num7_34\, to_integer(unsigned(SmartResize(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.29\, 6) and "111111"))), 64);
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.28\)) := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.30\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.30\ := SmartResize(shift_right(\Quire Posit32::op_Explicit(Posit32).0.num7_31\, to_integer(unsigned(SmartResize(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.29\, 6) and "111111"))), 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.28\)) := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.30\;
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_24\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_27\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_25\;
@@ -11661,52 +10442,52 @@ begin
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	bool flag3_34;
-                        -- 	flag3_34 = true;
-                        -- 	int num11_34;
-                        -- 	num11_34 = num9_34;
-                        -- 	while (num11_34 < 8) {
-                        -- 		ulong num12_34;
-                        -- 		num12_34 = quire_34.Segments [num11_34];
-                        -- 		ulong conditional10_34;
-                        -- 		if (flag3_34) {
-                        -- 			conditional10_34 = ((ulong)(0uL - num12_34));
+                        -- 	bool flag3_31;
+                        -- 	flag3_31 = true;
+                        -- 	int num11_31;
+                        -- 	num11_31 = num9_31;
+                        -- 	while (num11_31 < 8) {
+                        -- 		ulong num12_31;
+                        -- 		num12_31 = quire_31.Segments [num11_31];
+                        -- 		ulong conditional10_31;
+                        -- 		if (flag3_31) {
+                        -- 			conditional10_31 = ((ulong)(0uL - num12_31));
                         -- 		} else {
-                        -- 			conditional10_34 = (~num12_34);
+                        -- 			conditional10_31 = (~num12_31);
                         -- 		}
-                        -- 		quire_34.Segments [num11_34] = (conditional10_34);
-                        -- 		flag3_34 = flag3_34 && num12_34 == 0uL;
-                        -- 		num11_34 = num11_34 + 1;
+                        -- 		quire_31.Segments [num11_31] = (conditional10_31);
+                        -- 		flag3_31 = flag3_31 && num12_31 == 0uL;
+                        -- 		num11_31 = num11_31 + 1;
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag3_34;
+                        -- bool flag3_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_34 = true;
+                        -- flag3_31 = true;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.flag3_34\ := true;
+                        \Quire Posit32::op_Explicit(Posit32).0.flag3_31\ := true;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num11_34;
+                        -- int num11_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_34 = num9_34;
+                        -- num11_31 = num9_31;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.num11_34\ := \Quire Posit32::op_Explicit(Posit32).0.num9_34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.num11_31\ := \Quire Posit32::op_Explicit(Posit32).0.num9_31\;
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num11_34 < 8) {
-                        -- 	ulong num12_34;
-                        -- 	num12_34 = quire_34.Segments [num11_34];
-                        -- 	ulong conditional10_34;
-                        -- 	if (flag3_34) {
-                        -- 		conditional10_34 = ((ulong)(0uL - num12_34));
+                        -- while (num11_31 < 8) {
+                        -- 	ulong num12_31;
+                        -- 	num12_31 = quire_31.Segments [num11_31];
+                        -- 	ulong conditional10_31;
+                        -- 	if (flag3_31) {
+                        -- 		conditional10_31 = ((ulong)(0uL - num12_31));
                         -- 	} else {
-                        -- 		conditional10_34 = (~num12_34);
+                        -- 		conditional10_31 = (~num12_31);
                         -- 	}
-                        -- 	quire_34.Segments [num11_34] = (conditional10_34);
-                        -- 	flag3_34 = flag3_34 && num12_34 == 0uL;
-                        -- 	num11_34 = num11_34 + 1;
+                        -- 	quire_31.Segments [num11_31] = (conditional10_31);
+                        -- 	flag3_31 = flag3_31 && num12_31 == 0uL;
+                        -- 	num11_31 = num11_31 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -11715,38 +10496,38 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_30\ => 
                         -- Repeated state of the while loop which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_29\.
                         -- The while loop's condition:
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.31\ := \Quire Posit32::op_Explicit(Posit32).0.num11_34\ < to_signed(8, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.31\ := \Quire Posit32::op_Explicit(Posit32).0.num11_31\ < to_signed(8, 32);
                         if (\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.31\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	ulong num12_34;
-                            -- 	num12_34 = quire_34.Segments [num11_34];
-                            -- 	ulong conditional10_34;
-                            -- 	if (flag3_34) {
-                            -- 		conditional10_34 = ((ulong)(0uL - num12_34));
+                            -- 	ulong num12_31;
+                            -- 	num12_31 = quire_31.Segments [num11_31];
+                            -- 	ulong conditional10_31;
+                            -- 	if (flag3_31) {
+                            -- 		conditional10_31 = ((ulong)(0uL - num12_31));
                             -- 	} else {
-                            -- 		conditional10_34 = (~num12_34);
+                            -- 		conditional10_31 = (~num12_31);
                             -- 	}
-                            -- 	quire_34.Segments [num11_34] = (conditional10_34);
-                            -- 	flag3_34 = flag3_34 && num12_34 == 0uL;
-                            -- 	num11_34 = num11_34 + 1;
+                            -- 	quire_31.Segments [num11_31] = (conditional10_31);
+                            -- 	flag3_31 = flag3_31 && num12_31 == 0uL;
+                            -- 	num11_31 = num11_31 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- ulong num12_34;
+                            -- ulong num12_31;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num12_34 = quire_34.Segments [num11_34];
+                            -- num12_31 = quire_31.Segments [num11_31];
                             -- 
-                            \Quire Posit32::op_Explicit(Posit32).0.num12_34\ := \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.num11_34\));
+                            \Quire Posit32::op_Explicit(Posit32).0.num12_31\ := \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.num11_31\));
                             -- The following section was transformed from the .NET statement below:
-                            -- ulong conditional10_34;
+                            -- ulong conditional10_31;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if (flag3_34) {
-                            -- 	conditional10_34 = ((ulong)(0uL - num12_34));
+                            -- if (flag3_31) {
+                            -- 	conditional10_31 = ((ulong)(0uL - num12_31));
                             -- } else {
-                            -- 	conditional10_34 = (~num12_34);
+                            -- 	conditional10_31 = (~num12_31);
                             -- }
                             -- 
 
@@ -11755,7 +10536,7 @@ begin
                             --     * The false branch starts in state \Quire Posit32::op_Explicit(Posit32).0._State_34\ and ends in state \Quire Posit32::op_Explicit(Posit32).0._State_34\.
                             --     * Execution after either branch will continue in the following state: \Quire Posit32::op_Explicit(Posit32).0._State_32\.
 
-                            if (\Quire Posit32::op_Explicit(Posit32).0.flag3_34\) then 
+                            if (\Quire Posit32::op_Explicit(Posit32).0.flag3_31\) then 
                                 \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_33\;
                             else 
                                 \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_34\;
@@ -11774,20 +10555,20 @@ begin
                     when \Quire Posit32::op_Explicit(Posit32).0._State_32\ => 
                         -- State after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
-                        -- quire_34.Segments [num11_34] = (conditional10_34);
+                        -- quire_31.Segments [num11_31] = (conditional10_31);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.quire_34\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.num11_34\)) := (\Quire Posit32::op_Explicit(Posit32).0.conditional10_34\);
+                        \Quire Posit32::op_Explicit(Posit32).0.quire_31\.\Segments\(to_integer(\Quire Posit32::op_Explicit(Posit32).0.num11_31\)) := (\Quire Posit32::op_Explicit(Posit32).0.conditional10_31\);
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_34 = flag3_34 && num12_34 == 0uL;
+                        -- flag3_31 = flag3_31 && num12_31 == 0uL;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.33\ := \Quire Posit32::op_Explicit(Posit32).0.num12_34\ = to_unsigned(0, 64);
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.34\ := \Quire Posit32::op_Explicit(Posit32).0.flag3_34\ and \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.33\;
-                        \Quire Posit32::op_Explicit(Posit32).0.flag3_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.34\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.33\ := \Quire Posit32::op_Explicit(Posit32).0.num12_31\ = to_unsigned(0, 64);
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.34\ := \Quire Posit32::op_Explicit(Posit32).0.flag3_31\ and \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.33\;
+                        \Quire Posit32::op_Explicit(Posit32).0.flag3_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.34\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_34 = num11_34 + 1;
+                        -- num11_31 = num11_31 + 1;
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.35\ := \Quire Posit32::op_Explicit(Posit32).0.num11_34\ + to_signed(1, 32);
-                        \Quire Posit32::op_Explicit(Posit32).0.num11_34\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.35\;
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.35\ := \Quire Posit32::op_Explicit(Posit32).0.num11_31\ + to_signed(1, 32);
+                        \Quire Posit32::op_Explicit(Posit32).0.num11_31\ := \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.35\;
                         -- Returning to the repeated state of the while loop which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_29\ if the loop wasn't exited with a state change.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_32\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_30\;
@@ -11797,14 +10578,14 @@ begin
                         -- True branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional10_34 = ((ulong)(0uL - num12_34));
+                        -- 	conditional10_31 = ((ulong)(0uL - num12_31));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional10_34 = ((ulong)(0uL - num12_34));
+                        -- conditional10_31 = ((ulong)(0uL - num12_31));
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.32\ := to_unsigned(0, 64) - \Quire Posit32::op_Explicit(Posit32).0.num12_34\;
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional10_34\ := ((\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.32\));
+                        \Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.32\ := to_unsigned(0, 64) - \Quire Posit32::op_Explicit(Posit32).0.num12_31\;
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional10_31\ := ((\Quire Posit32::op_Explicit(Posit32).0.binaryOperationResult.32\));
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_30\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_33\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_32\;
@@ -11814,14 +10595,14 @@ begin
                         -- False branch of the if-else started in state \Quire Posit32::op_Explicit(Posit32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional10_34 = (~num12_34);
+                        -- 	conditional10_31 = (~num12_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional10_34 = (~num12_34);
+                        -- conditional10_31 = (~num12_31);
                         -- 
-                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.3\ := not(\Quire Posit32::op_Explicit(Posit32).0.num12_34\);
-                        \Quire Posit32::op_Explicit(Posit32).0.conditional10_34\ := (\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.3\);
+                        \Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.3\ := not(\Quire Posit32::op_Explicit(Posit32).0.num12_31\);
+                        \Quire Posit32::op_Explicit(Posit32).0.conditional10_31\ := (\Quire Posit32::op_Explicit(Posit32).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Quire Posit32::op_Explicit(Posit32).0._State_30\.
                         if (\Quire Posit32::op_Explicit(Posit32).0._State\ = \Quire Posit32::op_Explicit(Posit32).0._State_34\) then 
                             \Quire Posit32::op_Explicit(Posit32).0._State\ := \Quire Posit32::op_Explicit(Posit32).0._State_32\;
@@ -12080,191 +10861,70 @@ begin
     -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16).0 state machine end
 
 
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 state machine start
-    \Quire::.ctor(UInt32,UInt16).0._StateMachine\: process (\Clock\) 
-        Variable \Quire::.ctor(UInt32,UInt16).0._State\: \Quire::.ctor(UInt32,UInt16).0._States\ := \Quire::.ctor(UInt32,UInt16).0._State_0\;
-        Variable \Quire::.ctor(UInt32,UInt16).0.this\: \Lombiq.Arithmetics.Quire\;
-        Variable \Quire::.ctor(UInt32,UInt16).0.firstSegment\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Quire::.ctor(UInt32,UInt16).0.size\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire::.ctor(UInt32,UInt16).0.conditional18\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire::.ctor(UInt32,UInt16).0.num\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\: boolean := false;
-        Variable \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Quire::.ctor(UInt32,UInt16).0._Finished\ <= false;
-                \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_0\;
-                \Quire::.ctor(UInt32,UInt16).0.firstSegment\ := to_unsigned(0, 32);
-                \Quire::.ctor(UInt32,UInt16).0.size\ := to_unsigned(0, 16);
-                \Quire::.ctor(UInt32,UInt16).0.conditional18\ := to_signed(0, 32);
-                \Quire::.ctor(UInt32,UInt16).0.num\ := to_signed(0, 32);
-                \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\ := false;
-                \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\ := to_signed(0, 32);
-            else 
-                case \Quire::.ctor(UInt32,UInt16).0._State\ is 
-                    when \Quire::.ctor(UInt32,UInt16).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Quire::.ctor(UInt32,UInt16).0._Started\ = true) then 
-                            \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire::.ctor(UInt32,UInt16).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Quire::.ctor(UInt32,UInt16).0._Started\ = true) then 
-                            \Quire::.ctor(UInt32,UInt16).0._Finished\ <= true;
-                        else 
-                            \Quire::.ctor(UInt32,UInt16).0._Finished\ <= false;
-                            \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_0\;
-                        end if;
-                        -- Writing back out-flowing parameters so any changes made in this state machine will be reflected in the invoking one too.
-                        \Quire::.ctor(UInt32,UInt16).0.this.parameter.Out\ <= \Quire::.ctor(UInt32,UInt16).0.this\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire::.ctor(UInt32,UInt16).0._State_2\ => 
-                        \Quire::.ctor(UInt32,UInt16).0.this\ := \Quire::.ctor(UInt32,UInt16).0.this.parameter.In\;
-                        \Quire::.ctor(UInt32,UInt16).0.firstSegment\ := \Quire::.ctor(UInt32,UInt16).0.firstSegment.parameter.In\;
-                        \Quire::.ctor(UInt32,UInt16).0.size\ := \Quire::.ctor(UInt32,UInt16).0.size.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.Size = 512;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\Size\ := SmartResize(unsigned(to_signed(512, 32)), 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional18;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = 0;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.conditional18\ := to_signed(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.SegmentCount = 8;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\SegmentCount\ := to_unsigned(8, 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.Segments = new ulong[8];
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\Segments\ := (others => to_unsigned(0, 64));
-                        -- The following section was transformed from the .NET statement below:
-                        -- @this.Segments [0] = 1u;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.this\.\Segments\(to_integer(to_signed(0, 32))) := SmartResize(to_unsigned(1, 32), 64);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 1;
-                        -- 
-                        \Quire::.ctor(UInt32,UInt16).0.num\ := to_signed(1, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num) < 8) {
-                        -- 	@this.Segments [num] = 0uL;
-                        -- 	num = num + 1;
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire::.ctor(UInt32,UInt16).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Quire::.ctor(UInt32,UInt16).0._State_2\.
-                        -- The while loop's condition:
-                        \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\ := (\Quire::.ctor(UInt32,UInt16).0.num\) < to_signed(8, 32);
-                        if (\Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	@this.Segments [num] = 0uL;
-                            -- 	num = num + 1;
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- @this.Segments [num] = 0uL;
-                            -- 
-                            \Quire::.ctor(UInt32,UInt16).0.this\.\Segments\(to_integer(\Quire::.ctor(UInt32,UInt16).0.num\)) := to_unsigned(0, 64);
-                            -- The following section was transformed from the .NET statement below:
-                            -- num = num + 1;
-                            -- 
-                            \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\ := \Quire::.ctor(UInt32,UInt16).0.num\ + to_signed(1, 32);
-                            \Quire::.ctor(UInt32,UInt16).0.num\ := \Quire::.ctor(UInt32,UInt16).0.binaryOperationResult.1\;
-                        else 
-                            \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.6016
-                    when \Quire::.ctor(UInt32,UInt16).0._State_4\ => 
-                        -- State after the while loop which was started in state \Quire::.ctor(UInt32,UInt16).0._State_2\.
-                        \Quire::.ctor(UInt32,UInt16).0._State\ := \Quire::.ctor(UInt32,UInt16).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16).0 state machine end
-
-
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine start
     \Quire Quire::op_Addition(Quire,Quire).0._StateMachine\: process (\Clock\) 
         Variable \Quire Quire::op_Addition(Quire,Quire).0._State\: \Quire Quire::op_Addition(Quire,Quire).0._States\ := \Quire Quire::op_Addition(Quire,Quire).0._State_0\;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.left\: \Lombiq.Arithmetics.Quire\;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.right\: \Lombiq.Arithmetics.Quire\;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.subtract_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.subtract_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.0\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.1\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.2\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.3\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.4\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.5\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.array_37\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num_37\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num2_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num3_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num4_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.conditional19_37\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num5_37\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.array_34\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num2_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num3_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num4_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.conditional18_34\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num5_34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.6\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num6_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num7_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num6_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num7_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.7\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.8\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num8_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.conditional20_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num8_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.conditional19_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.10\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num9_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.assignment28_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num9_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.assignment26_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.11\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.conditional21_37\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.conditional20_34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.12\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.13\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.14\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num10_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num11_37\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num10_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num11_34\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.16\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.17\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.18\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag2_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag2_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.19\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.20\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.21\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag3_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag3_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.22\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag4_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag4_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.23\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag5_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag5_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.24\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag6_37\: boolean := false;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.flag6_34\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.25\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.26\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.27\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.28\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.29\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.30\: boolean := false;
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.num12_37\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.num12_34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.31\: boolean := false;
         Variable \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Quire::op_Addition(Quire,Quire).0.object26_37\: \Lombiq.Arithmetics.Quire\;
+        Variable \Quire Quire::op_Addition(Quire,Quire).0.object25_34\: \Lombiq.Arithmetics.Quire\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -12274,62 +10934,62 @@ begin
                 \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= to_unsigned(0, 16);
                 \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
                 \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_0\;
-                \Quire Quire::op_Addition(Quire,Quire).0.subtract_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.subtract_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.0\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.1\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.2\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.3\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.4\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.5\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.array_37\ := (others => to_unsigned(0, 64));
-                \Quire Quire::op_Addition(Quire,Quire).0.num_37\ := to_signed(0, 32);
-                \Quire Quire::op_Addition(Quire,Quire).0.num2_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.num3_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.num4_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.conditional19_37\ := to_signed(0, 32);
-                \Quire Quire::op_Addition(Quire,Quire).0.num5_37\ := to_signed(0, 32);
+                \Quire Quire::op_Addition(Quire,Quire).0.array_34\ := (others => to_unsigned(0, 64));
+                \Quire Quire::op_Addition(Quire,Quire).0.num_34\ := to_signed(0, 32);
+                \Quire Quire::op_Addition(Quire,Quire).0.num2_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num3_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num4_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.conditional18_34\ := to_signed(0, 32);
+                \Quire Quire::op_Addition(Quire,Quire).0.num5_34\ := to_signed(0, 32);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.6\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.num6_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.num7_37\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num6_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num7_34\ := to_unsigned(0, 64);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.7\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.8\ := to_unsigned(0, 64);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.9\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.num8_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.conditional20_37\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num8_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.conditional19_34\ := to_unsigned(0, 64);
                 \Quire Quire::op_Addition(Quire,Quire).0.unaryOperationResult.0\ := to_unsigned(0, 64);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.10\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.num9_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.assignment28_37\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num9_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.assignment26_34\ := to_unsigned(0, 64);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.11\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.conditional21_37\ := to_signed(0, 32);
+                \Quire Quire::op_Addition(Quire,Quire).0.conditional20_34\ := to_signed(0, 32);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.12\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.13\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.14\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.15\ := to_signed(0, 32);
-                \Quire Quire::op_Addition(Quire,Quire).0.num10_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.num11_37\ := to_unsigned(0, 64);
-                \Quire Quire::op_Addition(Quire,Quire).0.flag_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.num10_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.num11_34\ := to_unsigned(0, 64);
+                \Quire Quire::op_Addition(Quire,Quire).0.flag_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.16\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.17\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.18\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.flag2_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.flag2_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.19\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.20\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.21\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.flag3_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.flag3_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.22\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.flag4_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.flag4_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.23\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.flag5_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.flag5_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.24\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.flag6_37\ := false;
+                \Quire Quire::op_Addition(Quire,Quire).0.flag6_34\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.25\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.26\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.27\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.28\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.29\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.30\ := false;
-                \Quire Quire::op_Addition(Quire,Quire).0.num12_37\ := to_signed(0, 32);
+                \Quire Quire::op_Addition(Quire,Quire).0.num12_34\ := to_signed(0, 32);
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.31\ := false;
                 \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.32\ := to_signed(0, 32);
             else 
@@ -12362,12 +11022,12 @@ begin
                         -- // Starting inlined block of the method Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::AddOrSubtract(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire,System.Boolean).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bool subtract_37;
+                        -- bool subtract_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- subtract_37 = false;
+                        -- subtract_34 = false;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.subtract_37\ := false;
+                        \Quire Quire::op_Addition(Quire,Quire).0.subtract_34\ := false;
                         -- The following section was transformed from the .NET statement below:
                         -- if ((int)(left.Size) == 0 || (int)(left.Size) != 512 || (int)(left.Size) != (int)(right.Size) || false) {
                         -- 	throw new ArgumentException ("Quires must have matching widths of whole 64-bit segments.");
@@ -12398,85 +11058,85 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_4\ => 
                         -- State after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_3\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong[] array_37;
+                        -- ulong[] array_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- array_37 = new ulong[8];
+                        -- array_34 = new ulong[8];
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.array_37\ := (others => to_unsigned(0, 64));
+                        \Quire Quire::op_Addition(Quire,Quire).0.array_34\ := (others => to_unsigned(0, 64));
                         -- The following section was transformed from the .NET statement below:
-                        -- int num_37;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num_37 = 7;
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num_37\ := to_signed(7, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong num2_37;
+                        -- int num_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_37 = 0uL;
+                        -- num_34 = 7;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num2_37\ := to_unsigned(0, 64);
+                        \Quire Quire::op_Addition(Quire,Quire).0.num_34\ := to_signed(7, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_37;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3_37 = 0uL;
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num3_37\ := to_unsigned(0, 64);
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong num4_37;
+                        -- ulong num2_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional19_37;
+                        -- num2_34 = 0uL;
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.num2_34\ := to_unsigned(0, 64);
+                        -- The following section was transformed from the .NET statement below:
+                        -- ulong num3_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19_37 = 0;
+                        -- num3_34 = 0uL;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.conditional19_37\ := to_signed(0, 32);
+                        \Quire Quire::op_Addition(Quire,Quire).0.num3_34\ := to_unsigned(0, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_37 = 0uL;
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num4_37\ := to_unsigned(0, 64);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num5_37;
+                        -- ulong num4_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_37 = 0;
+                        -- int conditional18_34;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num5_37\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num5_37 <= num_37) {
-                        -- 	ulong num6_37;
-                        -- 	num6_37 = left.Segments [num5_37];
-                        -- 	ulong num7_37;
-                        -- 	num7_37 = right.Segments [num5_37];
-                        -- 	if (num5_37 < num_37) {
-                        -- 		num2_37 = num2_37 | num6_37;
-                        -- 		num3_37 = num3_37 | num7_37;
+                        -- conditional18_34 = 0;
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.conditional18_34\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- num4_34 = 0uL;
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.num4_34\ := to_unsigned(0, 64);
+                        -- The following section was transformed from the .NET statement below:
+                        -- int num5_34;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num5_34 = 0;
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.num5_34\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num5_34 <= num_34) {
+                        -- 	ulong num6_34;
+                        -- 	num6_34 = left.Segments [num5_34];
+                        -- 	ulong num7_34;
+                        -- 	num7_34 = right.Segments [num5_34];
+                        -- 	if (num5_34 < num_34) {
+                        -- 		num2_34 = num2_34 | num6_34;
+                        -- 		num3_34 = num3_34 | num7_34;
                         -- 	}
-                        -- 	ulong num8_37;
-                        -- 	ulong conditional20_37;
-                        -- 	if (subtract_37) {
-                        -- 		conditional20_37 = (~num7_37);
+                        -- 	ulong num8_34;
+                        -- 	ulong conditional19_34;
+                        -- 	if (subtract_34) {
+                        -- 		conditional19_34 = (~num7_34);
                         -- 	} else {
-                        -- 		conditional20_37 = num7_37;
+                        -- 		conditional19_34 = num7_34;
                         -- 	}
-                        -- 	num8_37 = num6_37 + (conditional20_37);
-                        -- 	ulong num9_37;
-                        -- 	ulong assignment28_37;
-                        -- 	assignment28_37 = num8_37 + num4_37;
-                        -- 	array_37 [num5_37] = assignment28_37;
-                        -- 	num9_37 = (assignment28_37);
-                        -- 	int conditional21_37;
-                        -- 	if ((num8_37 < num6_37 || num9_37 < num8_37)) {
-                        -- 		conditional21_37 = 1;
+                        -- 	num8_34 = num6_34 + (conditional19_34);
+                        -- 	ulong num9_34;
+                        -- 	ulong assignment26_34;
+                        -- 	assignment26_34 = num8_34 + num4_34;
+                        -- 	array_34 [num5_34] = assignment26_34;
+                        -- 	num9_34 = (assignment26_34);
+                        -- 	int conditional20_34;
+                        -- 	if ((num8_34 < num6_34 || num9_34 < num8_34)) {
+                        -- 		conditional20_34 = 1;
                         -- 	} else {
-                        -- 		conditional21_37 = 0;
+                        -- 		conditional20_34 = 0;
                         -- 	}
-                        -- 	num4_37 = (ulong)(conditional21_37);
-                        -- 	num5_37 = num5_37 + 1;
+                        -- 	num4_34 = (ulong)(conditional20_34);
+                        -- 	num5_34 = num5_34 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -12501,62 +11161,62 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_6\ => 
                         -- Repeated state of the while loop which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_4\.
                         -- The while loop's condition:
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.6\ := \Quire Quire::op_Addition(Quire,Quire).0.num5_37\ <= \Quire Quire::op_Addition(Quire,Quire).0.num_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.6\ := \Quire Quire::op_Addition(Quire,Quire).0.num5_34\ <= \Quire Quire::op_Addition(Quire,Quire).0.num_34\;
                         if (\Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.6\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	ulong num6_37;
-                            -- 	num6_37 = left.Segments [num5_37];
-                            -- 	ulong num7_37;
-                            -- 	num7_37 = right.Segments [num5_37];
-                            -- 	if (num5_37 < num_37) {
-                            -- 		num2_37 = num2_37 | num6_37;
-                            -- 		num3_37 = num3_37 | num7_37;
+                            -- 	ulong num6_34;
+                            -- 	num6_34 = left.Segments [num5_34];
+                            -- 	ulong num7_34;
+                            -- 	num7_34 = right.Segments [num5_34];
+                            -- 	if (num5_34 < num_34) {
+                            -- 		num2_34 = num2_34 | num6_34;
+                            -- 		num3_34 = num3_34 | num7_34;
                             -- 	}
-                            -- 	ulong num8_37;
-                            -- 	ulong conditional20_37;
-                            -- 	if (subtract_37) {
-                            -- 		conditional20_37 = (~num7_37);
+                            -- 	ulong num8_34;
+                            -- 	ulong conditional19_34;
+                            -- 	if (subtract_34) {
+                            -- 		conditional19_34 = (~num7_34);
                             -- 	} else {
-                            -- 		conditional20_37 = num7_37;
+                            -- 		conditional19_34 = num7_34;
                             -- 	}
-                            -- 	num8_37 = num6_37 + (conditional20_37);
-                            -- 	ulong num9_37;
-                            -- 	ulong assignment28_37;
-                            -- 	assignment28_37 = num8_37 + num4_37;
-                            -- 	array_37 [num5_37] = assignment28_37;
-                            -- 	num9_37 = (assignment28_37);
-                            -- 	int conditional21_37;
-                            -- 	if ((num8_37 < num6_37 || num9_37 < num8_37)) {
-                            -- 		conditional21_37 = 1;
+                            -- 	num8_34 = num6_34 + (conditional19_34);
+                            -- 	ulong num9_34;
+                            -- 	ulong assignment26_34;
+                            -- 	assignment26_34 = num8_34 + num4_34;
+                            -- 	array_34 [num5_34] = assignment26_34;
+                            -- 	num9_34 = (assignment26_34);
+                            -- 	int conditional20_34;
+                            -- 	if ((num8_34 < num6_34 || num9_34 < num8_34)) {
+                            -- 		conditional20_34 = 1;
                             -- 	} else {
-                            -- 		conditional21_37 = 0;
+                            -- 		conditional20_34 = 0;
                             -- 	}
-                            -- 	num4_37 = (ulong)(conditional21_37);
-                            -- 	num5_37 = num5_37 + 1;
+                            -- 	num4_34 = (ulong)(conditional20_34);
+                            -- 	num5_34 = num5_34 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- ulong num6_37;
+                            -- ulong num6_34;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num6_37 = left.Segments [num5_37];
+                            -- num6_34 = left.Segments [num5_34];
                             -- 
-                            \Quire Quire::op_Addition(Quire,Quire).0.num6_37\ := \Quire Quire::op_Addition(Quire,Quire).0.left\.\Segments\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num5_37\));
+                            \Quire Quire::op_Addition(Quire,Quire).0.num6_34\ := \Quire Quire::op_Addition(Quire,Quire).0.left\.\Segments\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num5_34\));
                             -- The following section was transformed from the .NET statement below:
-                            -- ulong num7_37;
+                            -- ulong num7_34;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num7_37 = right.Segments [num5_37];
+                            -- num7_34 = right.Segments [num5_34];
                             -- 
-                            \Quire Quire::op_Addition(Quire,Quire).0.num7_37\ := \Quire Quire::op_Addition(Quire,Quire).0.right\.\Segments\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num5_37\));
+                            \Quire Quire::op_Addition(Quire,Quire).0.num7_34\ := \Quire Quire::op_Addition(Quire,Quire).0.right\.\Segments\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num5_34\));
                             -- The following section was transformed from the .NET statement below:
-                            -- if (num5_37 < num_37) {
-                            -- 	num2_37 = num2_37 | num6_37;
-                            -- 	num3_37 = num3_37 | num7_37;
+                            -- if (num5_34 < num_34) {
+                            -- 	num2_34 = num2_34 | num6_34;
+                            -- 	num3_34 = num3_34 | num7_34;
                             -- }
                             -- 
-                            \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.7\ := \Quire Quire::op_Addition(Quire,Quire).0.num5_37\ < \Quire Quire::op_Addition(Quire,Quire).0.num_37\;
+                            \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.7\ := \Quire Quire::op_Addition(Quire,Quire).0.num5_34\ < \Quire Quire::op_Addition(Quire,Quire).0.num_34\;
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                             --     * The true branch starts in state \Quire Quire::op_Addition(Quire,Quire).0._State_9\ and ends in state \Quire Quire::op_Addition(Quire,Quire).0._State_9\.
@@ -12575,53 +11235,53 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_7\ => 
                         -- State after the while loop which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num10_37;
+                        -- ulong num10_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_37 = left.Segments [7];
+                        -- num10_34 = left.Segments [7];
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num10_37\ := \Quire Quire::op_Addition(Quire,Quire).0.left\.\Segments\(to_integer(to_signed(7, 32)));
+                        \Quire Quire::op_Addition(Quire,Quire).0.num10_34\ := \Quire Quire::op_Addition(Quire,Quire).0.left\.\Segments\(to_integer(to_signed(7, 32)));
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num11_37;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num11_37 = right.Segments [7];
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num11_37\ := \Quire Quire::op_Addition(Quire,Quire).0.right\.\Segments\(to_integer(to_signed(7, 32)));
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag_37;
+                        -- ulong num11_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_37 = num10_37 == 9223372036854775808uL && num2_37 == 0uL;
+                        -- num11_34 = right.Segments [7];
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.num11_34\ := \Quire Quire::op_Addition(Quire,Quire).0.right\.\Segments\(to_integer(to_signed(7, 32)));
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag_34;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag_34 = num10_34 == 9223372036854775808uL && num2_34 == 0uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.16\ := \Quire Quire::op_Addition(Quire,Quire).0.num10_37\ = "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.17\ := \Quire Quire::op_Addition(Quire,Quire).0.num2_37\ = to_unsigned(0, 64);
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.16\ := \Quire Quire::op_Addition(Quire,Quire).0.num10_34\ = "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.17\ := \Quire Quire::op_Addition(Quire,Quire).0.num2_34\ = to_unsigned(0, 64);
                         \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.18\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.16\ and \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.17\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.flag_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.18\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.flag_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.18\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag2_37;
+                        -- bool flag2_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag2_37 = num11_37 == 9223372036854775808uL && num3_37 == 0uL;
+                        -- flag2_34 = num11_34 == 9223372036854775808uL && num3_34 == 0uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.19\ := \Quire Quire::op_Addition(Quire,Quire).0.num11_37\ = "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.19\ := \Quire Quire::op_Addition(Quire,Quire).0.num11_34\ = "1000000000000000000000000000000000000000000000000000000000000000";
                         \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_17\;
                         -- Clock cycles needed to complete this state (approximation): 0.9689
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_8\ => 
                         -- State after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num8_37;
+                        -- ulong num8_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional20_37;
+                        -- ulong conditional19_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (subtract_37) {
-                        -- 	conditional20_37 = (~num7_37);
+                        -- if (subtract_34) {
+                        -- 	conditional19_34 = (~num7_34);
                         -- } else {
-                        -- 	conditional20_37 = num7_37;
+                        -- 	conditional19_34 = num7_34;
                         -- }
                         -- 
 
@@ -12630,7 +11290,7 @@ begin
                         --     * The false branch starts in state \Quire Quire::op_Addition(Quire,Quire).0._State_12\ and ends in state \Quire Quire::op_Addition(Quire,Quire).0._State_12\.
                         --     * Execution after either branch will continue in the following state: \Quire Quire::op_Addition(Quire,Quire).0._State_10\.
 
-                        if (\Quire Quire::op_Addition(Quire,Quire).0.subtract_37\) then 
+                        if (\Quire Quire::op_Addition(Quire,Quire).0.subtract_34\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_11\;
                         else 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_12\;
@@ -12640,20 +11300,20 @@ begin
                         -- True branch of the if-else started in state \Quire Quire::op_Addition(Quire,Quire).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num2_37 = num2_37 | num6_37;
-                        -- 	num3_37 = num3_37 | num7_37;
+                        -- 	num2_34 = num2_34 | num6_34;
+                        -- 	num3_34 = num3_34 | num7_34;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_37 = num2_37 | num6_37;
+                        -- num2_34 = num2_34 | num6_34;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.8\ := \Quire Quire::op_Addition(Quire,Quire).0.num2_37\ or \Quire Quire::op_Addition(Quire,Quire).0.num6_37\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.num2_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.8\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.8\ := \Quire Quire::op_Addition(Quire,Quire).0.num2_34\ or \Quire Quire::op_Addition(Quire,Quire).0.num6_34\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.num2_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.8\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_37 = num3_37 | num7_37;
+                        -- num3_34 = num3_34 | num7_34;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.9\ := \Quire Quire::op_Addition(Quire,Quire).0.num3_37\ or \Quire Quire::op_Addition(Quire,Quire).0.num7_37\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.num3_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.9\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.9\ := \Quire Quire::op_Addition(Quire,Quire).0.num3_34\ or \Quire Quire::op_Addition(Quire,Quire).0.num7_34\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.num3_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.9\;
                         -- Going to the state after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_6\.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_9\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_8\;
@@ -12662,37 +11322,37 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_10\ => 
                         -- State after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_37 = num6_37 + (conditional20_37);
+                        -- num8_34 = num6_34 + (conditional19_34);
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.10\ := \Quire Quire::op_Addition(Quire,Quire).0.num6_37\ + (\Quire Quire::op_Addition(Quire,Quire).0.conditional20_37\);
-                        \Quire Quire::op_Addition(Quire,Quire).0.num8_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.10\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.10\ := \Quire Quire::op_Addition(Quire,Quire).0.num6_34\ + (\Quire Quire::op_Addition(Quire,Quire).0.conditional19_34\);
+                        \Quire Quire::op_Addition(Quire,Quire).0.num8_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.10\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num9_37;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong assignment28_37;
+                        -- ulong num9_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- assignment28_37 = num8_37 + num4_37;
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.11\ := \Quire Quire::op_Addition(Quire,Quire).0.num8_37\ + \Quire Quire::op_Addition(Quire,Quire).0.num4_37\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.assignment28_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.11\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- array_37 [num5_37] = assignment28_37;
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.array_37\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num5_37\)) := \Quire Quire::op_Addition(Quire,Quire).0.assignment28_37\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- num9_37 = (assignment28_37);
-                        -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num9_37\ := (\Quire Quire::op_Addition(Quire,Quire).0.assignment28_37\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional21_37;
+                        -- ulong assignment26_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num8_37 < num6_37 || num9_37 < num8_37)) {
-                        -- 	conditional21_37 = 1;
+                        -- assignment26_34 = num8_34 + num4_34;
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.11\ := \Quire Quire::op_Addition(Quire,Quire).0.num8_34\ + \Quire Quire::op_Addition(Quire,Quire).0.num4_34\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.assignment26_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.11\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- array_34 [num5_34] = assignment26_34;
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.array_34\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num5_34\)) := \Quire Quire::op_Addition(Quire,Quire).0.assignment26_34\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- num9_34 = (assignment26_34);
+                        -- 
+                        \Quire Quire::op_Addition(Quire,Quire).0.num9_34\ := (\Quire Quire::op_Addition(Quire,Quire).0.assignment26_34\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- int conditional20_34;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num8_34 < num6_34 || num9_34 < num8_34)) {
+                        -- 	conditional20_34 = 1;
                         -- } else {
-                        -- 	conditional21_37 = 0;
+                        -- 	conditional20_34 = 0;
                         -- }
                         -- 
                         \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_13\;
@@ -12701,14 +11361,14 @@ begin
                         -- True branch of the if-else started in state \Quire Quire::op_Addition(Quire,Quire).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20_37 = (~num7_37);
+                        -- 	conditional19_34 = (~num7_34);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20_37 = (~num7_37);
+                        -- conditional19_34 = (~num7_34);
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.unaryOperationResult.0\ := not(\Quire Quire::op_Addition(Quire,Quire).0.num7_37\);
-                        \Quire Quire::op_Addition(Quire,Quire).0.conditional20_37\ := (\Quire Quire::op_Addition(Quire,Quire).0.unaryOperationResult.0\);
+                        \Quire Quire::op_Addition(Quire,Quire).0.unaryOperationResult.0\ := not(\Quire Quire::op_Addition(Quire,Quire).0.num7_34\);
+                        \Quire Quire::op_Addition(Quire,Quire).0.conditional19_34\ := (\Quire Quire::op_Addition(Quire,Quire).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_8\.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_11\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_10\;
@@ -12718,13 +11378,13 @@ begin
                         -- False branch of the if-else started in state \Quire Quire::op_Addition(Quire,Quire).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20_37 = num7_37;
+                        -- 	conditional19_34 = num7_34;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20_37 = num7_37;
+                        -- conditional19_34 = num7_34;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.conditional20_37\ := \Quire Quire::op_Addition(Quire,Quire).0.num7_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.conditional19_34\ := \Quire Quire::op_Addition(Quire,Quire).0.num7_34\;
                         -- Going to the state after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_8\.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_12\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_10\;
@@ -12732,8 +11392,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_13\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.12\ := \Quire Quire::op_Addition(Quire,Quire).0.num8_37\ < \Quire Quire::op_Addition(Quire,Quire).0.num6_37\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.13\ := \Quire Quire::op_Addition(Quire,Quire).0.num9_37\ < \Quire Quire::op_Addition(Quire,Quire).0.num8_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.12\ := \Quire Quire::op_Addition(Quire,Quire).0.num8_34\ < \Quire Quire::op_Addition(Quire,Quire).0.num6_34\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.13\ := \Quire Quire::op_Addition(Quire,Quire).0.num9_34\ < \Quire Quire::op_Addition(Quire,Quire).0.num8_34\;
                         \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.14\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.12\ or \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.13\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -12750,14 +11410,14 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_14\ => 
                         -- State after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_37 = (ulong)(conditional21_37);
+                        -- num4_34 = (ulong)(conditional20_34);
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num4_37\ := ToUnsignedAndExpand((\Quire Quire::op_Addition(Quire,Quire).0.conditional21_37\), 64);
+                        \Quire Quire::op_Addition(Quire,Quire).0.num4_34\ := ToUnsignedAndExpand((\Quire Quire::op_Addition(Quire,Quire).0.conditional20_34\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_37 = num5_37 + 1;
+                        -- num5_34 = num5_34 + 1;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.15\ := \Quire Quire::op_Addition(Quire,Quire).0.num5_37\ + to_signed(1, 32);
-                        \Quire Quire::op_Addition(Quire,Quire).0.num5_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.15\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.15\ := \Quire Quire::op_Addition(Quire,Quire).0.num5_34\ + to_signed(1, 32);
+                        \Quire Quire::op_Addition(Quire,Quire).0.num5_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.15\;
                         -- Returning to the repeated state of the while loop which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_4\ if the loop wasn't exited with a state change.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_14\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_6\;
@@ -12767,13 +11427,13 @@ begin
                         -- True branch of the if-else started in state \Quire Quire::op_Addition(Quire,Quire).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21_37 = 1;
+                        -- 	conditional20_34 = 1;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21_37 = 1;
+                        -- conditional20_34 = 1;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.conditional21_37\ := to_signed(1, 32);
+                        \Quire Quire::op_Addition(Quire,Quire).0.conditional20_34\ := to_signed(1, 32);
                         -- Going to the state after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_13\.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_15\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_14\;
@@ -12783,13 +11443,13 @@ begin
                         -- False branch of the if-else started in state \Quire Quire::op_Addition(Quire,Quire).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21_37 = 0;
+                        -- 	conditional20_34 = 0;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21_37 = 0;
+                        -- conditional20_34 = 0;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.conditional21_37\ := to_signed(0, 32);
+                        \Quire Quire::op_Addition(Quire,Quire).0.conditional20_34\ := to_signed(0, 32);
                         -- Going to the state after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_13\.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_16\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_14\;
@@ -12797,68 +11457,68 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_17\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.20\ := \Quire Quire::op_Addition(Quire,Quire).0.num3_37\ = to_unsigned(0, 64);
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.20\ := \Quire Quire::op_Addition(Quire,Quire).0.num3_34\ = to_unsigned(0, 64);
                         \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.21\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.19\ and \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.20\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.flag2_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.21\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.flag2_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.21\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag3_37;
+                        -- bool flag3_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_37 = num10_37 >= 9223372036854775808uL;
+                        -- flag3_34 = num10_34 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.22\ := \Quire Quire::op_Addition(Quire,Quire).0.num10_37\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Quire Quire::op_Addition(Quire,Quire).0.flag3_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.22\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.22\ := \Quire Quire::op_Addition(Quire,Quire).0.num10_34\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Quire::op_Addition(Quire,Quire).0.flag3_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag4_37;
+                        -- bool flag4_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag4_37 = num11_37 >= 9223372036854775808uL;
+                        -- flag4_34 = num11_34 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
                         \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_18\;
                         -- Clock cycles needed to complete this state (approximation): 0.7054
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_18\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.23\ := \Quire Quire::op_Addition(Quire,Quire).0.num11_37\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Quire Quire::op_Addition(Quire,Quire).0.flag4_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.23\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.23\ := \Quire Quire::op_Addition(Quire,Quire).0.num11_34\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Quire::op_Addition(Quire,Quire).0.flag4_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.23\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag5_37;
+                        -- bool flag5_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag5_37 = array_37 [7] >= 9223372036854775808uL;
+                        -- flag5_34 = array_34 [7] >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.24\ := \Quire Quire::op_Addition(Quire,Quire).0.array_37\(to_integer(to_signed(7, 32))) >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Quire Quire::op_Addition(Quire,Quire).0.flag5_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.24\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.24\ := \Quire Quire::op_Addition(Quire,Quire).0.array_34\(to_integer(to_signed(7, 32))) >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Quire::op_Addition(Quire,Quire).0.flag5_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag6_37;
+                        -- bool flag6_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag6_37 = flag3_37 != flag4_37 == false && flag3_37 != flag5_37;
+                        -- flag6_34 = flag3_34 != flag4_34 == false && flag3_34 != flag5_34;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.25\ := \Quire Quire::op_Addition(Quire,Quire).0.flag3_37\ /= \Quire Quire::op_Addition(Quire,Quire).0.flag4_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.25\ := \Quire Quire::op_Addition(Quire,Quire).0.flag3_34\ /= \Quire Quire::op_Addition(Quire,Quire).0.flag4_34\;
                         \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.26\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.25\ = false;
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.27\ := \Quire Quire::op_Addition(Quire,Quire).0.flag3_37\ /= \Quire Quire::op_Addition(Quire,Quire).0.flag5_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.27\ := \Quire Quire::op_Addition(Quire,Quire).0.flag3_34\ /= \Quire Quire::op_Addition(Quire,Quire).0.flag5_34\;
                         \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_19\;
                         -- Clock cycles needed to complete this state (approximation): 0.9712
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_19\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.28\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.26\ and \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.27\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.flag6_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.28\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.flag6_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.28\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_37 || flag2_37 || flag6_37) {
-                        -- 	int num12_37;
-                        -- 	num12_37 = 0;
-                        -- 	while (num12_37 < num_37) {
-                        -- 		array_37 [num12_37] = 0uL;
-                        -- 		num12_37 = num12_37 + 1;
+                        -- if (flag_34 || flag2_34 || flag6_34) {
+                        -- 	int num12_34;
+                        -- 	num12_34 = 0;
+                        -- 	while (num12_34 < num_34) {
+                        -- 		array_34 [num12_34] = 0uL;
+                        -- 		num12_34 = num12_34 + 1;
                         -- 	}
-                        -- 	array_37 [7] = 9223372036854775808uL;
+                        -- 	array_34 [7] = 9223372036854775808uL;
                         -- }
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.29\ := \Quire Quire::op_Addition(Quire,Quire).0.flag_37\ or \Quire Quire::op_Addition(Quire,Quire).0.flag2_37\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.30\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.29\ or \Quire Quire::op_Addition(Quire,Quire).0.flag6_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.29\ := \Quire Quire::op_Addition(Quire,Quire).0.flag_34\ or \Quire Quire::op_Addition(Quire,Quire).0.flag2_34\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.30\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.29\ or \Quire Quire::op_Addition(Quire,Quire).0.flag6_34\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Quire Quire::op_Addition(Quire,Quire).0._State_21\ and ends in state \Quire Quire::op_Addition(Quire,Quire).0._State_23\.
@@ -12874,20 +11534,20 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_20\ => 
                         -- State after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Quire object26_37;
+                        -- Quire object25_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object26_37 = new Quire (array_37, 0);
+                        -- object25_34 = new Quire (array_34, 0);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Quire Quire::op_Addition(Quire,Quire).0.object26_37\.\IsNull\ := false;
-                        \Quire Quire::op_Addition(Quire,Quire).0.object26_37\.\Size\ := to_unsigned(0, 16);
-                        \Quire Quire::op_Addition(Quire,Quire).0.object26_37\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Quire Quire::op_Addition(Quire,Quire).0.object26_37\.\Segments\ := (others => to_unsigned(0, 64));
+                        \Quire Quire::op_Addition(Quire,Quire).0.object25_34\.\IsNull\ := false;
+                        \Quire Quire::op_Addition(Quire,Quire).0.object25_34\.\Size\ := to_unsigned(0, 16);
+                        \Quire Quire::op_Addition(Quire,Quire).0.object25_34\.\SegmentCount\ := to_unsigned(0, 16);
+                        \Quire Quire::op_Addition(Quire,Quire).0.object25_34\.\Segments\ := (others => to_unsigned(0, 64));
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
-                        \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\ <= \Quire Quire::op_Addition(Quire,Quire).0.object26_37\;
-                        \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= \Quire Quire::op_Addition(Quire,Quire).0.array_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\ <= \Quire Quire::op_Addition(Quire,Quire).0.object25_34\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= \Quire Quire::op_Addition(Quire,Quire).0.array_34\;
                         \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(0, 32)), 16);
                         \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= true;
                         \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_24\;
@@ -12896,26 +11556,26 @@ begin
                         -- True branch of the if-else started in state \Quire Quire::op_Addition(Quire,Quire).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num12_37;
-                        -- 	num12_37 = 0;
-                        -- 	while (num12_37 < num_37) {
-                        -- 		array_37 [num12_37] = 0uL;
-                        -- 		num12_37 = num12_37 + 1;
+                        -- 	int num12_34;
+                        -- 	num12_34 = 0;
+                        -- 	while (num12_34 < num_34) {
+                        -- 		array_34 [num12_34] = 0uL;
+                        -- 		num12_34 = num12_34 + 1;
                         -- 	}
-                        -- 	array_37 [7] = 9223372036854775808uL;
+                        -- 	array_34 [7] = 9223372036854775808uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num12_37;
+                        -- int num12_34;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_37 = 0;
+                        -- num12_34 = 0;
                         -- 
-                        \Quire Quire::op_Addition(Quire,Quire).0.num12_37\ := to_signed(0, 32);
+                        \Quire Quire::op_Addition(Quire,Quire).0.num12_34\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num12_37 < num_37) {
-                        -- 	array_37 [num12_37] = 0uL;
-                        -- 	num12_37 = num12_37 + 1;
+                        -- while (num12_34 < num_34) {
+                        -- 	array_34 [num12_34] = 0uL;
+                        -- 	num12_34 = num12_34 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -12924,23 +11584,23 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_22\ => 
                         -- Repeated state of the while loop which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_21\.
                         -- The while loop's condition:
-                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.31\ := \Quire Quire::op_Addition(Quire,Quire).0.num12_37\ < \Quire Quire::op_Addition(Quire,Quire).0.num_37\;
+                        \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.31\ := \Quire Quire::op_Addition(Quire,Quire).0.num12_34\ < \Quire Quire::op_Addition(Quire,Quire).0.num_34\;
                         if (\Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.31\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	array_37 [num12_37] = 0uL;
-                            -- 	num12_37 = num12_37 + 1;
+                            -- 	array_34 [num12_34] = 0uL;
+                            -- 	num12_34 = num12_34 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- array_37 [num12_37] = 0uL;
+                            -- array_34 [num12_34] = 0uL;
                             -- 
-                            \Quire Quire::op_Addition(Quire,Quire).0.array_37\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num12_37\)) := to_unsigned(0, 64);
+                            \Quire Quire::op_Addition(Quire,Quire).0.array_34\(to_integer(\Quire Quire::op_Addition(Quire,Quire).0.num12_34\)) := to_unsigned(0, 64);
                             -- The following section was transformed from the .NET statement below:
-                            -- num12_37 = num12_37 + 1;
+                            -- num12_34 = num12_34 + 1;
                             -- 
-                            \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.32\ := \Quire Quire::op_Addition(Quire,Quire).0.num12_37\ + to_signed(1, 32);
-                            \Quire Quire::op_Addition(Quire,Quire).0.num12_37\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.32\;
+                            \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.32\ := \Quire Quire::op_Addition(Quire,Quire).0.num12_34\ + to_signed(1, 32);
+                            \Quire Quire::op_Addition(Quire,Quire).0.num12_34\ := \Quire Quire::op_Addition(Quire,Quire).0.binaryOperationResult.32\;
                         else 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_23\;
                         end if;
@@ -12948,10 +11608,10 @@ begin
                     when \Quire Quire::op_Addition(Quire,Quire).0._State_23\ => 
                         -- State after the while loop which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_21\.
                         -- The following section was transformed from the .NET statement below:
-                        -- array_37 [7] = 9223372036854775808uL;
+                        -- array_34 [7] = 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Quire Quire::op_Addition(Quire,Quire).0.array_37\(to_integer(to_signed(7, 32))) := "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Quire Quire::op_Addition(Quire,Quire).0.array_34\(to_integer(to_signed(7, 32))) := "1000000000000000000000000000000000000000000000000000000000000000";
                         -- Going to the state after the if-else which was started in state \Quire Quire::op_Addition(Quire,Quire).0._State_19\.
                         if (\Quire Quire::op_Addition(Quire,Quire).0._State\ = \Quire Quire::op_Addition(Quire,Quire).0._State_23\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_20\;
@@ -12961,12 +11621,12 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
                         if (\Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\) then 
                             \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
-                            \Quire Quire::op_Addition(Quire,Quire).0.object26_37\ := \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\;
-                            \Quire Quire::op_Addition(Quire,Quire).0.array_37\ := \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\;
+                            \Quire Quire::op_Addition(Quire,Quire).0.object25_34\ := \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\;
+                            \Quire Quire::op_Addition(Quire,Quire).0.array_34\ := \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object26_37;
+                            -- return object25_34;
                             -- 
-                            \Quire Quire::op_Addition(Quire,Quire).0.return\ <= \Quire Quire::op_Addition(Quire,Quire).0.object26_37\;
+                            \Quire Quire::op_Addition(Quire,Quire).0.return\ <= \Quire Quire::op_Addition(Quire,Quire).0.object25_34\;
                             \Quire Quire::op_Addition(Quire,Quire).0._State\ := \Quire Quire::op_Addition(Quire,Quire).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -12975,452 +11635,6 @@ begin
         end if;
     end process;
     -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine end
-
-
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine start
-    \Boolean Quire::op_Equality(Quire,Quire).0._StateMachine\: process (\Clock\) 
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0._State\: \Boolean Quire::op_Equality(Quire,Quire).0._States\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_0\;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.left\: \Lombiq.Arithmetics.Quire\;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.right\: \Lombiq.Arithmetics.Quire\;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.num\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\: boolean := false;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\: boolean := false;
-        Variable \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\: unsigned(15 downto 0) := to_unsigned(0, 16);
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Boolean Quire::op_Equality(Quire,Quire).0._Finished\ <= false;
-                \Boolean Quire::op_Equality(Quire,Quire).0.return\ <= false;
-                \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_0\;
-                \Boolean Quire::op_Equality(Quire,Quire).0.num\ := to_unsigned(0, 16);
-                \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\ := false;
-                \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\ := false;
-                \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\ := to_unsigned(0, 16);
-            else 
-                case \Boolean Quire::op_Equality(Quire,Quire).0._State\ is 
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._Started\ = true) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._Started\ = true) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._Finished\ <= true;
-                        else 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._Finished\ <= false;
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_0\;
-                        end if;
-                        -- Writing back out-flowing parameters so any changes made in this state machine will be reflected in the invoking one too.
-                        \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.Out\ <= \Boolean Quire::op_Equality(Quire,Quire).0.left\;
-                        \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.Out\ <= \Boolean Quire::op_Equality(Quire,Quire).0.right\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_2\ => 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.left\ := \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.In\;
-                        \Boolean Quire::op_Equality(Quire,Quire).0.right\ := \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- ushort num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 0;
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.num\ := SmartResize(unsigned(to_signed(0, 32)), 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num) < 8) {
-                        -- 	if (left.Segments [num] != right.Segments [num]) {
-                        -- 		return false;
-                        -- 	}
-                        -- 	num = (ushort)((int)(num) + 1);
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_2\.
-                        -- The while loop's condition:
-                        \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\ := signed(SmartResize((\Boolean Quire::op_Equality(Quire,Quire).0.num\), 32)) < to_signed(8, 32);
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	if (left.Segments [num] != right.Segments [num]) {
-                            -- 		return false;
-                            -- 	}
-                            -- 	num = (ushort)((int)(num) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (left.Segments [num] != right.Segments [num]) {
-                            -- 	return false;
-                            -- }
-                            -- 
-                            \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\ := \Boolean Quire::op_Equality(Quire,Quire).0.left\.\Segments\(to_integer(\Boolean Quire::op_Equality(Quire,Quire).0.num\)) /= \Boolean Quire::op_Equality(Quire,Quire).0.right\.\Segments\(to_integer(\Boolean Quire::op_Equality(Quire,Quire).0.num\));
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Boolean Quire::op_Equality(Quire,Quire).0._State_6\ and ends in state \Boolean Quire::op_Equality(Quire,Quire).0._State_6\.
-                            --     * Execution after either branch will continue in the following state: \Boolean Quire::op_Equality(Quire,Quire).0._State_5\.
-
-                            if (\Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.1\) then 
-                                \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_6\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_5\;
-                            end if;
-                        else 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.557
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_4\ => 
-                        -- State after the while loop which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- return true;
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.return\ <= true;
-                        \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_1\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_5\ => 
-                        -- State after the if-else which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (ushort)((int)(num) + 1);
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\ := SmartResize(unsigned(signed(SmartResize((\Boolean Quire::op_Equality(Quire,Quire).0.num\), 32)) + to_signed(1, 32)), 16);
-                        \Boolean Quire::op_Equality(Quire,Quire).0.num\ := (\Boolean Quire::op_Equality(Quire,Quire).0.binaryOperationResult.2\);
-                        -- Returning to the repeated state of the while loop which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_2\ if the loop wasn't exited with a state change.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._State\ = \Boolean Quire::op_Equality(Quire,Quire).0._State_5\) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3263
-                    when \Boolean Quire::op_Equality(Quire,Quire).0._State_6\ => 
-                        -- True branch of the if-else started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	return false;
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- return false;
-                        -- 
-                        \Boolean Quire::op_Equality(Quire,Quire).0.return\ <= false;
-                        \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_1\;
-                        -- Going to the state after the if-else which was started in state \Boolean Quire::op_Equality(Quire,Quire).0._State_3\.
-                        if (\Boolean Quire::op_Equality(Quire,Quire).0._State\ = \Boolean Quire::op_Equality(Quire,Quire).0._State_6\) then 
-                            \Boolean Quire::op_Equality(Quire,Quire).0._State\ := \Boolean Quire::op_Equality(Quire,Quire).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 state machine end
-
-
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 state machine start
-    \Quire Quire::op_LeftShift(Quire,Int32).0._StateMachine\: process (\Clock\) 
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0._State\: \Quire Quire::op_LeftShift(Quire,Int32).0._States\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.left\: \Lombiq.Arithmetics.Quire\;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.right\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.array\: \unsigned64_Array\(0 to 7) := (others => to_unsigned(0, 64));
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.num\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.flag\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.num2\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\: boolean := false;
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Quire Quire::op_LeftShift(Quire,Int32).0.object27\: \Lombiq.Arithmetics.Quire\;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\ <= false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= (others => to_unsigned(0, 64));
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.right\ := to_signed(0, 32);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := (others => to_unsigned(0, 64));
-                \Quire Quire::op_LeftShift(Quire,Int32).0.num\ := to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.flag\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.num2\ := to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\ := to_unsigned(0, 64);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\ := false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\ := to_unsigned(0, 64);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\ := to_unsigned(0, 64);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\ := to_unsigned(0, 16);
-                \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\ := to_unsigned(0, 16);
-            else 
-                case \Quire Quire::op_LeftShift(Quire,Int32).0._State\ is 
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\ => 
-                        -- Start state
-                        -- Waiting for the start signal.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._Started\ = true) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_1\ => 
-                        -- Final state
-                        -- Signaling finished until Started is pulled back to false, then returning to the start state.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._Started\ = true) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\ <= true;
-                        else 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\ <= false;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_0\;
-                        end if;
-                        -- Writing back out-flowing parameters so any changes made in this state machine will be reflected in the invoking one too.
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.Out\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.left\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\ => 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.left\ := \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.In\;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.right\ := \Quire Quire::op_LeftShift(Quire,Int32).0.right.parameter.In\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- right = 511;
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.right\ := to_signed(511, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong[] array;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- array = new ulong[8];
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := (others => to_unsigned(0, 64));
-                        -- The following section was transformed from the .NET statement below:
-                        -- Array.Copy (left.Segments, array, 8);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := \Quire Quire::op_LeftShift(Quire,Int32).0.left\.\Segments\(0 to 7);
-                        -- The following section was transformed from the .NET statement below:
-                        -- ushort num;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = 0;
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.num\ := SmartResize(unsigned(to_signed(0, 32)), 16);
-                        -- The following section was transformed from the .NET statement below:
-                        -- while ((int)(num) < (int)(right)) {
-                        -- 	bool flag;
-                        -- 	flag = false;
-                        -- 	ushort num2;
-                        -- 	num2 = 0;
-                        -- 	while ((int)(num2) < 8) {
-                        -- 		bool flag2;
-                        -- 		flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                        -- 		array [num2] = array [num2] << 1;
-                        -- 		if (flag) {
-                        -- 			array [num2] = (ulong)(array [num2] | 1uL);
-                        -- 		}
-                        -- 		flag = flag2;
-                        -- 		num2 = (ushort)((int)(num2) + 1);
-                        -- 	}
-                        -- 	num = (ushort)((int)(num) + 1);
-                        -- }
-                        -- 
-                        -- Starting a while loop.
-                        \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\ => 
-                        -- Repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\.
-                        -- The while loop's condition:
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\ := signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num\), 32)) < (\Quire Quire::op_LeftShift(Quire,Int32).0.right\);
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.0\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	bool flag;
-                            -- 	flag = false;
-                            -- 	ushort num2;
-                            -- 	num2 = 0;
-                            -- 	while ((int)(num2) < 8) {
-                            -- 		bool flag2;
-                            -- 		flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 		array [num2] = array [num2] << 1;
-                            -- 		if (flag) {
-                            -- 			array [num2] = (ulong)(array [num2] | 1uL);
-                            -- 		}
-                            -- 		flag = flag2;
-                            -- 		num2 = (ushort)((int)(num2) + 1);
-                            -- 	}
-                            -- 	num = (ushort)((int)(num) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bool flag;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- flag = false;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.flag\ := false;
-                            -- The following section was transformed from the .NET statement below:
-                            -- ushort num2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- num2 = 0;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.num2\ := SmartResize(unsigned(to_signed(0, 32)), 16);
-                            -- The following section was transformed from the .NET statement below:
-                            -- while ((int)(num2) < 8) {
-                            -- 	bool flag2;
-                            -- 	flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 	array [num2] = array [num2] << 1;
-                            -- 	if (flag) {
-                            -- 		array [num2] = (ulong)(array [num2] | 1uL);
-                            -- 	}
-                            -- 	flag = flag2;
-                            -- 	num2 = (ushort)((int)(num2) + 1);
-                            -- }
-                            -- 
-                            -- Starting a while loop.
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\;
-                        else 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_4\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.2753
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_4\ => 
-                        -- State after the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- Quire object27;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- object27 = new Quire (array, 0);
-                        -- 
-                        -- Initializing record fields to their defaults.
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\IsNull\ := false;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\Size\ := to_unsigned(0, 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\SegmentCount\ := to_unsigned(0, 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.object27\.\Segments\ := (others => to_unsigned(0, 64));
-                        -- Invoking the target's constructor.
-                        -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.object27\;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.array\;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\ <= SmartResize(unsigned(to_signed(0, 32)), 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= true;
-                        \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_9\;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\ => 
-                        -- Repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\.
-                        -- The while loop's condition:
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\ := signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num2\), 32)) < to_signed(8, 32);
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.1\) then 
-                            -- The following section was transformed from the .NET statement below:
-                            -- {
-                            -- 	bool flag2;
-                            -- 	flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 	array [num2] = array [num2] << 1;
-                            -- 	if (flag) {
-                            -- 		array [num2] = (ulong)(array [num2] | 1uL);
-                            -- 	}
-                            -- 	flag = flag2;
-                            -- 	num2 = (ushort)((int)(num2) + 1);
-                            -- }
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- bool flag2;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- flag2 = (array [num2] & 0x8000000000000000uL) == 9223372036854775808uL;
-                            -- 
-                            -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\ := \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) and "1000000000000000000000000000000000000000000000000000000000000000";
-                            -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\ := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.2\) = "1000000000000000000000000000000000000000000000000000000000000000";
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\ := \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.3\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- array [num2] = array [num2] << 1;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\ := SmartResize(shift_left(\Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)), to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) := \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.4\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- if (flag) {
-                            -- 	array [num2] = (ulong)(array [num2] | 1uL);
-                            -- }
-                            -- 
-
-                            -- This if-else was transformed from a .NET if-else. It spans across multiple states:
-                            --     * The true branch starts in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\ and ends in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\.
-                            --     * Execution after either branch will continue in the following state: \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\.
-
-                            if (\Quire Quire::op_LeftShift(Quire,Int32).0.flag\) then 
-                                \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\;
-                            else 
-                                -- There was no false branch, so going directly to the state after the if-else.
-                                \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\;
-                            end if;
-                        else 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.8351
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\ => 
-                        -- State after the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- num = (ushort)((int)(num) + 1);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\ := SmartResize(unsigned(signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num\), 32)) + to_signed(1, 32)), 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.num\ := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.7\);
-                        -- Returning to the repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_2\ if the loop wasn't exited with a state change.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._State\ = \Quire Quire::op_LeftShift(Quire,Int32).0._State_6\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3263
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\ => 
-                        -- State after the if-else which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- flag = flag2;
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.flag\ := \Quire Quire::op_LeftShift(Quire,Int32).0.flag2\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2 = (ushort)((int)(num2) + 1);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\ := SmartResize(unsigned(signed(SmartResize((\Quire Quire::op_LeftShift(Quire,Int32).0.num2\), 32)) + to_signed(1, 32)), 16);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.num2\ := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.6\);
-                        -- Returning to the repeated state of the while loop which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_3\ if the loop wasn't exited with a state change.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._State\ = \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.3263
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\ => 
-                        -- True branch of the if-else started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\.
-                        -- The following section was transformed from the .NET statement below:
-                        -- {
-                        -- 	array [num2] = (ulong)(array [num2] | 1uL);
-                        -- }
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- array [num2] = (ulong)(array [num2] | 1uL);
-                        -- 
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\ := \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) or to_unsigned(1, 64);
-                        \Quire Quire::op_LeftShift(Quire,Int32).0.array\(to_integer(\Quire Quire::op_LeftShift(Quire,Int32).0.num2\)) := (\Quire Quire::op_LeftShift(Quire,Int32).0.binaryOperationResult.5\);
-                        -- Going to the state after the if-else which was started in state \Quire Quire::op_LeftShift(Quire,Int32).0._State_5\.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0._State\ = \Quire Quire::op_LeftShift(Quire,Int32).0._State_8\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_7\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0.1734
-                    when \Quire Quire::op_LeftShift(Quire,Int32).0._State_9\ => 
-                        -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16)
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ <= false;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.object27\ := \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.array\ := \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\;
-                            -- The following section was transformed from the .NET statement below:
-                            -- return object27;
-                            -- 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.return\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.object27\;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0._State\ := \Quire Quire::op_LeftShift(Quire,Int32).0._State_1\;
-                        end if;
-                        -- Clock cycles needed to complete this state (approximation): 0
-                end case;
-            end if;
-        end if;
-    end process;
-    -- Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0 state machine end
 
 
     -- System.Void Hast::ExternalInvocationProxy() start
@@ -13583,40 +11797,6 @@ begin
     -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Posit32::.ctor(Lombiq.Arithmetics.Quire) end
 
 
-    -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16) start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Quire::.ctor(UInt32,UInt16).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Started.0\;
-    \Quire::.ctor(UInt32,UInt16).0.this.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.Out.0\;
-    \Quire::.ctor(UInt32,UInt16).0.firstSegment.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).firstSegment.parameter.Out.0\;
-    \Quire::.ctor(UInt32,UInt16).0.size.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).size.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16)._Finished.0\ <= \Quire::.ctor(UInt32,UInt16).0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire::.ctor(UInt32,UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt32,UInt16).0.this.parameter.Out\;
-    -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt32,System.UInt16) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32) start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Quire Quire::op_LeftShift(Quire,Int32).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Started.0\;
-    \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.Out.0\;
-    \Quire Quire::op_LeftShift(Quire,Int32).0.right.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).right.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32)._Finished.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).return.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.return\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_LeftShift(Quire,Int32).left.parameter.In.0\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.left.parameter.Out\;
-    -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32) end
-
-
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire) start
-    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
-    \Boolean Quire::op_Equality(Quire,Quire).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Started.0\;
-    \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.Out.0\;
-    \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.In\ <= \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.Out.0\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire)._Finished.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0._Finished\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).return.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0.return\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).left.parameter.In.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0.left.parameter.Out\;
-    \Posit32::FusedSum(Posit32[],Quire).0.Boolean Quire::op_Equality(Quire,Quire).right.parameter.In.0\ <= \Boolean Quire::op_Equality(Quire,Quire).0.right.parameter.Out\;
-    -- System.Void Hast::InternalInvocationProxy().System.Boolean Lombiq.Arithmetics.Quire::op_Equality(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire) end
-
-
     -- System.Void Hast::InternalInvocationProxy().Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire) start
     -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Posit32::FusedSum(Lombiq.Arithmetics.Posit32[],Lombiq.Arithmetics.Quire).0 (#0):
     \Quire Quire::op_Addition(Quire,Quire).0._Started\ <= \Posit32::FusedSum(Posit32[],Quire).0.Quire Quire::op_Addition(Quire,Quire)._Started.0\;
@@ -13640,89 +11820,14 @@ begin
 
 
     -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16) start
-    \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16)\: process (\Clock\) 
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\: integer range 0 to 0 := 0;
-        Variable \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\: \Hast::InternalInvocationProxy()._RunningStates\ := WaitingForStarted;
-    begin 
-        if (rising_edge(\Clock\)) then 
-            if (\Reset\ = '1') then 
-                -- Synchronous reset
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningState.0\ := WaitingForStarted;
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\ := 0;
-                \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := WaitingForStarted;
-                \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-            else 
-
-                -- Invocation handler #0 out of 1 corresponding to Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0
-                case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\) then 
-                            \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningIndex.0\ := 0;
-                            \Quire::.ctor(UInt64[],UInt16).0._Started\ <= true;
-                            \Quire::.ctor(UInt64[],UInt16).0.this.parameter.In\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.In\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.size.parameter.In\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Quire::.ctor(UInt64[],UInt16).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningState.0\ := AfterFinished;
-                                    \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= true;
-                                    \Quire::.ctor(UInt64[],UInt16).0._Started\ <= false;
-                                    \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.this.parameter.Out\;
-                                    \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.Out\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_Addition(Quire,Quire).0.runningState.0\ := WaitingForStarted;
-                            \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-
-                -- Invocation handler #0 out of 1 corresponding to Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_LeftShift(Lombiq.Arithmetics.Quire,System.Int32).0
-                case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ is 
-                    when WaitingForStarted => 
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\) then 
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := WaitingForFinished;
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\ := 0;
-                            \Quire::.ctor(UInt64[],UInt16).0._Started\ <= true;
-                            \Quire::.ctor(UInt64[],UInt16).0.this.parameter.In\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.In\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\;
-                            \Quire::.ctor(UInt64[],UInt16).0.size.parameter.In\ <= \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\;
-                        end if;
-                    when WaitingForFinished => 
-                        case \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningIndex.0\ is 
-                            when 0 => 
-                                if (\Quire::.ctor(UInt64[],UInt16).0._Finished\) then 
-                                    \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := AfterFinished;
-                                    \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= true;
-                                    \Quire::.ctor(UInt64[],UInt16).0._Started\ <= false;
-                                    \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.this.parameter.Out\;
-                                    \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.Out\;
-                                end if;
-                        end case;
-                    when AfterFinished => 
-                        -- Invoking components need to pull down the Started signal to false.
-                        if (\Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Started.0\ = false) then 
-                            \Hast::InternalInvocationProxy().Quire::.ctor(UInt64[],UInt16).Quire Quire::op_LeftShift(Quire,Int32).0.runningState.0\ := WaitingForStarted;
-                            \Quire Quire::op_LeftShift(Quire,Int32).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= false;
-                        end if;
-                end case;
-
-            end if;
-        end if;
-    end process;
+    -- Signal connections for Lombiq.Arithmetics.Quire Lombiq.Arithmetics.Quire::op_Addition(Lombiq.Arithmetics.Quire,Lombiq.Arithmetics.Quire).0 (#0):
+    \Quire::.ctor(UInt64[],UInt16).0._Started\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Started.0\;
+    \Quire::.ctor(UInt64[],UInt16).0.this.parameter.In\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.Out.0\;
+    \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.In\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.Out.0\;
+    \Quire::.ctor(UInt64[],UInt16).0.size.parameter.In\ <= \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).size.parameter.Out.0\;
+    \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16)._Finished.0\ <= \Quire::.ctor(UInt64[],UInt16).0._Finished\;
+    \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).this.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.this.parameter.Out\;
+    \Quire Quire::op_Addition(Quire,Quire).0.Quire::.ctor(UInt64[],UInt16).segments.parameter.In.0\ <= \Quire::.ctor(UInt64[],UInt16).0.segments.parameter.Out\;
     -- System.Void Hast::InternalInvocationProxy().System.Void Lombiq.Arithmetics.Quire::.ctor(System.UInt64[],System.UInt16) end
 
 

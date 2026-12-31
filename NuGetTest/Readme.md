@@ -6,7 +6,8 @@ This solution serves as a testbed for the Hastlayer NuGet packages. It's also a 
 The source-only `PositAdditionCalculator`, `PositComparisonCalculator`, `PositDecimalParsingCalculator`,
 `PositDivisionCalculator`, `PositExp2Calculator`, `PositFmmCalculator`, `PositIeeeConversionCalculator`,
 `PositIntegerConversionCalculator`, `PositMultiplicationCalculator`, `PositPrecisionConversionCalculator`,
-`PositQuireArithmeticCalculator`, `PositQuireConversionCalculator`, `PositRSqrtCalculator`, `PositSqrtCalculator`,
+`PositQuireArithmeticCalculator`, `PositQuireConversionCalculator`, `PositQuireProductCalculator`,
+`PositRSqrtCalculator`, `PositSqrtCalculator`,
 `PositUnaryCalculator`, and `PositWideIntegerConversionCalculator` samples
 are excluded here because the pinned `Lombiq.Arithmetics` package does not yet contain their E2 APIs. They remain
 included in the main solution.

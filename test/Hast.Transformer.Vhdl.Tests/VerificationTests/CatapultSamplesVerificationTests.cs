@@ -93,6 +93,14 @@ public class CatapultSamplesVerificationTests : SamplesVerificationTestsBase
         (await CreateVhdlForPositQuireConversionSampleAsync(size))
             .ShouldMatchApprovedWithVhdlConfiguration(size.ToString(CultureInfo.InvariantCulture));
 
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
+    public async Task PositQuireProductSampleMatchesApproved(int size) =>
+        (await CreateVhdlForPositQuireProductSampleAsync(size))
+            .ShouldMatchApprovedWithVhdlConfiguration(size.ToString(CultureInfo.InvariantCulture));
+
     [Fact]
     public async Task PositRSqrtSampleMatchesApproved() =>
         (await CreateVhdlForPositRSqrtSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();

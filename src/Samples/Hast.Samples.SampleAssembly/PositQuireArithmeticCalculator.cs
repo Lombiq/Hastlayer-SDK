@@ -53,7 +53,7 @@ public class PositQuireArithmeticCalculator
         return a;
     }
 
-    private static Quire ReadQuire(SimpleMemory memory, ushort size, int start)
+    internal static Quire ReadQuire(SimpleMemory memory, ushort size, int start)
     {
         var quire = new Quire(size);
         for (var i = 0; i < quire.SegmentCount; i++)

@@ -278,6 +278,30 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
                 }
             }));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireProductSampleAsync(int size) =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositQuireProductCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                configuration.TransformerConfiguration().EnableMethodInlining = false;
+                configuration.TransformerConfiguration().AddLengthForMultipleArrays(
+                    size / 4,
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments",
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments()");
+                configuration.AddHardwareEntryPointMethod<PositQuireProductCalculator>(size switch
+                {
+                    8 => c => c.CalculatePosit8(memory: null),
+                    16 => c => c.CalculatePosit16(memory: null),
+                    32 => c => c.CalculatePosit32E2(memory: null),
+                    _ => throw new System.InvalidOperationException("Unsupported posit precision."),
+                });
+                if (size == 32)
+                {
+                    configuration.AddHardwareEntryPointMethod<PositQuireProductCalculator>(c => c.CalculatePosit32(memory: null));
+                }
+            }));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositRSqrtSampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),
