@@ -4,7 +4,7 @@ This solution serves as a testbed for the Hastlayer NuGet packages. It's also a 
 
 `Hast.Samples.SampleAssembly` uses published packages in this solution rather than the main solution's project references.
 The source-only `PositAdditionCalculator`, `PositComparisonCalculator`, `PositDecimalParsingCalculator`,
-`PositDivisionCalculator`, `PositExp2Calculator`,
+`PositDivisionCalculator`, `PositExp2Calculator`, `PositIeeeConversionCalculator`,
 `PositIntegerConversionCalculator`, `PositMultiplicationCalculator`, `PositPrecisionConversionCalculator`,
 `PositRSqrtCalculator`, `PositSqrtCalculator`, and `PositUnaryCalculator` samples are excluded here because the pinned
 `Lombiq.Arithmetics` package does not yet contain their E2 APIs. They remain included in the main solution.
