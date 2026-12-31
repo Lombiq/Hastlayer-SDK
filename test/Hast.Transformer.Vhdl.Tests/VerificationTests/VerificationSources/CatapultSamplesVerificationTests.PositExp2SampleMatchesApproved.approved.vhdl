@@ -333,58 +333,58 @@ begin
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\: \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._States\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_0\;
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_40\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.return_40\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_31\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.return_31\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional6_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.1\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional7_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.2\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional8_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.3\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional9_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.4\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional10_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.5\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional11_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.6\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional12_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.7\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.8\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.9\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.10\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.11\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.12\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.13\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.14\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.15\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.16\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional29_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.17\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional30_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.18\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional31_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.19\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional32_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.20\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional33_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.21\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional34_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.22\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional35_40\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.23\: boolean := false;
-        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object39_40\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object30_31\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.24\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.25\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.26\: unsigned(7 downto 0) := to_unsigned(0, 8);
@@ -402,54 +402,54 @@ begin
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_0\;
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.dataIn.0\ := (others => '0');
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ := to_signed(0, 32);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ := to_signed(0, 32);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.0\ := to_signed(0, 32);
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_40\ := to_unsigned(0, 64);
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_31\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional6_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.1\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional7_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.2\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional8_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.3\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional9_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.4\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional10_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.5\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional11_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.6\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional12_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.7\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.8\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.9\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.10\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.11\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.12\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.13\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.14\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.15\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.16\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional29_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.17\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional30_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.18\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional31_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.19\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional32_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.20\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional33_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.21\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional34_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.22\ := false;
-                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional35_40\ := to_unsigned(0, 64);
+                \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_31\ := to_unsigned(0, 64);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.23\ := false;
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.24\ := to_signed(0, 32);
                 \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.25\ := to_signed(0, 32);
@@ -510,37 +510,37 @@ begin
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit8E2 input_40;
+                            -- Posit8E2 input_31;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- input_40 = input;
+                            -- input_31 = input;
                             -- 
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_40\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input\;
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_31\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit8E2 return_40;
-                            -- 
-                            -- The following section was transformed from the .NET statement below:
-                            -- int num_40;
+                            -- Posit8E2 return_31;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num_40 = (int)((int)(input_40.PositBits) >> 3);
-                            -- 
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.0\ := shift_right(signed(SmartResize((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_40\.\PositBits\), 32)), to_integer(unsigned(SmartResize(to_signed(3, 32), 5) and "11111")));
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.0\);
-                            -- The following section was transformed from the .NET statement below:
-                            -- ulong num2_40;
+                            -- int num_31;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- ulong conditional13_40;
+                            -- num_31 = (int)((int)(input_31.PositBits) >> 3);
+                            -- 
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.0\ := shift_right(signed(SmartResize((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_31\.\PositBits\), 32)), to_integer(unsigned(SmartResize(to_signed(3, 32), 5) and "11111")));
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.0\);
+                            -- The following section was transformed from the .NET statement below:
+                            -- ulong num2_31;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if ((num_40 >= 7)) {
-                            -- 	conditional13_40 = 5136151163368129603uL;
+                            -- ulong conditional6_31;
+                            -- 
+                            -- The following section was transformed from the .NET statement below:
+                            -- if ((num_31 >= 7)) {
+                            -- 	conditional6_31 = 5136151163368129603uL;
                             -- } else {
-                            -- 	conditional13_40 = 4846791575839326786uL;
+                            -- 	conditional6_31 = 4846791575839326786uL;
                             -- }
                             -- 
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.1\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ >= to_signed(7, 32);
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.1\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ >= to_signed(7, 32);
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                             --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_6\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_6\.
@@ -557,16 +557,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional14_40;
+                        -- ulong conditional7_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 6)) {
-                        -- 	conditional14_40 = 4702111234474983745uL;
+                        -- if ((num_31 < 6)) {
+                        -- 	conditional7_31 = 4702111234474983745uL;
                         -- } else {
-                        -- 	conditional14_40 = (conditional13_40);
+                        -- 	conditional7_31 = (conditional6_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.2\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(6, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.2\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(6, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_9\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_9\.
@@ -583,14 +583,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_40 = 5136151163368129603uL;
+                        -- 	conditional6_31 = 5136151163368129603uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_40 = 5136151163368129603uL;
+                        -- conditional6_31 = 5136151163368129603uL;
                         -- 
                         -- Since the integer literal 5136151163368129603 was out of the VHDL integer range it was substituted with a binary literal (100011101000111010001100100010101000101010001000100010001000011).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_40\ := "0100011101000111010001100100010101000101010001000100010001000011";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional6_31\ := "0100011101000111010001100100010101000101010001000100010001000011";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_4\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_6\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\;
@@ -600,14 +600,14 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_40 = 4846791575839326786uL;
+                        -- 	conditional6_31 = 4846791575839326786uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_40 = 4846791575839326786uL;
+                        -- conditional6_31 = 4846791575839326786uL;
                         -- 
                         -- Since the integer literal 4846791575839326786 was out of the VHDL integer range it was substituted with a binary literal (100001101000011010000110100001001000010010000100100001001000010).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_40\ := "0100001101000011010000110100001001000010010000100100001001000010";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional6_31\ := "0100001101000011010000110100001001000010010000100100001001000010";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_4\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_7\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\;
@@ -616,16 +616,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional15_40;
+                        -- ulong conditional8_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 5)) {
-                        -- 	conditional15_40 = 4702111234458140736uL;
+                        -- if ((num_31 < 5)) {
+                        -- 	conditional8_31 = 4702111234458140736uL;
                         -- } else {
-                        -- 	conditional15_40 = (conditional14_40);
+                        -- 	conditional8_31 = (conditional7_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.3\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(5, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.3\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(5, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_12\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_12\.
@@ -642,14 +642,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14_40 = 4702111234474983745uL;
+                        -- 	conditional7_31 = 4702111234474983745uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_40 = 4702111234474983745uL;
+                        -- conditional7_31 = 4702111234474983745uL;
                         -- 
                         -- Since the integer literal 4702111234474983745 was out of the VHDL integer range it was substituted with a binary literal (100000101000001010000010100000101000001010000010100000101000001).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_40\ := "0100000101000001010000010100000101000001010000010100000101000001";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional7_31\ := "0100000101000001010000010100000101000001010000010100000101000001";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_9\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\;
@@ -659,13 +659,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14_40 = (conditional13_40);
+                        -- 	conditional7_31 = (conditional6_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_40 = (conditional13_40);
+                        -- conditional7_31 = (conditional6_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional7_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional6_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_5\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_10\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\;
@@ -674,16 +674,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional16_40;
+                        -- ulong conditional9_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 4)) {
-                        -- 	conditional16_40 = 4629771061636907072uL;
+                        -- if ((num_31 < 4)) {
+                        -- 	conditional9_31 = 4629771061636907072uL;
                         -- } else {
-                        -- 	conditional16_40 = (conditional15_40);
+                        -- 	conditional9_31 = (conditional8_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.4\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(4, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.4\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(4, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_15\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_15\.
@@ -700,14 +700,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15_40 = 4702111234458140736uL;
+                        -- 	conditional8_31 = 4702111234458140736uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15_40 = 4702111234458140736uL;
+                        -- conditional8_31 = 4702111234458140736uL;
                         -- 
                         -- Since the integer literal 4702111234458140736 was out of the VHDL integer range it was substituted with a binary literal (100000101000001010000010100000101000000010000000100000001000000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_40\ := "0100000101000001010000010100000101000000010000000100000001000000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional8_31\ := "0100000101000001010000010100000101000000010000000100000001000000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_12\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\;
@@ -717,13 +717,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15_40 = (conditional14_40);
+                        -- 	conditional8_31 = (conditional7_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15_40 = (conditional14_40);
+                        -- conditional8_31 = (conditional7_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional8_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional7_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_8\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_13\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\;
@@ -732,16 +732,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional17_40;
+                        -- ulong conditional10_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 >= 13)) {
-                        -- 	conditional17_40 = 9187201950435737471uL;
+                        -- if ((num_31 >= 13)) {
+                        -- 	conditional10_31 = 9187201950435737471uL;
                         -- } else {
-                        -- 	conditional17_40 = 9187201950435737212uL;
+                        -- 	conditional10_31 = 9187201950435737212uL;
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.5\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ >= to_signed(13, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.5\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ >= to_signed(13, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_18\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_18\.
@@ -758,14 +758,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16_40 = 4629771061636907072uL;
+                        -- 	conditional9_31 = 4629771061636907072uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16_40 = 4629771061636907072uL;
+                        -- conditional9_31 = 4629771061636907072uL;
                         -- 
                         -- Since the integer literal 4629771061636907072 was out of the VHDL integer range it was substituted with a binary literal (100000001000000010000000100000001000000010000000100000001000000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_40\ := "0100000001000000010000000100000001000000010000000100000001000000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional9_31\ := "0100000001000000010000000100000001000000010000000100000001000000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_15\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\;
@@ -775,13 +775,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16_40 = (conditional15_40);
+                        -- 	conditional9_31 = (conditional8_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16_40 = (conditional15_40);
+                        -- conditional9_31 = (conditional8_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional9_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional8_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_11\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_16\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\;
@@ -790,16 +790,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional18_40;
+                        -- ulong conditional11_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 12)) {
-                        -- 	conditional18_40 = 8897557572114215536uL;
+                        -- if ((num_31 < 12)) {
+                        -- 	conditional11_31 = 8897557572114215536uL;
                         -- } else {
-                        -- 	conditional18_40 = (conditional17_40);
+                        -- 	conditional11_31 = (conditional10_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.6\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(12, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.6\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(12, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_21\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_21\.
@@ -816,14 +816,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional17_40 = 9187201950435737471uL;
+                        -- 	conditional10_31 = 9187201950435737471uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17_40 = 9187201950435737471uL;
+                        -- conditional10_31 = 9187201950435737471uL;
                         -- 
                         -- Since the integer literal 9187201950435737471 was out of the VHDL integer range it was substituted with a binary literal (111111101111111011111110111111101111111011111110111111101111111).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_40\ := "0111111101111111011111110111111101111111011111110111111101111111";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional10_31\ := "0111111101111111011111110111111101111111011111110111111101111111";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_18\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\;
@@ -833,14 +833,14 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional17_40 = 9187201950435737212uL;
+                        -- 	conditional10_31 = 9187201950435737212uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17_40 = 9187201950435737212uL;
+                        -- conditional10_31 = 9187201950435737212uL;
                         -- 
                         -- Since the integer literal 9187201950435737212 was out of the VHDL integer range it was substituted with a binary literal (111111101111111011111110111111101111111011111110111111001111100).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_40\ := "0111111101111111011111110111111101111111011111110111111001111100";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional10_31\ := "0111111101111111011111110111111101111111011111110111111001111100";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_14\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_19\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\;
@@ -849,16 +849,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional19_40;
+                        -- ulong conditional12_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 11)) {
-                        -- 	conditional19_40 = 7956851638283821664uL;
+                        -- if ((num_31 < 11)) {
+                        -- 	conditional12_31 = 7956851638283821664uL;
                         -- } else {
-                        -- 	conditional19_40 = (conditional18_40);
+                        -- 	conditional12_31 = (conditional11_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.7\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(11, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.7\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(11, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_24\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_24\.
@@ -875,14 +875,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional18_40 = 8897557572114215536uL;
+                        -- 	conditional11_31 = 8897557572114215536uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18_40 = 8897557572114215536uL;
+                        -- conditional11_31 = 8897557572114215536uL;
                         -- 
                         -- Since the integer literal 8897557572114215536 was out of the VHDL integer range it was substituted with a binary literal (111101101111010011110010111100001110110011101000111001001110000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_40\ := "0111101101111010011110010111100001110110011101000111001001110000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional11_31\ := "0111101101111010011110010111100001110110011101000111001001110000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_21\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\;
@@ -892,13 +892,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional18_40 = (conditional17_40);
+                        -- 	conditional11_31 = (conditional10_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18_40 = (conditional17_40);
+                        -- conditional11_31 = (conditional10_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional11_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional10_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_17\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_22\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\;
@@ -907,16 +907,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional20_40;
+                        -- ulong conditional13_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 10)) {
-                        -- 	conditional20_40 = 6727069803843113552uL;
+                        -- if ((num_31 < 10)) {
+                        -- 	conditional13_31 = 6727069803843113552uL;
                         -- } else {
-                        -- 	conditional20_40 = (conditional19_40);
+                        -- 	conditional13_31 = (conditional12_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.8\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(10, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.8\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(10, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_27\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_27\.
@@ -933,14 +933,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional19_40 = 7956851638283821664uL;
+                        -- 	conditional12_31 = 7956851638283821664uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19_40 = 7956851638283821664uL;
+                        -- conditional12_31 = 7956851638283821664uL;
                         -- 
                         -- Since the integer literal 7956851638283821664 was out of the VHDL integer range it was substituted with a binary literal (110111001101100011010100110100001100110011001000110001001100000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_40\ := "0110111001101100011010100110100001100110011001000110001001100000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional12_31\ := "0110111001101100011010100110100001100110011001000110001001100000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_24\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\;
@@ -950,13 +950,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional19_40 = (conditional18_40);
+                        -- 	conditional12_31 = (conditional11_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19_40 = (conditional18_40);
+                        -- conditional12_31 = (conditional11_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional12_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional11_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_20\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_25\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\;
@@ -965,16 +965,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional21_40;
+                        -- ulong conditional14_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 9)) {
-                        -- 	conditional21_40 = 5714307388455668040uL;
+                        -- if ((num_31 < 9)) {
+                        -- 	conditional14_31 = 5714307388455668040uL;
                         -- } else {
-                        -- 	conditional21_40 = (conditional20_40);
+                        -- 	conditional14_31 = (conditional13_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.9\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(9, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.9\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(9, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_30\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_30\.
@@ -991,14 +991,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20_40 = 6727069803843113552uL;
+                        -- 	conditional13_31 = 6727069803843113552uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20_40 = 6727069803843113552uL;
+                        -- conditional13_31 = 6727069803843113552uL;
                         -- 
                         -- Since the integer literal 6727069803843113552 was out of the VHDL integer range it was substituted with a binary literal (101110101011011010110100101100001010101010100110101001001010000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_40\ := "0101110101011011010110100101100001010101010100110101001001010000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_31\ := "0101110101011011010110100101100001010101010100110101001001010000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_27\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\;
@@ -1008,13 +1008,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20_40 = (conditional19_40);
+                        -- 	conditional13_31 = (conditional12_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20_40 = (conditional19_40);
+                        -- conditional13_31 = (conditional12_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional12_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_23\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_28\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\;
@@ -1023,16 +1023,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional22_40;
+                        -- ulong conditional15_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 >= 23)) {
-                        -- 	conditional22_40 = 3978143240341827888uL;
+                        -- if ((num_31 >= 23)) {
+                        -- 	conditional15_31 = 3978143240341827888uL;
                         -- } else {
-                        -- 	conditional22_40 = 3254741507615433248uL;
+                        -- 	conditional15_31 = 3254741507615433248uL;
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.10\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ >= to_signed(23, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.10\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ >= to_signed(23, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_33\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_33\.
@@ -1049,14 +1049,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21_40 = 5714307388455668040uL;
+                        -- 	conditional14_31 = 5714307388455668040uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21_40 = 5714307388455668040uL;
+                        -- conditional14_31 = 5714307388455668040uL;
                         -- 
                         -- Since the integer literal 5714307388455668040 was out of the VHDL integer range it was substituted with a binary literal (100111101001101010011000100101101001010010010100100100101001000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_40\ := "0100111101001101010011000100101101001010010010100100100101001000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_31\ := "0100111101001101010011000100101101001010010010100100100101001000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_30\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\;
@@ -1066,13 +1066,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21_40 = (conditional20_40);
+                        -- 	conditional14_31 = (conditional13_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21_40 = (conditional20_40);
+                        -- conditional14_31 = (conditional13_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional13_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_26\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_31\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\;
@@ -1081,16 +1081,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional23_40;
+                        -- ulong conditional16_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 22)) {
-                        -- 	conditional23_40 = 2169637811237687824uL;
+                        -- if ((num_31 < 22)) {
+                        -- 	conditional16_31 = 2169637811237687824uL;
                         -- } else {
-                        -- 	conditional23_40 = (conditional22_40);
+                        -- 	conditional16_31 = (conditional15_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.11\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(22, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.11\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(22, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_36\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_36\.
@@ -1107,14 +1107,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22_40 = 3978143240341827888uL;
+                        -- 	conditional15_31 = 3978143240341827888uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22_40 = 3978143240341827888uL;
+                        -- conditional15_31 = 3978143240341827888uL;
                         -- 
                         -- Since the integer literal 3978143240341827888 was out of the VHDL integer range it was substituted with a binary literal (11011100110101001101000011001100110010001100100011000100110000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_40\ := "0011011100110101001101000011001100110010001100100011000100110000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_31\ := "0011011100110101001101000011001100110010001100100011000100110000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_33\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\;
@@ -1124,14 +1124,14 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22_40 = 3254741507615433248uL;
+                        -- 	conditional15_31 = 3254741507615433248uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22_40 = 3254741507615433248uL;
+                        -- conditional15_31 = 3254741507615433248uL;
                         -- 
                         -- Since the integer literal 3254741507615433248 was out of the VHDL integer range it was substituted with a binary literal (10110100101011001010100010100000100101001000110010001000100000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_40\ := "0010110100101011001010100010100000100101001000110010001000100000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_31\ := "0010110100101011001010100010100000100101001000110010001000100000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_29\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_34\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\;
@@ -1140,16 +1140,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional24_40;
+                        -- ulong conditional17_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 21)) {
-                        -- 	conditional24_40 = 1012195045845370116uL;
+                        -- if ((num_31 < 21)) {
+                        -- 	conditional17_31 = 1012195045845370116uL;
                         -- } else {
-                        -- 	conditional24_40 = (conditional23_40);
+                        -- 	conditional17_31 = (conditional16_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.12\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(21, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.12\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(21, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_39\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_39\.
@@ -1166,14 +1166,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional23_40 = 2169637811237687824uL;
+                        -- 	conditional16_31 = 2169637811237687824uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23_40 = 2169637811237687824uL;
+                        -- conditional16_31 = 2169637811237687824uL;
                         -- 
                         -- Since the integer literal 2169637811237687824 was out of the VHDL integer range it was substituted with a binary literal (1111000011100000110100001100000010110000101000001001000010000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_40\ := "0001111000011100000110100001100000010110000101000001001000010000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_31\ := "0001111000011100000110100001100000010110000101000001001000010000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_36\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\;
@@ -1183,13 +1183,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional23_40 = (conditional22_40);
+                        -- 	conditional16_31 = (conditional15_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23_40 = (conditional22_40);
+                        -- conditional16_31 = (conditional15_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional15_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_32\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_37\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\;
@@ -1198,16 +1198,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional25_40;
+                        -- ulong conditional18_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 20)) {
-                        -- 	conditional25_40 = 144397766876004609uL;
+                        -- if ((num_31 < 20)) {
+                        -- 	conditional18_31 = 144397766876004609uL;
                         -- } else {
-                        -- 	conditional25_40 = (conditional24_40);
+                        -- 	conditional18_31 = (conditional17_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.13\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(20, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.13\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(20, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_42\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_42\.
@@ -1224,14 +1224,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional24_40 = 1012195045845370116uL;
+                        -- 	conditional17_31 = 1012195045845370116uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional24_40 = 1012195045845370116uL;
+                        -- conditional17_31 = 1012195045845370116uL;
                         -- 
                         -- Since the integer literal 1012195045845370116 was out of the VHDL integer range it was substituted with a binary literal (111000001100000010100000100000000111000001100000010100000100).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_40\ := "0000111000001100000010100000100000000111000001100000010100000100";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_31\ := "0000111000001100000010100000100000000111000001100000010100000100";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_39\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\;
@@ -1241,13 +1241,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional24_40 = (conditional23_40);
+                        -- 	conditional17_31 = (conditional16_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional24_40 = (conditional23_40);
+                        -- conditional17_31 = (conditional16_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_35\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_40\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\;
@@ -1256,16 +1256,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional26_40;
+                        -- ulong conditional19_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 19)) {
-                        -- 	conditional26_40 = 72340172838076673uL;
+                        -- if ((num_31 < 19)) {
+                        -- 	conditional19_31 = 72340172838076673uL;
                         -- } else {
-                        -- 	conditional26_40 = (conditional25_40);
+                        -- 	conditional19_31 = (conditional18_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.14\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(19, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.14\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(19, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_45\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_45\.
@@ -1282,14 +1282,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional25_40 = 144397766876004609uL;
+                        -- 	conditional18_31 = 144397766876004609uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional25_40 = 144397766876004609uL;
+                        -- conditional18_31 = 144397766876004609uL;
                         -- 
                         -- Since the integer literal 144397766876004609 was out of the VHDL integer range it was substituted with a binary literal (1000000001000000010000000100000001000000010000000100000001).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_40\ := "0000001000000001000000010000000100000001000000010000000100000001";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_31\ := "0000001000000001000000010000000100000001000000010000000100000001";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_42\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\;
@@ -1299,13 +1299,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional25_40 = (conditional24_40);
+                        -- 	conditional18_31 = (conditional17_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional25_40 = (conditional24_40);
+                        -- conditional18_31 = (conditional17_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional17_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_38\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_43\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\;
@@ -1314,16 +1314,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional27_40;
+                        -- ulong conditional20_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 17)) {
-                        -- 	conditional27_40 = 72340172838076800uL;
+                        -- if ((num_31 < 17)) {
+                        -- 	conditional20_31 = 72340172838076800uL;
                         -- } else {
-                        -- 	conditional27_40 = (conditional26_40);
+                        -- 	conditional20_31 = (conditional19_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.15\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(17, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.15\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(17, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_48\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_48\.
@@ -1340,14 +1340,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional26_40 = 72340172838076673uL;
+                        -- 	conditional19_31 = 72340172838076673uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional26_40 = 72340172838076673uL;
+                        -- conditional19_31 = 72340172838076673uL;
                         -- 
                         -- Since the integer literal 72340172838076673 was out of the VHDL integer range it was substituted with a binary literal (100000001000000010000000100000001000000010000000100000001).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_40\ := "0000000100000001000000010000000100000001000000010000000100000001";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_31\ := "0000000100000001000000010000000100000001000000010000000100000001";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_45\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\;
@@ -1357,13 +1357,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional26_40 = (conditional25_40);
+                        -- 	conditional19_31 = (conditional18_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional26_40 = (conditional25_40);
+                        -- conditional19_31 = (conditional18_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional18_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_41\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_46\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\;
@@ -1372,16 +1372,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional28_40;
+                        -- ulong conditional21_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 >= 29)) {
-                        -- 	conditional28_40 = 4629771061636907072uL;
+                        -- if ((num_31 >= 29)) {
+                        -- 	conditional21_31 = 4629771061636907072uL;
                         -- } else {
-                        -- 	conditional28_40 = 4629771061636841279uL;
+                        -- 	conditional21_31 = 4629771061636841279uL;
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.16\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ >= to_signed(29, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.16\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ >= to_signed(29, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_51\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_51\.
@@ -1398,14 +1398,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional27_40 = 72340172838076800uL;
+                        -- 	conditional20_31 = 72340172838076800uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional27_40 = 72340172838076800uL;
+                        -- conditional20_31 = 72340172838076800uL;
                         -- 
                         -- Since the integer literal 72340172838076800 was out of the VHDL integer range it was substituted with a binary literal (100000001000000010000000100000001000000010000000110000000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_40\ := "0000000100000001000000010000000100000001000000010000000110000000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_31\ := "0000000100000001000000010000000100000001000000010000000110000000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_48\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\;
@@ -1415,13 +1415,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional27_40 = (conditional26_40);
+                        -- 	conditional20_31 = (conditional19_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional27_40 = (conditional26_40);
+                        -- conditional20_31 = (conditional19_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional19_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_44\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_49\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\;
@@ -1430,16 +1430,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional29_40;
+                        -- ulong conditional22_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 28)) {
-                        -- 	conditional29_40 = 4557430888798830399uL;
+                        -- if ((num_31 < 28)) {
+                        -- 	conditional22_31 = 4557430888798830399uL;
                         -- } else {
-                        -- 	conditional29_40 = (conditional28_40);
+                        -- 	conditional22_31 = (conditional21_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.17\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(28, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.17\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(28, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_54\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_54\.
@@ -1456,14 +1456,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional28_40 = 4629771061636907072uL;
+                        -- 	conditional21_31 = 4629771061636907072uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional28_40 = 4629771061636907072uL;
+                        -- conditional21_31 = 4629771061636907072uL;
                         -- 
                         -- Since the integer literal 4629771061636907072 was out of the VHDL integer range it was substituted with a binary literal (100000001000000010000000100000001000000010000000100000001000000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_40\ := "0100000001000000010000000100000001000000010000000100000001000000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_31\ := "0100000001000000010000000100000001000000010000000100000001000000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_51\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\;
@@ -1473,14 +1473,14 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional28_40 = 4629771061636841279uL;
+                        -- 	conditional21_31 = 4629771061636841279uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional28_40 = 4629771061636841279uL;
+                        -- conditional21_31 = 4629771061636841279uL;
                         -- 
                         -- Since the integer literal 4629771061636841279 was out of the VHDL integer range it was substituted with a binary literal (100000001000000010000000100000001000000001111110011111100111111).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_40\ := "0100000001000000010000000100000001000000001111110011111100111111";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_31\ := "0100000001000000010000000100000001000000001111110011111100111111";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_47\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_52\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\;
@@ -1489,16 +1489,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional30_40;
+                        -- ulong conditional23_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 27)) {
-                        -- 	conditional30_40 = 4557148309998681661uL;
+                        -- if ((num_31 < 27)) {
+                        -- 	conditional23_31 = 4557148309998681661uL;
                         -- } else {
-                        -- 	conditional30_40 = (conditional29_40);
+                        -- 	conditional23_31 = (conditional22_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.18\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(27, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.18\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(27, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_57\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_57\.
@@ -1515,14 +1515,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional29_40 = 4557430888798830399uL;
+                        -- 	conditional22_31 = 4557430888798830399uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional29_40 = 4557430888798830399uL;
+                        -- conditional22_31 = 4557430888798830399uL;
                         -- 
                         -- Since the integer literal 4557430888798830399 was out of the VHDL integer range it was substituted with a binary literal (11111100111111001111110011111100111111001111110011111100111111).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional29_40\ := "0011111100111111001111110011111100111111001111110011111100111111";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_31\ := "0011111100111111001111110011111100111111001111110011111100111111";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_54\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\;
@@ -1532,13 +1532,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional29_40 = (conditional28_40);
+                        -- 	conditional22_31 = (conditional21_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional29_40 = (conditional28_40);
+                        -- conditional22_31 = (conditional21_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional29_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_50\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_55\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\;
@@ -1547,16 +1547,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional31_40;
+                        -- ulong conditional24_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 26)) {
-                        -- 	conditional31_40 = 4412750538810866747uL;
+                        -- if ((num_31 < 26)) {
+                        -- 	conditional24_31 = 4412750538810866747uL;
                         -- } else {
-                        -- 	conditional31_40 = (conditional30_40);
+                        -- 	conditional24_31 = (conditional23_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.19\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(26, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.19\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(26, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_60\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_60\.
@@ -1573,14 +1573,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional30_40 = 4557148309998681661uL;
+                        -- 	conditional23_31 = 4557148309998681661uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional30_40 = 4557148309998681661uL;
+                        -- conditional23_31 = 4557148309998681661uL;
                         -- 
                         -- Since the integer literal 4557148309998681661 was out of the VHDL integer range it was substituted with a binary literal (11111100111110001111100011111000111110001111100011111000111101).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional30_40\ := "0011111100111110001111100011111000111110001111100011111000111101";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_31\ := "0011111100111110001111100011111000111110001111100011111000111101";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_57\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\;
@@ -1590,13 +1590,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional30_40 = (conditional29_40);
+                        -- 	conditional23_31 = (conditional22_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional30_40 = (conditional29_40);
+                        -- conditional23_31 = (conditional22_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional30_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional29_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional22_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_53\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_58\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\;
@@ -1605,16 +1605,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional32_40;
+                        -- ulong conditional25_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 25)) {
-                        -- 	conditional32_40 = 4267787618629531704uL;
+                        -- if ((num_31 < 25)) {
+                        -- 	conditional25_31 = 4267787618629531704uL;
                         -- } else {
-                        -- 	conditional32_40 = (conditional31_40);
+                        -- 	conditional25_31 = (conditional24_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.20\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(25, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.20\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(25, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_63\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_63\.
@@ -1631,14 +1631,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional31_40 = 4412750538810866747uL;
+                        -- 	conditional24_31 = 4412750538810866747uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional31_40 = 4412750538810866747uL;
+                        -- conditional24_31 = 4412750538810866747uL;
                         -- 
                         -- Since the integer literal 4412750538810866747 was out of the VHDL integer range it was substituted with a binary literal (11110100111101001111010011110000111100001111000011110000111011).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional31_40\ := "0011110100111101001111010011110000111100001111000011110000111011";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_31\ := "0011110100111101001111010011110000111100001111000011110000111011";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_60\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\;
@@ -1648,13 +1648,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional31_40 = (conditional30_40);
+                        -- 	conditional24_31 = (conditional23_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional31_40 = (conditional30_40);
+                        -- conditional24_31 = (conditional23_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional31_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional30_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional23_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_56\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_61\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\;
@@ -1663,16 +1663,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional33_40;
+                        -- ulong conditional26_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 24)) {
-                        -- 	conditional33_40 = (conditional27_40);
+                        -- if ((num_31 < 24)) {
+                        -- 	conditional26_31 = (conditional20_31);
                         -- } else {
-                        -- 	conditional33_40 = (conditional32_40);
+                        -- 	conditional26_31 = (conditional25_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.21\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(24, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.21\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(24, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_66\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_66\.
@@ -1689,14 +1689,14 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional32_40 = 4267787618629531704uL;
+                        -- 	conditional25_31 = 4267787618629531704uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional32_40 = 4267787618629531704uL;
+                        -- conditional25_31 = 4267787618629531704uL;
                         -- 
                         -- Since the integer literal 4267787618629531704 was out of the VHDL integer range it was substituted with a binary literal (11101100111010001110100011101000111001001110010011100000111000).
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional32_40\ := "0011101100111010001110100011101000111001001110010011100000111000";
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_31\ := "0011101100111010001110100011101000111001001110010011100000111000";
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_63\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\;
@@ -1706,13 +1706,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional32_40 = (conditional31_40);
+                        -- 	conditional25_31 = (conditional24_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional32_40 = (conditional31_40);
+                        -- conditional25_31 = (conditional24_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional32_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional31_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional24_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_59\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_64\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\;
@@ -1721,16 +1721,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional34_40;
+                        -- ulong conditional27_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 16)) {
-                        -- 	conditional34_40 = (conditional21_40);
+                        -- if ((num_31 < 16)) {
+                        -- 	conditional27_31 = (conditional14_31);
                         -- } else {
-                        -- 	conditional34_40 = (conditional33_40);
+                        -- 	conditional27_31 = (conditional26_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.22\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(16, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.22\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(16, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_69\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_69\.
@@ -1747,13 +1747,13 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional33_40 = (conditional27_40);
+                        -- 	conditional26_31 = (conditional20_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional33_40 = (conditional27_40);
+                        -- conditional26_31 = (conditional20_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional33_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional20_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_66\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\;
@@ -1763,13 +1763,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional33_40 = (conditional32_40);
+                        -- 	conditional26_31 = (conditional25_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional33_40 = (conditional32_40);
+                        -- conditional26_31 = (conditional25_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional33_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional32_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional25_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_62\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_67\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\;
@@ -1778,16 +1778,16 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional35_40;
+                        -- ulong conditional28_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num_40 < 8)) {
-                        -- 	conditional35_40 = (conditional16_40);
+                        -- if ((num_31 < 8)) {
+                        -- 	conditional28_31 = (conditional9_31);
                         -- } else {
-                        -- 	conditional35_40 = (conditional34_40);
+                        -- 	conditional28_31 = (conditional27_31);
                         -- }
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.23\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_40\ < to_signed(8, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.23\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num_31\ < to_signed(8, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_72\ and ends in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_72\.
@@ -1804,13 +1804,13 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional34_40 = (conditional21_40);
+                        -- 	conditional27_31 = (conditional14_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional34_40 = (conditional21_40);
+                        -- conditional27_31 = (conditional14_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional34_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional21_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional14_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_69\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\;
@@ -1820,13 +1820,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional34_40 = (conditional33_40);
+                        -- 	conditional27_31 = (conditional26_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional34_40 = (conditional33_40);
+                        -- conditional27_31 = (conditional26_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional34_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional33_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional26_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_65\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_70\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\;
@@ -1835,20 +1835,20 @@ begin
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_71\ => 
                         -- State after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_40 = (conditional35_40);
+                        -- num2_31 = (conditional28_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional35_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_31\);
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 object39_40;
+                        -- Posit8E2 object30_31;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object39_40 = new Posit8E2 ((byte)(num2_40 >> (((int)(input_40.PositBits) & 7) << 3)), true);
+                        -- object30_31 = new Posit8E2 ((byte)(num2_31 >> (((int)(input_31.PositBits) & 7) << 3)), true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object39_40\.\IsNull\ := false;
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object39_40\.\PositBits\ := to_unsigned(0, 8);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object30_31\.\IsNull\ := false;
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object30_31\.\PositBits\ := to_unsigned(0, 8);
                         -- Invoking the target's constructor.
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.24\ := signed(SmartResize((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_40\.\PositBits\), 32)) and to_signed(7, 32);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.24\ := signed(SmartResize((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.input_31\.\PositBits\), 32)) and to_signed(7, 32);
                         \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.25\ := shift_left((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.24\), to_integer(unsigned(SmartResize(to_signed(3, 32), 5))));
                         \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_74\;
                         -- Clock cycles needed to complete this state (approximation): 0.27435
@@ -1856,13 +1856,13 @@ begin
                         -- True branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional35_40 = (conditional16_40);
+                        -- 	conditional28_31 = (conditional9_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional35_40 = (conditional16_40);
+                        -- conditional28_31 = (conditional9_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional35_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional16_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional9_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_72\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_71\;
@@ -1872,13 +1872,13 @@ begin
                         -- False branch of the if-else started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional35_40 = (conditional34_40);
+                        -- 	conditional28_31 = (conditional27_31);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional35_40 = (conditional34_40);
+                        -- conditional28_31 = (conditional27_31);
                         -- 
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional35_40\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional34_40\);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional28_31\ := (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.conditional27_31\);
                         -- Going to the state after the if-else which was started in state \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_68\.
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_73\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_71\;
@@ -1886,9 +1886,9 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_74\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.26\ := SmartResize(shift_right(\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_40\, to_integer(unsigned(SmartResize((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.25\), 6) and "111111"))), 8);
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.26\ := SmartResize(shift_right(\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.num2_31\, to_integer(unsigned(SmartResize((\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.25\), 6) and "111111"))), 8);
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
-                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object39_40\;
+                        \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object30_31\;
                         \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.binaryOperationResult.26\);
                         \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= true;
@@ -1898,19 +1898,19 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
                         if (\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ = \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Finished.0\) then 
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object39_40\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object30_31\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_40 = object39_40;
+                            -- return_31 = object30_31;
                             -- // Ending inlined block of the method Lombiq.Arithmetics.Posit8E2 Lombiq.Arithmetics.Posit8E2::Exp2(Lombiq.Arithmetics.Posit8E2).
                             -- 
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.return_40\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object39_40\;
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.return_31\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.object30_31\;
                             -- The following section was transformed from the .NET statement below:
-                            -- memory.WriteUInt32 (1, return_40.PositBits);
+                            -- memory.WriteUInt32 (1, return_31.PositBits);
                             -- 
                             -- Begin SimpleMemory write.
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(1, 32);
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(SmartResize(\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.return_40\.\PositBits\, 32));
+                            \PositExp2Calculator::Exp2Posit8(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(SmartResize(\PositExp2Calculator::Exp2Posit8(SimpleMemory).0.return_31\.\PositBits\, 32));
                             \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State\ := \PositExp2Calculator::Exp2Posit8(SimpleMemory).0._State_76\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0

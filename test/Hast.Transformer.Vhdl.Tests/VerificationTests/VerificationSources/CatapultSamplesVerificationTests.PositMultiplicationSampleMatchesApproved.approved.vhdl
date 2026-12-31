@@ -1465,110 +1465,110 @@ begin
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._States\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_0\;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.left\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.right\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object87\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object60\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.2\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.3\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.4\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.5\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_106\: boolean := false;
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_69\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.6\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.7\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_106\: boolean := false;
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_69\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.9\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_150\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_150\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional6_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_92\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_92\: unsigned(15 downto 0) := to_unsigned(0, 16);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.10\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_151\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_151\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional7_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_93\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_93\: unsigned(15 downto 0) := to_unsigned(0, 16);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.11\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.12\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_106\: boolean := false;
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_69\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.13\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional8_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.14\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.15\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.18\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_106\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional16_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_69\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional9_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.21\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.22\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.23\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.24\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.25\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.26\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_106\: boolean := false;
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_69\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.27\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional17_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional10_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.28\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.29\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.30\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.32\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_106\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional18_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_69\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional11_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.33\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.35\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.37\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.38\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.39\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.40\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.42\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.43\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.44\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.45\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.46\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional19_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional12_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.47\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.48\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.49\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.50\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_106\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional20_106\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_69\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_69\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.51\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.52\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.53\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.54\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.56\: signed(31 downto 0) := to_signed(0, 32);
@@ -1576,11 +1576,11 @@ begin
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.58\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.59\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.60\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.61\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.62\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.63\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional21_106\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_69\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.64\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.65\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.66\: signed(63 downto 0) := to_signed(0, 64);
@@ -1590,11 +1590,11 @@ begin
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.70\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.71\: boolean := false;
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.72\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional22_106\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_69\: unsigned(15 downto 0) := to_unsigned(0, 16);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.73\: boolean := false;
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_152\: unsigned(15 downto 0) := to_unsigned(0, 16);
-        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_152\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_94\: unsigned(15 downto 0) := to_unsigned(0, 16);
+        Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_94\: unsigned(15 downto 0) := to_unsigned(0, 16);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.74\: unsigned(15 downto 0) := to_unsigned(0, 16);
     begin 
@@ -1606,109 +1606,109 @@ begin
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).fromBitMask.parameter.Out.0\ <= false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_0\;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_106\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_69\ := to_unsigned(0, 16);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.3\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.4\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.5\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_106\ := false;
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_69\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.6\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.7\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_106\ := false;
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_69\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.9\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_106\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_106\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_150\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_150\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_69\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional6_69\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_92\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_92\ := to_unsigned(0, 16);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.0\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.10\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_106\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_106\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_151\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_151\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_69\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional7_69\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_93\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_93\ := to_unsigned(0, 16);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.11\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.12\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_106\ := false;
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_69\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.13\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_106\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_69\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional8_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.2\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.14\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.15\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.16\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.17\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.18\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_106\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional16_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_69\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional9_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.20\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.21\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.22\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.23\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.24\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.25\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.26\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_106\ := false;
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_69\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.27\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_106\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional17_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_69\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional10_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.4\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.28\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.29\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.30\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.31\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.32\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_106\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional18_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_69\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional11_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.33\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.5\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.34\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.35\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.36\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.37\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.38\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.39\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.40\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.42\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.43\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.44\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.45\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.46\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_106\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional19_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_69\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional12_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.47\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.48\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.49\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.6\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.7\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.50\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_106\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional20_106\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_69\ := to_signed(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_69\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.51\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.52\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.53\ := to_signed(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.54\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.55\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.56\ := to_signed(0, 32);
@@ -1716,11 +1716,11 @@ begin
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.58\ := to_signed(0, 64);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.59\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.60\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.61\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.62\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.63\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional21_106\ := to_unsigned(0, 32);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_69\ := to_unsigned(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.64\ := to_signed(0, 64);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.65\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.66\ := to_signed(0, 64);
@@ -1730,11 +1730,11 @@ begin
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.70\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.71\ := false;
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.72\ := to_unsigned(0, 32);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_106\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional22_106\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_69\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_69\ := to_unsigned(0, 16);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.73\ := false;
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_152\ := to_unsigned(0, 16);
-                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_152\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_94\ := to_unsigned(0, 16);
+                \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_94\ := to_unsigned(0, 16);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.8\ := to_signed(0, 32);
                 \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.74\ := to_unsigned(0, 16);
             else 
@@ -1760,34 +1760,34 @@ begin
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.left\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.left.parameter.In\;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.right\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.right.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 object87;
+                        -- Posit16E2 object60;
                         -- // Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::MultiplyBits(System.UInt16,System.UInt16).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort leftBits_106;
+                        -- ushort leftBits_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- leftBits_106 = left.PositBits;
+                        -- leftBits_69 = left.PositBits;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.left\.\PositBits\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.left\.\PositBits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort rightBits_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- rightBits_106 = right.PositBits;
-                        -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.right\.\PositBits\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- ushort return_106;
+                        -- ushort rightBits_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(leftBits_106) == 32768 || (int)(rightBits_106) == 32768) {
-                        -- 	return_106 = 32768;
-                        -- 	goto Exit_106;
+                        -- rightBits_69 = right.PositBits;
+                        -- 
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.right\.\PositBits\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- ushort return_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(leftBits_69) == 32768 || (int)(rightBits_69) == 32768) {
+                        -- 	return_69 = 32768;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\), 32)) = to_signed(32768, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\), 32)) = to_signed(32768, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\), 32)) = to_signed(32768, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\), 32)) = to_signed(32768, 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.0\ or \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.1\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -1802,17 +1802,17 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.7866
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_3\ => 
-                        -- State for the label Exit_106.
+                        -- State for the label Exit_69.
                         -- The following section was transformed from the .NET statement below:
-                        -- object87 = new Posit16E2 (return_106, true);
+                        -- object60 = new Posit16E2 (return_69, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object87\.\IsNull\ := false;
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object87\.\PositBits\ := to_unsigned(0, 16);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object60\.\IsNull\ := false;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object60\.\PositBits\ := to_unsigned(0, 16);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object87\;
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).bits.parameter.Out.0\ <= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object60\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).bits.parameter.Out.0\ <= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_69\;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= true;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_63\;
@@ -1820,13 +1820,13 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(leftBits_106) == 0 || (int)(rightBits_106) == 0) {
-                        -- 	return_106 = 0;
-                        -- 	goto Exit_106;
+                        -- if ((int)(leftBits_69) == 0 || (int)(rightBits_69) == 0) {
+                        -- 	return_69 = 0;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.3\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\), 32)) = to_signed(0, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.4\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\), 32)) = to_signed(0, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.3\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\), 32)) = to_signed(0, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.4\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\), 32)) = to_signed(0, 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.5\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.3\ or \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.4\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -1844,16 +1844,16 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_106 = 32768;
-                        -- 	goto Exit_106;
+                        -- 	return_69 = 32768;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_106 = 32768;
+                        -- return_69 = 32768;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_106\ := SmartResize(unsigned(to_signed(32768, 32)), 16);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_69\ := SmartResize(unsigned(to_signed(32768, 32)), 16);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_106;
+                        -- goto Exit_69;
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -1866,41 +1866,41 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag_106;
+                        -- bool flag_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_106 = ((int)(leftBits_106) & 32768) != 0;
+                        -- flag_69 = ((int)(leftBits_69) & 32768) != 0;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.6\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\), 32)) and to_signed(32768, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.6\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\), 32)) and to_signed(32768, 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.7\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.6\) /= to_signed(0, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.7\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.7\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag2_106;
+                        -- bool flag2_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag2_106 = ((int)(rightBits_106) & 32768) != 0;
+                        -- flag2_69 = ((int)(rightBits_69) & 32768) != 0;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.8\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\), 32)) and to_signed(32768, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.8\ := signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\), 32)) and to_signed(32768, 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.9\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.8\) /= to_signed(0, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.9\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num_106;
+                        -- uint num_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort conditional13_106;
+                        -- ushort conditional6_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_106) {
+                        -- if (flag_69) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	ushort bits_150;
-                        -- 	bits_150 = leftBits_106;
-                        -- 	ushort return_150;
-                        -- 	return_150 = (ushort)(~(int)(bits_150) + 1);
+                        -- 	ushort bits_92;
+                        -- 	bits_92 = leftBits_69;
+                        -- 	ushort return_92;
+                        -- 	return_92 = (ushort)(~(int)(bits_92) + 1);
                         -- 	// Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	conditional13_106 = return_150;
+                        -- 	conditional6_69 = return_92;
                         -- } else {
-                        -- 	conditional13_106 = leftBits_106;
+                        -- 	conditional6_69 = leftBits_69;
                         -- }
                         -- 
 
@@ -1909,7 +1909,7 @@ begin
                         --     * The false branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_12\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_12\.
                         --     * Execution after either branch will continue in the following state: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\.
 
-                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_106\) then 
+                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_69\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_11\;
                         else 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_12\;
@@ -1919,16 +1919,16 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_106 = 0;
-                        -- 	goto Exit_106;
+                        -- 	return_69 = 0;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_106 = 0;
+                        -- return_69 = 0;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_106\ := SmartResize(unsigned(to_signed(0, 32)), 16);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_69\ := SmartResize(unsigned(to_signed(0, 32)), 16);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_106;
+                        -- goto Exit_69;
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -1941,27 +1941,27 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num_106 = (conditional13_106);
+                        -- num_69 = (conditional6_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_106\ := SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_106\), 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_69\ := SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional6_69\), 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num2_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ushort conditional14_106;
+                        -- uint num2_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag2_106) {
+                        -- ushort conditional7_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag2_69) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	ushort bits_151;
-                        -- 	bits_151 = rightBits_106;
-                        -- 	ushort return_151;
-                        -- 	return_151 = (ushort)(~(int)(bits_151) + 1);
+                        -- 	ushort bits_93;
+                        -- 	bits_93 = rightBits_69;
+                        -- 	ushort return_93;
+                        -- 	return_93 = (ushort)(~(int)(bits_93) + 1);
                         -- 	// Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	conditional14_106 = return_151;
+                        -- 	conditional7_69 = return_93;
                         -- } else {
-                        -- 	conditional14_106 = rightBits_106;
+                        -- 	conditional7_69 = rightBits_69;
                         -- }
                         -- 
 
@@ -1970,7 +1970,7 @@ begin
                         --     * The false branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_15\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_15\.
                         --     * Execution after either branch will continue in the following state: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\.
 
-                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_106\) then 
+                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_69\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_14\;
                         else 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_15\;
@@ -1982,12 +1982,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	ushort bits_150;
-                        -- 	bits_150 = leftBits_106;
-                        -- 	ushort return_150;
-                        -- 	return_150 = (ushort)(~(int)(bits_150) + 1);
+                        -- 	ushort bits_92;
+                        -- 	bits_92 = leftBits_69;
+                        -- 	ushort return_92;
+                        -- 	return_92 = (ushort)(~(int)(bits_92) + 1);
                         -- 	// Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	conditional13_106 = return_150;
+                        -- 	conditional6_69 = return_92;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -1995,26 +1995,26 @@ begin
                         -- // Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort bits_150;
+                        -- ushort bits_92;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_150 = leftBits_106;
+                        -- bits_92 = leftBits_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_150\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_92\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort return_150;
+                        -- ushort return_92;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_150 = (ushort)(~(int)(bits_150) + 1);
+                        -- return_92 = (ushort)(~(int)(bits_92) + 1);
                         -- // Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.0\ := not(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_150\), 32)));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.0\ := not(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_92\), 32)));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.10\ := SmartResize(unsigned(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.0\ + to_signed(1, 32)), 16);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_150\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.10\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_92\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.10\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_106 = return_150;
+                        -- conditional6_69 = return_92;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_150\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional6_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_92\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_7\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_11\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\;
@@ -2024,13 +2024,13 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_106 = leftBits_106;
+                        -- 	conditional6_69 = leftBits_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_106 = leftBits_106;
+                        -- conditional6_69 = leftBits_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional6_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.leftBits_69\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_7\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_12\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\;
@@ -2039,37 +2039,37 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_106 = (conditional14_106);
+                        -- num2_69 = (conditional7_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_106\ := SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_106\), 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_69\ := SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional7_69\), 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num3_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3_106 = num_106 << 17;
-                        -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.12\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_106\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.12\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag3_106;
+                        -- uint num3_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_106 = num3_106 >= 2147483648u;
+                        -- num3_69 = num_69 << 17;
+                        -- 
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.12\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num_69\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.12\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag3_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag3_69 = num3_69 >= 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.13\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\ >= "10000000000000000000000000000000";
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.13\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.13\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\ >= "10000000000000000000000000000000";
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num4_106;
+                        -- uint num4_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional15_106;
+                        -- uint conditional8_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_106) {
-                        -- 	conditional15_106 = (~num3_106);
+                        -- if (flag3_69) {
+                        -- 	conditional8_69 = (~num3_69);
                         -- } else {
-                        -- 	conditional15_106 = num3_106;
+                        -- 	conditional8_69 = num3_69;
                         -- }
                         -- 
 
@@ -2078,7 +2078,7 @@ begin
                         --     * The false branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_18\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_18\.
                         --     * Execution after either branch will continue in the following state: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\.
 
-                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_106\) then 
+                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_69\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_17\;
                         else 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_18\;
@@ -2090,12 +2090,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	ushort bits_151;
-                        -- 	bits_151 = rightBits_106;
-                        -- 	ushort return_151;
-                        -- 	return_151 = (ushort)(~(int)(bits_151) + 1);
+                        -- 	ushort bits_93;
+                        -- 	bits_93 = rightBits_69;
+                        -- 	ushort return_93;
+                        -- 	return_93 = (ushort)(~(int)(bits_93) + 1);
                         -- 	// Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	conditional14_106 = return_151;
+                        -- 	conditional7_69 = return_93;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -2103,26 +2103,26 @@ begin
                         -- // Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort bits_151;
+                        -- ushort bits_93;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_151 = rightBits_106;
+                        -- bits_93 = rightBits_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_151\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_93\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort return_151;
+                        -- ushort return_93;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_151 = (ushort)(~(int)(bits_151) + 1);
+                        -- return_93 = (ushort)(~(int)(bits_93) + 1);
                         -- // Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.1\ := not(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_151\), 32)));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.1\ := not(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_93\), 32)));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.11\ := SmartResize(unsigned(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.1\ + to_signed(1, 32)), 16);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_151\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.11\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_93\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.11\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_106 = return_151;
+                        -- conditional7_69 = return_93;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_151\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional7_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_93\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_14\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\;
@@ -2132,13 +2132,13 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14_106 = rightBits_106;
+                        -- 	conditional7_69 = rightBits_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_106 = rightBits_106;
+                        -- conditional7_69 = rightBits_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional7_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.rightBits_69\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_10\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_15\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\;
@@ -2147,20 +2147,20 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_106 = (conditional15_106);
+                        -- num4_69 = (conditional8_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_106\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional8_69\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num5_106;
+                        -- int num5_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_106 = 0;
+                        -- num5_69 = 0;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\ := to_signed(0, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num4_106 < 2147483648u) {
-                        -- 	num4_106 = num4_106 << 1;
-                        -- 	num5_106 = num5_106 + 1;
+                        -- while (num4_69 < 2147483648u) {
+                        -- 	num4_69 = num4_69 << 1;
+                        -- 	num5_69 = num5_69 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -2170,14 +2170,14 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15_106 = (~num3_106);
+                        -- 	conditional8_69 = (~num3_69);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15_106 = (~num3_106);
+                        -- conditional8_69 = (~num3_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.2\ := not(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.2\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.2\ := not(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional8_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_17\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\;
@@ -2187,13 +2187,13 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15_106 = num3_106;
+                        -- 	conditional8_69 = num3_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15_106 = num3_106;
+                        -- conditional8_69 = num3_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional8_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_13\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_18\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\;
@@ -2203,21 +2203,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\.
                         -- The while loop's condition:
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.14\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_106\ < "10000000000000000000000000000000";
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.14\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_69\ < "10000000000000000000000000000000";
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.14\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num4_106 = num4_106 << 1;
-                            -- 	num5_106 = num5_106 + 1;
+                            -- 	num4_69 = num4_69 << 1;
+                            -- 	num5_69 = num5_69 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_106 = num4_106 << 1;
+                            -- num4_69 = num4_69 << 1;
                             -- 
-                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.15\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_106\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.15\;
+                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.15\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_69\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num4_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.15\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num5_106 = num5_106 + 1;
+                            -- num5_69 = num5_69 + 1;
                             -- 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_21\;
                         else 
@@ -2227,25 +2227,25 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_20\ => 
                         -- State after the while loop which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num6_106;
+                        -- uint num6_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_106 = num3_106 << num5_106 + 1;
+                        -- num6_69 = num3_69 << num5_69 + 1;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.17\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\ + to_signed(1, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.18\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_106\, to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.17\, 5))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.18\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.17\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\ + to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.18\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num3_69\, to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.17\, 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.18\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional16_106;
+                        -- int num7_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_106) {
-                        -- 	conditional16_106 = (num5_106 - 1);
+                        -- int conditional9_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag3_69) {
+                        -- 	conditional9_69 = (num5_69 - 1);
                         -- } else {
-                        -- 	conditional16_106 = (-num5_106);
+                        -- 	conditional9_69 = (-num5_69);
                         -- }
                         -- 
 
@@ -2254,7 +2254,7 @@ begin
                         --     * The false branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_24\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_24\.
                         --     * Execution after either branch will continue in the following state: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_22\.
 
-                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_106\) then 
+                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag3_69\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_23\;
                         else 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_24\;
@@ -2262,8 +2262,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.837
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_21\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.16\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\ + to_signed(1, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.16\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.16\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\ + to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.16\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_16\ if the loop wasn't exited with a state change.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_21\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_19\;
@@ -2272,17 +2272,17 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_22\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_106 = ((conditional16_106) << 2) + (int)(num6_106 >> 30);
+                        -- num7_69 = ((conditional9_69) << 2) + (int)(num6_69 >> 30);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.20\ := shift_left((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional16_106\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.21\ := signed(shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_106\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.20\ := shift_left((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional9_69\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.21\ := signed(shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_69\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.22\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.20\) + (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.21\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.22\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num8_106;
+                        -- uint num8_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_106 = 0x4000u | (num6_106 << 2 >> 18);
+                        -- num8_69 = 0x4000u | (num6_69 << 2 >> 18);
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_25\;
                         -- Clock cycles needed to complete this state (approximation): 0.8601
@@ -2290,14 +2290,14 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16_106 = (num5_106 - 1);
+                        -- 	conditional9_69 = (num5_69 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16_106 = (num5_106 - 1);
+                        -- conditional9_69 = (num5_69 - 1);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.19\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\ - to_signed(1, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional16_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.19\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.19\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\ - to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional9_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.19\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_20\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_23\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_22\;
@@ -2307,14 +2307,14 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16_106 = (-num5_106);
+                        -- 	conditional9_69 = (-num5_69);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16_106 = (-num5_106);
+                        -- conditional9_69 = (-num5_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.3\ := -\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_106\;
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional16_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.3\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.3\ := -\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num5_69\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional9_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_20\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_24\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_22\;
@@ -2322,42 +2322,42 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_25\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.23\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_106\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.23\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num6_69\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.24\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.23\, to_integer(unsigned(SmartResize(to_signed(18, 32), 5) and "11111")));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.25\ := to_unsigned(16384, 32) or (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.24\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.25\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num9_106;
+                        -- uint num9_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_106 = num2_106 << 17;
+                        -- num9_69 = num2_69 << 17;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.26\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_106\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.26\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.26\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num2_69\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag4_106;
+                        -- bool flag4_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag4_106 = num9_106 >= 2147483648u;
+                        -- flag4_69 = num9_69 >= 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\;
                         -- Clock cycles needed to complete this state (approximation): 0.76155
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.27\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\ >= "10000000000000000000000000000000";
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.27\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.27\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\ >= "10000000000000000000000000000000";
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.27\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num10_106;
+                        -- uint num10_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional17_106;
+                        -- uint conditional10_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_106) {
-                        -- 	conditional17_106 = (~num9_106);
+                        -- if (flag4_69) {
+                        -- 	conditional10_69 = (~num9_69);
                         -- } else {
-                        -- 	conditional17_106 = num9_106;
+                        -- 	conditional10_69 = num9_69;
                         -- }
                         -- 
 
@@ -2366,7 +2366,7 @@ begin
                         --     * The false branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_29\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_29\.
                         --     * Execution after either branch will continue in the following state: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\.
 
-                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_106\) then 
+                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_69\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_28\;
                         else 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_29\;
@@ -2375,20 +2375,20 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_106 = (conditional17_106);
+                        -- num10_69 = (conditional10_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional17_106\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional10_69\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num11_106;
+                        -- int num11_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_106 = 0;
+                        -- num11_69 = 0;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\ := to_signed(0, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num10_106 < 2147483648u) {
-                        -- 	num10_106 = num10_106 << 1;
-                        -- 	num11_106 = num11_106 + 1;
+                        -- while (num10_69 < 2147483648u) {
+                        -- 	num10_69 = num10_69 << 1;
+                        -- 	num11_69 = num11_69 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -2398,14 +2398,14 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional17_106 = (~num9_106);
+                        -- 	conditional10_69 = (~num9_69);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17_106 = (~num9_106);
+                        -- conditional10_69 = (~num9_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.4\ := not(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional17_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.4\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.4\ := not(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional10_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.4\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_28\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\;
@@ -2415,13 +2415,13 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional17_106 = num9_106;
+                        -- 	conditional10_69 = num9_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17_106 = num9_106;
+                        -- conditional10_69 = num9_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional17_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional10_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_26\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_29\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\;
@@ -2431,21 +2431,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\.
                         -- The while loop's condition:
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.28\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_106\ < "10000000000000000000000000000000";
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.28\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_69\ < "10000000000000000000000000000000";
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.28\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num10_106 = num10_106 << 1;
-                            -- 	num11_106 = num11_106 + 1;
+                            -- 	num10_69 = num10_69 << 1;
+                            -- 	num11_69 = num11_69 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num10_106 = num10_106 << 1;
+                            -- num10_69 = num10_69 << 1;
                             -- 
-                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.29\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_106\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.29\;
+                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.29\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_69\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num10_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.29\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num11_106 = num11_106 + 1;
+                            -- num11_69 = num11_69 + 1;
                             -- 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_32\;
                         else 
@@ -2455,25 +2455,25 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_31\ => 
                         -- State after the while loop which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num12_106;
+                        -- uint num12_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_106 = num9_106 << num11_106 + 1;
+                        -- num12_69 = num9_69 << num11_69 + 1;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.31\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\ + to_signed(1, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.32\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_106\, to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.31\, 5))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.32\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.31\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\ + to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.32\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num9_69\, to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.31\, 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.32\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num13_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional18_106;
+                        -- int num13_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_106) {
-                        -- 	conditional18_106 = (num11_106 - 1);
+                        -- int conditional11_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag4_69) {
+                        -- 	conditional11_69 = (num11_69 - 1);
                         -- } else {
-                        -- 	conditional18_106 = (-num11_106);
+                        -- 	conditional11_69 = (-num11_69);
                         -- }
                         -- 
 
@@ -2482,7 +2482,7 @@ begin
                         --     * The false branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_35\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_35\.
                         --     * Execution after either branch will continue in the following state: \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_33\.
 
-                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_106\) then 
+                        if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag4_69\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_34\;
                         else 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_35\;
@@ -2490,8 +2490,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.837
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_32\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.30\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\ + to_signed(1, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.30\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.30\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\ + to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.30\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_27\ if the loop wasn't exited with a state change.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_32\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_30\;
@@ -2500,17 +2500,17 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_33\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_106 = ((conditional18_106) << 2) + (int)(num12_106 >> 30);
+                        -- num13_69 = ((conditional11_69) << 2) + (int)(num12_69 >> 30);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.34\ := shift_left((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional18_106\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.35\ := signed(shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_106\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.34\ := shift_left((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional11_69\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.35\ := signed(shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_69\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.36\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.34\) + (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.35\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.36\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.36\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num14_106;
+                        -- uint num14_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_106 = 0x4000u | (num12_106 << 2 >> 18);
+                        -- num14_69 = 0x4000u | (num12_69 << 2 >> 18);
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_36\;
                         -- Clock cycles needed to complete this state (approximation): 0.8601
@@ -2518,14 +2518,14 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional18_106 = (num11_106 - 1);
+                        -- 	conditional11_69 = (num11_69 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18_106 = (num11_106 - 1);
+                        -- conditional11_69 = (num11_69 - 1);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.33\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\ - to_signed(1, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional18_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.33\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.33\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\ - to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional11_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.33\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_31\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_34\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_33\;
@@ -2535,14 +2535,14 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional18_106 = (-num11_106);
+                        -- 	conditional11_69 = (-num11_69);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18_106 = (-num11_106);
+                        -- conditional11_69 = (-num11_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.5\ := -\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_106\;
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional18_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.5\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.5\ := -\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num11_69\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional11_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.5\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_31\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_35\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_33\;
@@ -2550,83 +2550,83 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_36\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.37\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_106\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.37\ := shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num12_69\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.38\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.37\, to_integer(unsigned(SmartResize(to_signed(18, 32), 5) and "11111")));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.39\ := to_unsigned(16384, 32) or (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.38\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.39\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.39\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num15_106;
+                        -- uint num15_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_106 = num8_106 * num14_106;
+                        -- num15_69 = num8_69 * num14_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.40\ := SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_106\ * \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_106\, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.40\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.40\ := SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num8_69\ * \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num14_69\, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.40\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num16_106;
+                        -- int num16_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_106 = (int)(num15_106 >> 29);
+                        -- num16_69 = (int)(num15_69 >> 29);
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_37\;
                         -- Clock cycles needed to complete this state (approximation): 0.98115
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_37\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.41\ := signed(shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_106\, to_integer(unsigned(SmartResize(to_signed(29, 32), 5) and "11111"))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.41\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.41\ := signed(shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_69\, to_integer(unsigned(SmartResize(to_signed(29, 32), 5) and "11111"))));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.41\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num17_106;
+                        -- int num17_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_106 = num7_106 + num13_106 + num16_106;
+                        -- num17_69 = num7_69 + num13_69 + num16_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.42\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_106\ + \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.42\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num7_69\ + \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num13_69\;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_38\;
                         -- Clock cycles needed to complete this state (approximation): 0.70485
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_38\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.43\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.42\ + \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_106\;
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.43\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.43\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.42\ + \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_69\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.43\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num18_106;
+                        -- uint num18_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_106 >= 56) {
-                        -- 	num18_106 = 32767u;
-                        -- } else if (num17_106 < -56) {
-                        -- 	num18_106 = 1u;
+                        -- if (num17_69 >= 56) {
+                        -- 	num18_69 = 32767u;
+                        -- } else if (num17_69 < -56) {
+                        -- 	num18_69 = 1u;
                         -- } else {
-                        -- 	int num19_106;
-                        -- 	num19_106 = num17_106 >> 2;
-                        -- 	uint num20_106;
-                        -- 	uint conditional19_106;
-                        -- 	if ((num19_106 >= 0)) {
-                        -- 		conditional19_106 = (~(4294967295u >> num19_106 + 1));
+                        -- 	int num19_69;
+                        -- 	num19_69 = num17_69 >> 2;
+                        -- 	uint num20_69;
+                        -- 	uint conditional12_69;
+                        -- 	if ((num19_69 >= 0)) {
+                        -- 		conditional12_69 = (~(4294967295u >> num19_69 + 1));
                         -- 	} else {
-                        -- 		conditional19_106 = (2147483648u >> -num19_106);
+                        -- 		conditional12_69 = (2147483648u >> -num19_69);
                         -- 	}
-                        -- 	num20_106 = (conditional19_106);
-                        -- 	int num21_106;
-                        -- 	int conditional20_106;
-                        -- 	if ((num19_106 >= 0)) {
-                        -- 		conditional20_106 = (num19_106 + 2);
+                        -- 	num20_69 = (conditional12_69);
+                        -- 	int num21_69;
+                        -- 	int conditional13_69;
+                        -- 	if ((num19_69 >= 0)) {
+                        -- 		conditional13_69 = (num19_69 + 2);
                         -- 	} else {
-                        -- 		conditional20_106 = (1 - num19_106);
+                        -- 		conditional13_69 = (1 - num19_69);
                         -- 	}
-                        -- 	num21_106 = (conditional20_106);
-                        -- 	uint num22_106;
-                        -- 	num22_106 = (uint)((num17_106 & 3) << 30) | (((long)((num15_106 << 3 - num16_106)) & 2147483647L) >> 1);
-                        -- 	uint num23_106;
-                        -- 	num23_106 = num20_106 | (num22_106 >> num21_106);
-                        -- 	num18_106 = num23_106 >> 17;
-                        -- 	uint conditional21_106;
-                        -- 	conditional21_106 = 1u;
-                        -- 	if ((long)((num23_106 & 0x10000u)) != 0L && ((long)((num23_106 & 0xFFFFu)) != 0L || (long)((num18_106 & (conditional21_106))) != 0L)) {
-                        -- 		num18_106 = (uint)((long)(num18_106) + 1L);
+                        -- 	num21_69 = (conditional13_69);
+                        -- 	uint num22_69;
+                        -- 	num22_69 = (uint)((num17_69 & 3) << 30) | (((long)((num15_69 << 3 - num16_69)) & 2147483647L) >> 1);
+                        -- 	uint num23_69;
+                        -- 	num23_69 = num20_69 | (num22_69 >> num21_69);
+                        -- 	num18_69 = num23_69 >> 17;
+                        -- 	uint conditional14_69;
+                        -- 	conditional14_69 = 1u;
+                        -- 	if ((long)((num23_69 & 0x10000u)) != 0L && ((long)((num23_69 & 0xFFFFu)) != 0L || (long)((num18_69 & (conditional14_69))) != 0L)) {
+                        -- 		num18_69 = (uint)((long)(num18_69) + 1L);
                         -- 	}
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.44\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\ >= to_signed(56, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.44\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\ >= to_signed(56, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_40\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_40\.
@@ -2642,30 +2642,30 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_39\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort num24_106;
+                        -- ushort num24_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num24_106 = (ushort)num18_106;
+                        -- num24_69 = (ushort)num18_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_106\ := SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\, 16);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_69\ := SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\, 16);
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort conditional22_106;
+                        -- ushort conditional15_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((flag_106 != flag2_106)) {
+                        -- if ((flag_69 != flag2_69)) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	ushort bits_152;
-                        -- 	bits_152 = num24_106;
-                        -- 	ushort return_152;
-                        -- 	return_152 = (ushort)(~(int)(bits_152) + 1);
+                        -- 	ushort bits_94;
+                        -- 	bits_94 = num24_69;
+                        -- 	ushort return_94;
+                        -- 	return_94 = (ushort)(~(int)(bits_94) + 1);
                         -- 	// Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	conditional22_106 = return_152;
+                        -- 	conditional15_69 = return_94;
                         -- } else {
-                        -- 	conditional22_106 = num24_106;
+                        -- 	conditional15_69 = num24_69;
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.73\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_106\ /= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.73\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag_69\ /= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.flag2_69\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_61\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_61\.
@@ -2682,13 +2682,13 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_106 = 32767u;
+                        -- 	num18_69 = 32767u;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_106 = 32767u;
+                        -- num18_69 = 32767u;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\ := to_unsigned(32767, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\ := to_unsigned(32767, 32);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_38\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_40\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_39\;
@@ -2697,40 +2697,40 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_41\ => 
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_106 < -56) {
-                        -- 	num18_106 = 1u;
+                        -- if (num17_69 < -56) {
+                        -- 	num18_69 = 1u;
                         -- } else {
-                        -- 	int num19_106;
-                        -- 	num19_106 = num17_106 >> 2;
-                        -- 	uint num20_106;
-                        -- 	uint conditional19_106;
-                        -- 	if ((num19_106 >= 0)) {
-                        -- 		conditional19_106 = (~(4294967295u >> num19_106 + 1));
+                        -- 	int num19_69;
+                        -- 	num19_69 = num17_69 >> 2;
+                        -- 	uint num20_69;
+                        -- 	uint conditional12_69;
+                        -- 	if ((num19_69 >= 0)) {
+                        -- 		conditional12_69 = (~(4294967295u >> num19_69 + 1));
                         -- 	} else {
-                        -- 		conditional19_106 = (2147483648u >> -num19_106);
+                        -- 		conditional12_69 = (2147483648u >> -num19_69);
                         -- 	}
-                        -- 	num20_106 = (conditional19_106);
-                        -- 	int num21_106;
-                        -- 	int conditional20_106;
-                        -- 	if ((num19_106 >= 0)) {
-                        -- 		conditional20_106 = (num19_106 + 2);
+                        -- 	num20_69 = (conditional12_69);
+                        -- 	int num21_69;
+                        -- 	int conditional13_69;
+                        -- 	if ((num19_69 >= 0)) {
+                        -- 		conditional13_69 = (num19_69 + 2);
                         -- 	} else {
-                        -- 		conditional20_106 = (1 - num19_106);
+                        -- 		conditional13_69 = (1 - num19_69);
                         -- 	}
-                        -- 	num21_106 = (conditional20_106);
-                        -- 	uint num22_106;
-                        -- 	num22_106 = (uint)((num17_106 & 3) << 30) | (((long)((num15_106 << 3 - num16_106)) & 2147483647L) >> 1);
-                        -- 	uint num23_106;
-                        -- 	num23_106 = num20_106 | (num22_106 >> num21_106);
-                        -- 	num18_106 = num23_106 >> 17;
-                        -- 	uint conditional21_106;
-                        -- 	conditional21_106 = 1u;
-                        -- 	if ((long)((num23_106 & 0x10000u)) != 0L && ((long)((num23_106 & 0xFFFFu)) != 0L || (long)((num18_106 & (conditional21_106))) != 0L)) {
-                        -- 		num18_106 = (uint)((long)(num18_106) + 1L);
+                        -- 	num21_69 = (conditional13_69);
+                        -- 	uint num22_69;
+                        -- 	num22_69 = (uint)((num17_69 & 3) << 30) | (((long)((num15_69 << 3 - num16_69)) & 2147483647L) >> 1);
+                        -- 	uint num23_69;
+                        -- 	num23_69 = num20_69 | (num22_69 >> num21_69);
+                        -- 	num18_69 = num23_69 >> 17;
+                        -- 	uint conditional14_69;
+                        -- 	conditional14_69 = 1u;
+                        -- 	if ((long)((num23_69 & 0x10000u)) != 0L && ((long)((num23_69 & 0xFFFFu)) != 0L || (long)((num18_69 & (conditional14_69))) != 0L)) {
+                        -- 		num18_69 = (uint)((long)(num18_69) + 1L);
                         -- 	}
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.45\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\ < to_signed(-56, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.45\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\ < to_signed(-56, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_43\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_43\.
@@ -2754,13 +2754,13 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_106 = 1u;
+                        -- 	num18_69 = 1u;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_106 = 1u;
+                        -- num18_69 = 1u;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\ := to_unsigned(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\ := to_unsigned(1, 32);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_41\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_43\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_42\;
@@ -2770,58 +2770,58 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num19_106;
-                        -- 	num19_106 = num17_106 >> 2;
-                        -- 	uint num20_106;
-                        -- 	uint conditional19_106;
-                        -- 	if ((num19_106 >= 0)) {
-                        -- 		conditional19_106 = (~(4294967295u >> num19_106 + 1));
+                        -- 	int num19_69;
+                        -- 	num19_69 = num17_69 >> 2;
+                        -- 	uint num20_69;
+                        -- 	uint conditional12_69;
+                        -- 	if ((num19_69 >= 0)) {
+                        -- 		conditional12_69 = (~(4294967295u >> num19_69 + 1));
                         -- 	} else {
-                        -- 		conditional19_106 = (2147483648u >> -num19_106);
+                        -- 		conditional12_69 = (2147483648u >> -num19_69);
                         -- 	}
-                        -- 	num20_106 = (conditional19_106);
-                        -- 	int num21_106;
-                        -- 	int conditional20_106;
-                        -- 	if ((num19_106 >= 0)) {
-                        -- 		conditional20_106 = (num19_106 + 2);
+                        -- 	num20_69 = (conditional12_69);
+                        -- 	int num21_69;
+                        -- 	int conditional13_69;
+                        -- 	if ((num19_69 >= 0)) {
+                        -- 		conditional13_69 = (num19_69 + 2);
                         -- 	} else {
-                        -- 		conditional20_106 = (1 - num19_106);
+                        -- 		conditional13_69 = (1 - num19_69);
                         -- 	}
-                        -- 	num21_106 = (conditional20_106);
-                        -- 	uint num22_106;
-                        -- 	num22_106 = (uint)((num17_106 & 3) << 30) | (((long)((num15_106 << 3 - num16_106)) & 2147483647L) >> 1);
-                        -- 	uint num23_106;
-                        -- 	num23_106 = num20_106 | (num22_106 >> num21_106);
-                        -- 	num18_106 = num23_106 >> 17;
-                        -- 	uint conditional21_106;
-                        -- 	conditional21_106 = 1u;
-                        -- 	if ((long)((num23_106 & 0x10000u)) != 0L && ((long)((num23_106 & 0xFFFFu)) != 0L || (long)((num18_106 & (conditional21_106))) != 0L)) {
-                        -- 		num18_106 = (uint)((long)(num18_106) + 1L);
+                        -- 	num21_69 = (conditional13_69);
+                        -- 	uint num22_69;
+                        -- 	num22_69 = (uint)((num17_69 & 3) << 30) | (((long)((num15_69 << 3 - num16_69)) & 2147483647L) >> 1);
+                        -- 	uint num23_69;
+                        -- 	num23_69 = num20_69 | (num22_69 >> num21_69);
+                        -- 	num18_69 = num23_69 >> 17;
+                        -- 	uint conditional14_69;
+                        -- 	conditional14_69 = 1u;
+                        -- 	if ((long)((num23_69 & 0x10000u)) != 0L && ((long)((num23_69 & 0xFFFFu)) != 0L || (long)((num18_69 & (conditional14_69))) != 0L)) {
+                        -- 		num18_69 = (uint)((long)(num18_69) + 1L);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num19_106;
+                        -- int num19_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num19_106 = num17_106 >> 2;
+                        -- num19_69 = num17_69 >> 2;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.46\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.46\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.46\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.46\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num20_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional19_106;
+                        -- uint num20_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_106 >= 0)) {
-                        -- 	conditional19_106 = (~(4294967295u >> num19_106 + 1));
+                        -- uint conditional12_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_69 >= 0)) {
+                        -- 	conditional12_69 = (~(4294967295u >> num19_69 + 1));
                         -- } else {
-                        -- 	conditional19_106 = (2147483648u >> -num19_106);
+                        -- 	conditional12_69 = (2147483648u >> -num19_69);
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.47\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\ >= to_signed(0, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.47\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_46\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_47\.
@@ -2837,23 +2837,23 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num20_106 = (conditional19_106);
+                        -- num20_69 = (conditional12_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional19_106\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional12_69\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num21_106;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional20_106;
+                        -- int num21_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_106 >= 0)) {
-                        -- 	conditional20_106 = (num19_106 + 2);
+                        -- int conditional13_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_69 >= 0)) {
+                        -- 	conditional13_69 = (num19_69 + 2);
                         -- } else {
-                        -- 	conditional20_106 = (1 - num19_106);
+                        -- 	conditional13_69 = (1 - num19_69);
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.51\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\ >= to_signed(0, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.51\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_50\ and ends in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_50\.
@@ -2870,21 +2870,21 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional19_106 = (~(4294967295u >> num19_106 + 1));
+                        -- 	conditional12_69 = (~(4294967295u >> num19_69 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19_106 = (~(4294967295u >> num19_106 + 1));
+                        -- conditional12_69 = (~(4294967295u >> num19_69 + 1));
                         -- 
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.48\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\ + to_signed(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.48\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\ + to_signed(1, 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_47\;
                         -- Clock cycles needed to complete this state (approximation): 0.51825
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_47\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.49\ := shift_right("11111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.48\, 5) and "11111")));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.6\ := not((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.49\));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional19_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.6\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional12_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.6\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_44\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_47\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\;
@@ -2894,16 +2894,16 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional19_106 = (2147483648u >> -num19_106);
+                        -- 	conditional12_69 = (2147483648u >> -num19_69);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19_106 = (2147483648u >> -num19_106);
+                        -- conditional12_69 = (2147483648u >> -num19_69);
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.7\ := -\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.7\ := -\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.50\ := shift_right("10000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.7\, 5) and "11111")));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional19_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.50\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional12_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.50\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_44\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_48\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\;
@@ -2912,32 +2912,32 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_49\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num21_106 = (conditional20_106);
+                        -- num21_69 = (conditional13_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional20_106\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_69\);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num22_106;
+                        -- uint num22_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num22_106 = (uint)((num17_106 & 3) << 30) | (((long)((num15_106 << 3 - num16_106)) & 2147483647L) >> 1);
+                        -- num22_69 = (uint)((num17_69 & 3) << 30) | (((long)((num15_69 << 3 - num16_69)) & 2147483647L) >> 1);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.54\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_106\ and to_signed(3, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.54\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num17_69\ and to_signed(3, 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.55\ := unsigned(shift_left((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.54\), to_integer(unsigned(SmartResize(to_signed(30, 32), 5)))));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.56\ := to_signed(3, 32) - \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.56\ := to_signed(3, 32) - \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num16_69\;
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_52\;
                         -- Clock cycles needed to complete this state (approximation): 0.58665
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_50\ => 
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20_106 = (num19_106 + 2);
+                        -- 	conditional13_69 = (num19_69 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20_106 = (num19_106 + 2);
+                        -- conditional13_69 = (num19_69 + 2);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.52\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\ + to_signed(2, 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional20_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.52\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.52\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\ + to_signed(2, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.52\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_50\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_49\;
@@ -2947,14 +2947,14 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20_106 = (1 - num19_106);
+                        -- 	conditional13_69 = (1 - num19_69);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20_106 = (1 - num19_106);
+                        -- conditional13_69 = (1 - num19_69);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_106\;
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional20_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.53\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num19_69\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional13_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.53\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_45\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_51\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_49\;
@@ -2962,7 +2962,7 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3564
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_52\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.57\ := signed(SmartResize(shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_106\, to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.56\, 5)))), 64));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.57\ := signed(SmartResize(shift_left(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num15_69\, to_integer(unsigned(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.56\, 5)))), 64));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.58\ := signed(SmartResize(((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.57\)), 64)) and to_signed(2147483647, 64);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_53\;
                         -- Clock cycles needed to complete this state (approximation): 0.6618
@@ -2970,50 +2970,50 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.59\ := SmartResize(unsigned(shift_right((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.58\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111")))), 32);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.60\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.55\) or (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.59\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.60\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.60\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num23_106;
+                        -- uint num23_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num23_106 = num20_106 | (num22_106 >> num21_106);
+                        -- num23_69 = num20_69 | (num22_69 >> num21_69);
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_54\;
                         -- Clock cycles needed to complete this state (approximation): 0.4947
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_54\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.61\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_106\, to_integer(unsigned(SmartResize(unsigned(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_106\), 5) and "11111")));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.62\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_106\ or (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.61\);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.62\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.61\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num22_69\, to_integer(unsigned(SmartResize(unsigned(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num21_69\), 5) and "11111")));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.62\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num20_69\ or (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.61\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.62\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_106 = num23_106 >> 17;
+                        -- num18_69 = num23_69 >> 17;
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_55\;
                         -- Clock cycles needed to complete this state (approximation): 0.76485
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_55\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.63\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_106\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5) and "11111")));
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.63\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.63\ := shift_right(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_69\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5) and "11111")));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.63\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional21_106;
+                        -- uint conditional14_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21_106 = 1u;
+                        -- conditional14_69 = 1u;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional21_106\ := to_unsigned(1, 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_69\ := to_unsigned(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)((num23_106 & 0x10000u)) != 0L && ((long)((num23_106 & 0xFFFFu)) != 0L || (long)((num18_106 & (conditional21_106))) != 0L)) {
-                        -- 	num18_106 = (uint)((long)(num18_106) + 1L);
+                        -- if ((long)((num23_69 & 0x10000u)) != 0L && ((long)((num23_69 & 0xFFFFu)) != 0L || (long)((num18_69 & (conditional14_69))) != 0L)) {
+                        -- 	num18_69 = (uint)((long)(num18_69) + 1L);
                         -- }
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.64\ := signed(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_106\ and to_unsigned(65536, 32), 64));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.64\ := signed(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_69\ and to_unsigned(65536, 32), 64));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.65\ := signed(SmartResize(((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.64\)), 64)) /= to_signed(0, 64);
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_56\;
                         -- Clock cycles needed to complete this state (approximation): 0.89925
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_56\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.66\ := signed(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_106\ and to_unsigned(65535, 32), 64));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.66\ := signed(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num23_69\ and to_unsigned(65535, 32), 64));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.67\ := signed(SmartResize(((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.66\)), 64)) /= to_signed(0, 64);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.68\ := signed(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\ and (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional21_106\), 64));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.68\ := signed(SmartResize(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\ and (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional14_69\), 64));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_57\;
                         -- Clock cycles needed to complete this state (approximation): 0.6954
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_57\ => 
@@ -3044,14 +3044,14 @@ begin
                         -- True branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_57\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_106 = (uint)((long)(num18_106) + 1L);
+                        -- 	num18_69 = (uint)((long)(num18_69) + 1L);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_106 = (uint)((long)(num18_106) + 1L);
+                        -- num18_69 = (uint)((long)(num18_69) + 1L);
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.72\ := SmartResize(unsigned(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\), 64)) + to_signed(1, 64)), 32);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_106\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.72\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.72\ := SmartResize(unsigned(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\), 64)) + to_signed(1, 64)), 32);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num18_69\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.72\);
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_57\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_59\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_58\;
@@ -3060,11 +3060,11 @@ begin
                     when \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_60\ => 
                         -- State after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_39\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_106 = conditional22_106;
+                        -- return_69 = conditional15_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional22_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_69\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_106:
+                        -- Exit_69:
                         -- // Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::MultiplyBits(System.UInt16,System.UInt16).
                         -- 
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_3\;
@@ -3075,12 +3075,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	ushort bits_152;
-                        -- 	bits_152 = num24_106;
-                        -- 	ushort return_152;
-                        -- 	return_152 = (ushort)(~(int)(bits_152) + 1);
+                        -- 	ushort bits_94;
+                        -- 	bits_94 = num24_69;
+                        -- 	ushort return_94;
+                        -- 	return_94 = (ushort)(~(int)(bits_94) + 1);
                         -- 	// Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
-                        -- 	conditional22_106 = return_152;
+                        -- 	conditional15_69 = return_94;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -3088,26 +3088,26 @@ begin
                         -- // Starting inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort bits_152;
+                        -- ushort bits_94;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_152 = num24_106;
+                        -- bits_94 = num24_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_152\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_94\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_69\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ushort return_152;
+                        -- ushort return_94;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_152 = (ushort)(~(int)(bits_152) + 1);
+                        -- return_94 = (ushort)(~(int)(bits_94) + 1);
                         -- // Ending inlined block of the method System.UInt16 Lombiq.Arithmetics.Posit16E2::GetTwosComplement(System.UInt16).
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.8\ := not(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_152\), 32)));
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.8\ := not(signed(SmartResize((\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.bits_94\), 32)));
                         \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.74\ := SmartResize(unsigned(\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.unaryOperationResult.8\ + to_signed(1, 32)), 16);
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_152\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.74\);
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_94\ := (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.binaryOperationResult.74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22_106 = return_152;
+                        -- conditional15_69 = return_94;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional22_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_152\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return_94\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_39\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_61\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_60\;
@@ -3117,13 +3117,13 @@ begin
                         -- False branch of the if-else started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_39\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22_106 = num24_106;
+                        -- 	conditional15_69 = num24_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22_106 = num24_106;
+                        -- conditional15_69 = num24_69;
                         -- 
-                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional22_106\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_106\;
+                        \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.conditional15_69\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.num24_69\;
                         -- Going to the state after the if-else which was started in state \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_39\.
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_62\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_60\;
@@ -3133,11 +3133,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
                         if (\Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ = \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean)._Finished.0\) then 
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= false;
-                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object87\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
+                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object60\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object87;
+                            -- return object60;
                             -- 
-                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return\ <= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object87\;
+                            \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.return\ <= \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0.object60\;
                             \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State\ := \Posit16E2 Posit16E2::op_Multiply(Posit16E2,Posit16E2).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3154,7 +3154,7 @@ begin
         Variable \Posit32::.ctor(UInt32,Boolean).0.this\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::.ctor(UInt32,Boolean).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit32::.ctor(UInt32,Boolean).0.conditional23\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(UInt32,Boolean).0.conditional16\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -3163,7 +3163,7 @@ begin
                 \Posit32::.ctor(UInt32,Boolean).0._State\ := \Posit32::.ctor(UInt32,Boolean).0._State_0\;
                 \Posit32::.ctor(UInt32,Boolean).0.bits\ := to_unsigned(0, 32);
                 \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\ := false;
-                \Posit32::.ctor(UInt32,Boolean).0.conditional23\ := to_unsigned(0, 32);
+                \Posit32::.ctor(UInt32,Boolean).0.conditional16\ := to_unsigned(0, 32);
             else 
                 case \Posit32::.ctor(UInt32,Boolean).0._State\ is 
                     when \Posit32::.ctor(UInt32,Boolean).0._State_0\ => 
@@ -3190,16 +3190,16 @@ begin
                         \Posit32::.ctor(UInt32,Boolean).0.bits\ := \Posit32::.ctor(UInt32,Boolean).0.bits.parameter.In\;
                         \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\ := \Posit32::.ctor(UInt32,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional23;
+                        -- uint conditional16;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23 = bits;
+                        -- conditional16 = bits;
                         -- 
-                        \Posit32::.ctor(UInt32,Boolean).0.conditional23\ := \Posit32::.ctor(UInt32,Boolean).0.bits\;
+                        \Posit32::.ctor(UInt32,Boolean).0.conditional16\ := \Posit32::.ctor(UInt32,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional23);
+                        -- @this.PositBits = (conditional16);
                         -- 
-                        \Posit32::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32::.ctor(UInt32,Boolean).0.conditional23\);
+                        \Posit32::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32::.ctor(UInt32,Boolean).0.conditional16\);
                         \Posit32::.ctor(UInt32,Boolean).0._State\ := \Posit32::.ctor(UInt32,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -3214,110 +3214,110 @@ begin
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._States\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_0\;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object89\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object62\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.0\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.1\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.2\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.3\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.4\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.5\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_119\: boolean := false;
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_74\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.6\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.7\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_119\: boolean := false;
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_74\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.8\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.9\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional33_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_153\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_153\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional17_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_96\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_96\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.10\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional34_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_154\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_154\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional18_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_97\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_97\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.11\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.12\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_119\: boolean := false;
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_74\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.13\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional35_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional19_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.14\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.15\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.18\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_119\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional36_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_74\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional20_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.21\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.22\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.23\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.25\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.26\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_119\: boolean := false;
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_74\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.27\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional37_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional21_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.28\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.29\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.30\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.32\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_119\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional38_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_74\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional22_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.33\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.35\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.38\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.39\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.40\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.42\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.43\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.44\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.45\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.46\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional39_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional23_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.47\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.48\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.49\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.6\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.50\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_119\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional40_119\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_74\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional24_74\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.51\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.52\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.53\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.54\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.55\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.56\: signed(31 downto 0) := to_signed(0, 32);
@@ -3325,7 +3325,7 @@ begin
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.59\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.60\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_119\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.61\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.62\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.63\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -3338,11 +3338,11 @@ begin
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.70\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.71\: boolean := false;
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.72\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional41_119\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional25_74\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.73\: boolean := false;
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_155\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_155\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_98\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_98\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.8\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.74\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
@@ -3354,109 +3354,109 @@ begin
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_0\;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_119\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_74\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.0\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.1\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.2\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.3\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.4\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.5\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_119\ := false;
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_74\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.6\ := to_signed(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.7\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_119\ := false;
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_74\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.8\ := to_signed(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.9\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_119\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional33_119\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_153\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_153\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_74\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional17_74\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_96\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_96\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.0\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.10\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_119\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional34_119\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_154\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_154\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_74\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional18_74\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_97\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_97\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.1\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.11\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.12\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_119\ := false;
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_74\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.13\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_119\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional35_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_74\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional19_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.2\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.14\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.15\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.16\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.17\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.18\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_119\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional36_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_74\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional20_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.20\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.21\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.22\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.23\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.24\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.25\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.26\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_119\ := false;
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_74\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.27\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_119\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional37_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_74\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional21_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.4\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.28\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.29\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.30\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.31\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.32\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_119\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional38_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_74\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional22_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.33\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.5\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.34\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.35\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.36\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.37\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.38\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.39\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.40\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.42\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.43\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.44\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.45\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.46\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_119\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional39_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_74\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional23_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.47\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.48\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.49\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.6\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.7\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.50\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_119\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional40_119\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_74\ := to_signed(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional24_74\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.51\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.52\ := to_signed(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.53\ := to_signed(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.54\ := to_signed(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.55\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.56\ := to_signed(0, 32);
@@ -3464,7 +3464,7 @@ begin
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.58\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.59\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.60\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_119\ := to_unsigned(0, 64);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_74\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.61\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.62\ := to_unsigned(0, 64);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.63\ := to_unsigned(0, 64);
@@ -3477,11 +3477,11 @@ begin
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.70\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.71\ := false;
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.72\ := to_unsigned(0, 64);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_119\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional41_119\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_74\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional25_74\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.73\ := false;
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_155\ := to_unsigned(0, 32);
-                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_155\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_98\ := to_unsigned(0, 32);
+                \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_98\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.8\ := to_unsigned(0, 32);
                 \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.74\ := to_unsigned(0, 32);
             else 
@@ -3507,36 +3507,36 @@ begin
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.left\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.left.parameter.In\;
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.right\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.right.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object89;
+                        -- Posit32 object62;
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::MultiplyBits(System.UInt32,System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint leftBits_119;
+                        -- uint leftBits_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- leftBits_119 = left.PositBits;
+                        -- leftBits_74 = left.PositBits;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.left\.\PositBits\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.left\.\PositBits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint rightBits_119;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- rightBits_119 = right.PositBits;
-                        -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.right\.\PositBits\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint return_119;
+                        -- uint rightBits_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (leftBits_119 == 2147483648u || rightBits_119 == 2147483648u) {
-                        -- 	return_119 = 2147483648u;
-                        -- 	goto Exit_119;
+                        -- rightBits_74 = right.PositBits;
+                        -- 
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.right\.\PositBits\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- uint return_74;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (leftBits_74 == 2147483648u || rightBits_74 == 2147483648u) {
+                        -- 	return_74 = 2147483648u;
+                        -- 	goto Exit_74;
                         -- }
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.0\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\ = "10000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.0\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\ = "10000000000000000000000000000000";
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.1\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\ = "10000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.1\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\ = "10000000000000000000000000000000";
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.2\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.0\ or \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.1\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -3551,17 +3551,17 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.7866
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_3\ => 
-                        -- State for the label Exit_119.
+                        -- State for the label Exit_74.
                         -- The following section was transformed from the .NET statement below:
-                        -- object89 = new Posit32 (return_119, true);
+                        -- object62 = new Posit32 (return_74, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object89\.\IsNull\ := false;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object89\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object62\.\IsNull\ := false;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object62\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object89\;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object62\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_74\;
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_72\;
@@ -3569,13 +3569,13 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_4\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)(leftBits_119) == 0L || (long)(rightBits_119) == 0L) {
-                        -- 	return_119 = 0u;
-                        -- 	goto Exit_119;
+                        -- if ((long)(leftBits_74) == 0L || (long)(rightBits_74) == 0L) {
+                        -- 	return_74 = 0u;
+                        -- 	goto Exit_74;
                         -- }
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.3\ := signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\), 64)) = to_signed(0, 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.4\ := signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\), 64)) = to_signed(0, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.3\ := signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\), 64)) = to_signed(0, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.4\ := signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\), 64)) = to_signed(0, 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.5\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.3\ or \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.4\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -3593,17 +3593,17 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_119 = 2147483648u;
-                        -- 	goto Exit_119;
+                        -- 	return_74 = 2147483648u;
+                        -- 	goto Exit_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_119 = 2147483648u;
+                        -- return_74 = 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_119\ := "10000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_74\ := "10000000000000000000000000000000";
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_119;
+                        -- goto Exit_74;
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3616,39 +3616,39 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_7\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag_119;
+                        -- bool flag_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_119 = (long)((leftBits_119 & 0x80000000u)) != 0L;
+                        -- flag_74 = (long)((leftBits_74 & 0x80000000u)) != 0L;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.6\ := signed(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\ and "10000000000000000000000000000000", 64));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.6\ := signed(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\ and "10000000000000000000000000000000", 64));
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.7\ := signed(SmartResize(((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.6\)), 64)) /= to_signed(0, 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.7\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.7\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag2_119;
+                        -- bool flag2_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag2_119 = (long)((rightBits_119 & 0x80000000u)) != 0L;
+                        -- flag2_74 = (long)((rightBits_74 & 0x80000000u)) != 0L;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.8\ := signed(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\ and "10000000000000000000000000000000", 64));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.8\ := signed(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\ and "10000000000000000000000000000000", 64));
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_10\;
                         -- Clock cycles needed to complete this state (approximation): 0.6954
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_8\ => 
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_119 = 0u;
-                        -- 	goto Exit_119;
+                        -- 	return_74 = 0u;
+                        -- 	goto Exit_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_119 = 0u;
+                        -- return_74 = 0u;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_119\ := to_unsigned(0, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_74\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_119;
+                        -- goto Exit_74;
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3661,25 +3661,25 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_10\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.9\ := signed(SmartResize(((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.8\)), 64)) /= to_signed(0, 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.9\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num_119;
+                        -- ulong num_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional33_119;
+                        -- uint conditional17_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_119) {
+                        -- if (flag_74) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_153;
-                        -- 	bits_153 = leftBits_119;
-                        -- 	uint return_153;
-                        -- 	return_153 = (uint)((long)(~bits_153) + 1L);
+                        -- 	uint bits_96;
+                        -- 	bits_96 = leftBits_74;
+                        -- 	uint return_96;
+                        -- 	return_96 = (uint)((long)(~bits_96) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional33_119 = return_153;
+                        -- 	conditional17_74 = return_96;
                         -- } else {
-                        -- 	conditional33_119 = leftBits_119;
+                        -- 	conditional17_74 = leftBits_74;
                         -- }
                         -- 
 
@@ -3688,7 +3688,7 @@ begin
                         --     * The false branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_13\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_13\.
                         --     * Execution after either branch will continue in the following state: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\.
 
-                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_119\) then 
+                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_74\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_12\;
                         else 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_13\;
@@ -3697,27 +3697,27 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num_119 = (conditional33_119);
+                        -- num_74 = (conditional17_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_119\ := SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional33_119\), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_74\ := SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional17_74\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num2_119;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional34_119;
+                        -- ulong num2_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag2_119) {
+                        -- uint conditional18_74;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag2_74) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_154;
-                        -- 	bits_154 = rightBits_119;
-                        -- 	uint return_154;
-                        -- 	return_154 = (uint)((long)(~bits_154) + 1L);
+                        -- 	uint bits_97;
+                        -- 	bits_97 = rightBits_74;
+                        -- 	uint return_97;
+                        -- 	return_97 = (uint)((long)(~bits_97) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional34_119 = return_154;
+                        -- 	conditional18_74 = return_97;
                         -- } else {
-                        -- 	conditional34_119 = rightBits_119;
+                        -- 	conditional18_74 = rightBits_74;
                         -- }
                         -- 
 
@@ -3726,7 +3726,7 @@ begin
                         --     * The false branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_16\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_16\.
                         --     * Execution after either branch will continue in the following state: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\.
 
-                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_119\) then 
+                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_74\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_15\;
                         else 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_16\;
@@ -3738,12 +3738,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_153;
-                        -- 	bits_153 = leftBits_119;
-                        -- 	uint return_153;
-                        -- 	return_153 = (uint)((long)(~bits_153) + 1L);
+                        -- 	uint bits_96;
+                        -- 	bits_96 = leftBits_74;
+                        -- 	uint return_96;
+                        -- 	return_96 = (uint)((long)(~bits_96) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional33_119 = return_153;
+                        -- 	conditional17_74 = return_96;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -3751,26 +3751,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_153;
+                        -- uint bits_96;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_153 = leftBits_119;
+                        -- bits_96 = leftBits_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_153\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_96\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_153;
+                        -- uint return_96;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_153 = (uint)((long)(~bits_153) + 1L);
+                        -- return_96 = (uint)((long)(~bits_96) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.0\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_153\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.0\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_96\);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.10\ := SmartResize(unsigned(signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.0\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_153\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.10\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_96\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.10\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional33_119 = return_153;
+                        -- conditional17_74 = return_96;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional33_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_153\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional17_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_96\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_10\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_12\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\;
@@ -3780,13 +3780,13 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional33_119 = leftBits_119;
+                        -- 	conditional17_74 = leftBits_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional33_119 = leftBits_119;
+                        -- conditional17_74 = leftBits_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional33_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional17_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.leftBits_74\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_10\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_13\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\;
@@ -3795,37 +3795,37 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_119 = (conditional34_119);
+                        -- num2_74 = (conditional18_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_119\ := SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional34_119\), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_74\ := SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional18_74\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_119;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3_119 = num_119 << 33;
-                        -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.12\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_119\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.12\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag3_119;
+                        -- ulong num3_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_119 = num3_119 >= 9223372036854775808uL;
+                        -- num3_74 = num_74 << 33;
+                        -- 
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.12\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num_74\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.12\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag3_74;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag3_74 = num3_74 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.13\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.13\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.13\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num4_119;
+                        -- ulong num4_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional35_119;
+                        -- ulong conditional19_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_119) {
-                        -- 	conditional35_119 = (~num3_119);
+                        -- if (flag3_74) {
+                        -- 	conditional19_74 = (~num3_74);
                         -- } else {
-                        -- 	conditional35_119 = num3_119;
+                        -- 	conditional19_74 = num3_74;
                         -- }
                         -- 
 
@@ -3834,7 +3834,7 @@ begin
                         --     * The false branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_19\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_19\.
                         --     * Execution after either branch will continue in the following state: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\.
 
-                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_119\) then 
+                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_74\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_18\;
                         else 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_19\;
@@ -3846,12 +3846,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_154;
-                        -- 	bits_154 = rightBits_119;
-                        -- 	uint return_154;
-                        -- 	return_154 = (uint)((long)(~bits_154) + 1L);
+                        -- 	uint bits_97;
+                        -- 	bits_97 = rightBits_74;
+                        -- 	uint return_97;
+                        -- 	return_97 = (uint)((long)(~bits_97) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional34_119 = return_154;
+                        -- 	conditional18_74 = return_97;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -3859,26 +3859,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_154;
+                        -- uint bits_97;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_154 = rightBits_119;
+                        -- bits_97 = rightBits_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_154\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_97\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_154;
+                        -- uint return_97;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_154 = (uint)((long)(~bits_154) + 1L);
+                        -- return_97 = (uint)((long)(~bits_97) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.1\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_154\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.1\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_97\);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.11\ := SmartResize(unsigned(signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.1\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_154\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.11\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_97\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.11\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional34_119 = return_154;
+                        -- conditional18_74 = return_97;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional34_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_154\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional18_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_97\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_15\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\;
@@ -3888,13 +3888,13 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional34_119 = rightBits_119;
+                        -- 	conditional18_74 = rightBits_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional34_119 = rightBits_119;
+                        -- conditional18_74 = rightBits_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional34_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional18_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.rightBits_74\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_11\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_16\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\;
@@ -3903,20 +3903,20 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_119 = (conditional35_119);
+                        -- num4_74 = (conditional19_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional35_119\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional19_74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num5_119;
+                        -- int num5_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_119 = 0;
+                        -- num5_74 = 0;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\ := to_signed(0, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num4_119 < 9223372036854775808uL) {
-                        -- 	num4_119 = num4_119 << 1;
-                        -- 	num5_119 = num5_119 + 1;
+                        -- while (num4_74 < 9223372036854775808uL) {
+                        -- 	num4_74 = num4_74 << 1;
+                        -- 	num5_74 = num5_74 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -3926,14 +3926,14 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional35_119 = (~num3_119);
+                        -- 	conditional19_74 = (~num3_74);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional35_119 = (~num3_119);
+                        -- conditional19_74 = (~num3_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.2\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional35_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.2\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.2\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional19_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_18\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\;
@@ -3943,13 +3943,13 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional35_119 = num3_119;
+                        -- 	conditional19_74 = num3_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional35_119 = num3_119;
+                        -- conditional19_74 = num3_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional35_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional19_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_14\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_19\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\;
@@ -3959,21 +3959,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.14\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_119\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.14\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_74\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.14\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num4_119 = num4_119 << 1;
-                            -- 	num5_119 = num5_119 + 1;
+                            -- 	num4_74 = num4_74 << 1;
+                            -- 	num5_74 = num5_74 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_119 = num4_119 << 1;
+                            -- num4_74 = num4_74 << 1;
                             -- 
-                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.15\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_119\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.15\;
+                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.15\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_74\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num4_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.15\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num5_119 = num5_119 + 1;
+                            -- num5_74 = num5_74 + 1;
                             -- 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_22\;
                         else 
@@ -3983,18 +3983,18 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_21\ => 
                         -- State after the while loop which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num6_119;
+                        -- ulong num6_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_119 = num3_119 << num5_119 + 1;
+                        -- num6_74 = num3_74 << num5_74 + 1;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.17\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\ + to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.17\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\ + to_signed(1, 32);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_22\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.16\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\ + to_signed(1, 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.16\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.16\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\ + to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.16\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_17\ if the loop wasn't exited with a state change.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_22\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_20\;
@@ -4002,19 +4002,19 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.18\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_119\, to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.17\, 6)))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.18\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.18\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num3_74\, to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.17\, 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.18\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7_119;
+                        -- int num7_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional36_119;
+                        -- int conditional20_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_119) {
-                        -- 	conditional36_119 = (num5_119 - 1);
+                        -- if (flag3_74) {
+                        -- 	conditional20_74 = (num5_74 - 1);
                         -- } else {
-                        -- 	conditional36_119 = (-num5_119);
+                        -- 	conditional20_74 = (-num5_74);
                         -- }
                         -- 
 
@@ -4023,7 +4023,7 @@ begin
                         --     * The false branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_26\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_26\.
                         --     * Execution after either branch will continue in the following state: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_24\.
 
-                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_119\) then 
+                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag3_74\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_25\;
                         else 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_26\;
@@ -4032,24 +4032,24 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_24\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_119 = ((conditional36_119) << 2) + (int)(num6_119 >> 62);
+                        -- num7_74 = ((conditional20_74) << 2) + (int)(num6_74 >> 62);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.20\ := shift_left((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional36_119\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.21\ := signed(SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_119\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.20\ := shift_left((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional20_74\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.21\ := signed(SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_74\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_25\ => 
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional36_119 = (num5_119 - 1);
+                        -- 	conditional20_74 = (num5_74 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional36_119 = (num5_119 - 1);
+                        -- conditional20_74 = (num5_74 - 1);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.19\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\ - to_signed(1, 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional36_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.19\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.19\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\ - to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional20_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.19\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_25\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_24\;
@@ -4059,14 +4059,14 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional36_119 = (-num5_119);
+                        -- 	conditional20_74 = (-num5_74);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional36_119 = (-num5_119);
+                        -- conditional20_74 = (-num5_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.3\ := -\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_119\;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional36_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.3\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.3\ := -\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num5_74\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional20_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_23\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_26\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_24\;
@@ -4075,53 +4075,53 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_27\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.22\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.20\) + (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.21\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.22\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num8_119;
+                        -- ulong num8_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_119 = (ulong)(1073741824uL | (num6_119 << 2 >> 34));
+                        -- num8_74 = (ulong)(1073741824uL | (num6_74 << 2 >> 34));
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.23\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_119\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.23\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num6_74\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.24\ := SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.23\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_28\;
                         -- Clock cycles needed to complete this state (approximation): 0.984
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_28\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.25\ := to_unsigned(1073741824, 64) or (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.24\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.25\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.25\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num9_119;
+                        -- ulong num9_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_119 = num2_119 << 33;
+                        -- num9_74 = num2_74 << 33;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.26\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_119\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.26\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.26\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num2_74\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag4_119;
+                        -- bool flag4_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag4_119 = num9_119 >= 9223372036854775808uL;
+                        -- flag4_74 = num9_74 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\;
                         -- Clock cycles needed to complete this state (approximation): 0.36615
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.27\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.27\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.27\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.27\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num10_119;
+                        -- ulong num10_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional37_119;
+                        -- ulong conditional21_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_119) {
-                        -- 	conditional37_119 = (~num9_119);
+                        -- if (flag4_74) {
+                        -- 	conditional21_74 = (~num9_74);
                         -- } else {
-                        -- 	conditional37_119 = num9_119;
+                        -- 	conditional21_74 = num9_74;
                         -- }
                         -- 
 
@@ -4130,7 +4130,7 @@ begin
                         --     * The false branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_32\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_32\.
                         --     * Execution after either branch will continue in the following state: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\.
 
-                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_119\) then 
+                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_74\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_31\;
                         else 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_32\;
@@ -4139,20 +4139,20 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_119 = (conditional37_119);
+                        -- num10_74 = (conditional21_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional37_119\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional21_74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num11_119;
+                        -- int num11_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_119 = 0;
+                        -- num11_74 = 0;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\ := to_signed(0, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num10_119 < 9223372036854775808uL) {
-                        -- 	num10_119 = num10_119 << 1;
-                        -- 	num11_119 = num11_119 + 1;
+                        -- while (num10_74 < 9223372036854775808uL) {
+                        -- 	num10_74 = num10_74 << 1;
+                        -- 	num11_74 = num11_74 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -4162,14 +4162,14 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional37_119 = (~num9_119);
+                        -- 	conditional21_74 = (~num9_74);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional37_119 = (~num9_119);
+                        -- conditional21_74 = (~num9_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.4\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional37_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.4\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.4\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional21_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.4\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_31\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\;
@@ -4179,13 +4179,13 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional37_119 = num9_119;
+                        -- 	conditional21_74 = num9_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional37_119 = num9_119;
+                        -- conditional21_74 = num9_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional37_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional21_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_29\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_32\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\;
@@ -4195,21 +4195,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.28\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_119\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.28\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_74\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.28\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num10_119 = num10_119 << 1;
-                            -- 	num11_119 = num11_119 + 1;
+                            -- 	num10_74 = num10_74 << 1;
+                            -- 	num11_74 = num11_74 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num10_119 = num10_119 << 1;
+                            -- num10_74 = num10_74 << 1;
                             -- 
-                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.29\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_119\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.29\;
+                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.29\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_74\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num10_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.29\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num11_119 = num11_119 + 1;
+                            -- num11_74 = num11_74 + 1;
                             -- 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_35\;
                         else 
@@ -4219,18 +4219,18 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_34\ => 
                         -- State after the while loop which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num12_119;
+                        -- ulong num12_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_119 = num9_119 << num11_119 + 1;
+                        -- num12_74 = num9_74 << num11_74 + 1;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.31\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\ + to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.31\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\ + to_signed(1, 32);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\;
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_35\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.30\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\ + to_signed(1, 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.30\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.30\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\ + to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.30\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_30\ if the loop wasn't exited with a state change.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_35\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_33\;
@@ -4238,19 +4238,19 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.32\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_119\, to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.31\, 6)))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.32\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.32\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num9_74\, to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.31\, 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.32\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num13_119;
+                        -- int num13_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional38_119;
+                        -- int conditional22_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_119) {
-                        -- 	conditional38_119 = (num11_119 - 1);
+                        -- if (flag4_74) {
+                        -- 	conditional22_74 = (num11_74 - 1);
                         -- } else {
-                        -- 	conditional38_119 = (-num11_119);
+                        -- 	conditional22_74 = (-num11_74);
                         -- }
                         -- 
 
@@ -4259,7 +4259,7 @@ begin
                         --     * The false branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_39\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_39\.
                         --     * Execution after either branch will continue in the following state: \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_37\.
 
-                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_119\) then 
+                        if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag4_74\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_38\;
                         else 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_39\;
@@ -4268,24 +4268,24 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_37\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_119 = ((conditional38_119) << 2) + (int)(num12_119 >> 62);
+                        -- num13_74 = ((conditional22_74) << 2) + (int)(num12_74 >> 62);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.34\ := shift_left((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional38_119\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.35\ := signed(SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_119\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.34\ := shift_left((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional22_74\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.35\ := signed(SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_74\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_40\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_38\ => 
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional38_119 = (num11_119 - 1);
+                        -- 	conditional22_74 = (num11_74 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional38_119 = (num11_119 - 1);
+                        -- conditional22_74 = (num11_74 - 1);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.33\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\ - to_signed(1, 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional38_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.33\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.33\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\ - to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional22_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.33\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_38\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_37\;
@@ -4295,14 +4295,14 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional38_119 = (-num11_119);
+                        -- 	conditional22_74 = (-num11_74);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional38_119 = (-num11_119);
+                        -- conditional22_74 = (-num11_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.5\ := -\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_119\;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional38_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.5\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.5\ := -\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num11_74\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional22_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.5\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_36\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_39\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_37\;
@@ -4311,92 +4311,92 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_40\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.36\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.34\) + (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.35\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.36\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.36\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num14_119;
+                        -- ulong num14_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_119 = (ulong)(1073741824uL | (num12_119 << 2 >> 34));
+                        -- num14_74 = (ulong)(1073741824uL | (num12_74 << 2 >> 34));
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.37\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_119\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.37\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num12_74\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.38\ := SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.37\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_41\;
                         -- Clock cycles needed to complete this state (approximation): 0.984
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_41\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.39\ := to_unsigned(1073741824, 64) or (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.38\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.39\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.39\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num15_119;
+                        -- ulong num15_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_119 = num8_119 * num14_119;
+                        -- num15_74 = num8_74 * num14_74;
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_42\;
                         -- Clock cycles needed to complete this state (approximation): 0.2229
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_42\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.40\ := SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_119\ * \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_119\, 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.40\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.40\ := SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num8_74\ * \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num14_74\, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.40\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num16_119;
+                        -- int num16_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_119 = (int)(num15_119 >> 61);
+                        -- num16_74 = (int)(num15_74 >> 61);
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_43\;
                         -- Clock cycles needed to complete this state (approximation): 0.82035
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_43\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.41\ := signed(SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_119\, to_integer(unsigned(SmartResize(to_signed(61, 32), 6) and "111111"))), 32));
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.41\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.41\ := signed(SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_74\, to_integer(unsigned(SmartResize(to_signed(61, 32), 6) and "111111"))), 32));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.41\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num17_119;
+                        -- int num17_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_119 = num7_119 + num13_119 + num16_119;
+                        -- num17_74 = num7_74 + num13_74 + num16_74;
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_44\;
                         -- Clock cycles needed to complete this state (approximation): 0.62655
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_44\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.42\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_119\ + \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_119\;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.43\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.42\ + \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_119\;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.43\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.42\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num7_74\ + \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num13_74\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.43\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.42\ + \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_74\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.43\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num18_119;
+                        -- ulong num18_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_119 >= 120) {
-                        -- 	num18_119 = 2147483647uL;
-                        -- } else if (num17_119 < -120) {
-                        -- 	num18_119 = 1uL;
+                        -- if (num17_74 >= 120) {
+                        -- 	num18_74 = 2147483647uL;
+                        -- } else if (num17_74 < -120) {
+                        -- 	num18_74 = 1uL;
                         -- } else {
-                        -- 	int num19_119;
-                        -- 	num19_119 = num17_119 >> 2;
-                        -- 	ulong num20_119;
-                        -- 	ulong conditional39_119;
-                        -- 	if ((num19_119 >= 0)) {
-                        -- 		conditional39_119 = (~(18446744073709551615uL >> num19_119 + 1));
+                        -- 	int num19_74;
+                        -- 	num19_74 = num17_74 >> 2;
+                        -- 	ulong num20_74;
+                        -- 	ulong conditional23_74;
+                        -- 	if ((num19_74 >= 0)) {
+                        -- 		conditional23_74 = (~(18446744073709551615uL >> num19_74 + 1));
                         -- 	} else {
-                        -- 		conditional39_119 = (9223372036854775808uL >> -num19_119);
+                        -- 		conditional23_74 = (9223372036854775808uL >> -num19_74);
                         -- 	}
-                        -- 	num20_119 = (conditional39_119);
-                        -- 	int num21_119;
-                        -- 	int conditional40_119;
-                        -- 	if ((num19_119 >= 0)) {
-                        -- 		conditional40_119 = (num19_119 + 2);
+                        -- 	num20_74 = (conditional23_74);
+                        -- 	int num21_74;
+                        -- 	int conditional24_74;
+                        -- 	if ((num19_74 >= 0)) {
+                        -- 		conditional24_74 = (num19_74 + 2);
                         -- 	} else {
-                        -- 		conditional40_119 = (1 - num19_119);
+                        -- 		conditional24_74 = (1 - num19_74);
                         -- 	}
-                        -- 	num21_119 = (conditional40_119);
-                        -- 	ulong num22_119;
-                        -- 	num22_119 = (ulong)((long)(num17_119 & 3) << 62) | (((num15_119 << 3 - num16_119) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num23_119;
-                        -- 	num23_119 = num20_119 | (num22_119 >> num21_119);
-                        -- 	num18_119 = num23_119 >> 33;
-                        -- 	if ((num23_119 & 4294967296uL) != 0uL && ((num23_119 & 4294967295uL) != 0uL || (num18_119 & 1uL) != 0uL)) {
-                        -- 		num18_119 = (ulong)(num18_119 + 1uL);
+                        -- 	num21_74 = (conditional24_74);
+                        -- 	ulong num22_74;
+                        -- 	num22_74 = (ulong)((long)(num17_74 & 3) << 62) | (((num15_74 << 3 - num16_74) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num23_74;
+                        -- 	num23_74 = num20_74 | (num22_74 >> num21_74);
+                        -- 	num18_74 = num23_74 >> 33;
+                        -- 	if ((num23_74 & 4294967296uL) != 0uL && ((num23_74 & 4294967295uL) != 0uL || (num18_74 & 1uL) != 0uL)) {
+                        -- 		num18_74 = (ulong)(num18_74 + 1uL);
                         -- 	}
                         -- }
                         -- 
@@ -4404,7 +4404,7 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.7962
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_45\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.44\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\ >= to_signed(120, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.44\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\ >= to_signed(120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_47\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_47\.
@@ -4420,30 +4420,30 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_46\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num24_119;
+                        -- uint num24_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num24_119 = (uint)num18_119;
+                        -- num24_74 = (uint)num18_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_119\ := SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_74\ := SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional41_119;
+                        -- uint conditional25_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((flag_119 != flag2_119)) {
+                        -- if ((flag_74 != flag2_74)) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_155;
-                        -- 	bits_155 = num24_119;
-                        -- 	uint return_155;
-                        -- 	return_155 = (uint)((long)(~bits_155) + 1L);
+                        -- 	uint bits_98;
+                        -- 	bits_98 = num24_74;
+                        -- 	uint return_98;
+                        -- 	return_98 = (uint)((long)(~bits_98) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional41_119 = return_155;
+                        -- 	conditional25_74 = return_98;
                         -- } else {
-                        -- 	conditional41_119 = num24_119;
+                        -- 	conditional25_74 = num24_74;
                         -- }
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.73\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_119\ /= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.73\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag_74\ /= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.flag2_74\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_70\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_70\.
@@ -4460,13 +4460,13 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_119 = 2147483647uL;
+                        -- 	num18_74 = 2147483647uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_119 = 2147483647uL;
+                        -- num18_74 = 2147483647uL;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ := to_unsigned(2147483647, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ := to_unsigned(2147483647, 64);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_45\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_47\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_46\;
@@ -4475,38 +4475,38 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_48\ => 
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_119 < -120) {
-                        -- 	num18_119 = 1uL;
+                        -- if (num17_74 < -120) {
+                        -- 	num18_74 = 1uL;
                         -- } else {
-                        -- 	int num19_119;
-                        -- 	num19_119 = num17_119 >> 2;
-                        -- 	ulong num20_119;
-                        -- 	ulong conditional39_119;
-                        -- 	if ((num19_119 >= 0)) {
-                        -- 		conditional39_119 = (~(18446744073709551615uL >> num19_119 + 1));
+                        -- 	int num19_74;
+                        -- 	num19_74 = num17_74 >> 2;
+                        -- 	ulong num20_74;
+                        -- 	ulong conditional23_74;
+                        -- 	if ((num19_74 >= 0)) {
+                        -- 		conditional23_74 = (~(18446744073709551615uL >> num19_74 + 1));
                         -- 	} else {
-                        -- 		conditional39_119 = (9223372036854775808uL >> -num19_119);
+                        -- 		conditional23_74 = (9223372036854775808uL >> -num19_74);
                         -- 	}
-                        -- 	num20_119 = (conditional39_119);
-                        -- 	int num21_119;
-                        -- 	int conditional40_119;
-                        -- 	if ((num19_119 >= 0)) {
-                        -- 		conditional40_119 = (num19_119 + 2);
+                        -- 	num20_74 = (conditional23_74);
+                        -- 	int num21_74;
+                        -- 	int conditional24_74;
+                        -- 	if ((num19_74 >= 0)) {
+                        -- 		conditional24_74 = (num19_74 + 2);
                         -- 	} else {
-                        -- 		conditional40_119 = (1 - num19_119);
+                        -- 		conditional24_74 = (1 - num19_74);
                         -- 	}
-                        -- 	num21_119 = (conditional40_119);
-                        -- 	ulong num22_119;
-                        -- 	num22_119 = (ulong)((long)(num17_119 & 3) << 62) | (((num15_119 << 3 - num16_119) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num23_119;
-                        -- 	num23_119 = num20_119 | (num22_119 >> num21_119);
-                        -- 	num18_119 = num23_119 >> 33;
-                        -- 	if ((num23_119 & 4294967296uL) != 0uL && ((num23_119 & 4294967295uL) != 0uL || (num18_119 & 1uL) != 0uL)) {
-                        -- 		num18_119 = (ulong)(num18_119 + 1uL);
+                        -- 	num21_74 = (conditional24_74);
+                        -- 	ulong num22_74;
+                        -- 	num22_74 = (ulong)((long)(num17_74 & 3) << 62) | (((num15_74 << 3 - num16_74) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num23_74;
+                        -- 	num23_74 = num20_74 | (num22_74 >> num21_74);
+                        -- 	num18_74 = num23_74 >> 33;
+                        -- 	if ((num23_74 & 4294967296uL) != 0uL && ((num23_74 & 4294967295uL) != 0uL || (num18_74 & 1uL) != 0uL)) {
+                        -- 		num18_74 = (ulong)(num18_74 + 1uL);
                         -- 	}
                         -- }
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.45\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\ < to_signed(-120, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.45\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\ < to_signed(-120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_50\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_50\.
@@ -4530,13 +4530,13 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_119 = 1uL;
+                        -- 	num18_74 = 1uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_119 = 1uL;
+                        -- num18_74 = 1uL;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ := to_unsigned(1, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ := to_unsigned(1, 64);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_48\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_50\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_49\;
@@ -4546,56 +4546,56 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num19_119;
-                        -- 	num19_119 = num17_119 >> 2;
-                        -- 	ulong num20_119;
-                        -- 	ulong conditional39_119;
-                        -- 	if ((num19_119 >= 0)) {
-                        -- 		conditional39_119 = (~(18446744073709551615uL >> num19_119 + 1));
+                        -- 	int num19_74;
+                        -- 	num19_74 = num17_74 >> 2;
+                        -- 	ulong num20_74;
+                        -- 	ulong conditional23_74;
+                        -- 	if ((num19_74 >= 0)) {
+                        -- 		conditional23_74 = (~(18446744073709551615uL >> num19_74 + 1));
                         -- 	} else {
-                        -- 		conditional39_119 = (9223372036854775808uL >> -num19_119);
+                        -- 		conditional23_74 = (9223372036854775808uL >> -num19_74);
                         -- 	}
-                        -- 	num20_119 = (conditional39_119);
-                        -- 	int num21_119;
-                        -- 	int conditional40_119;
-                        -- 	if ((num19_119 >= 0)) {
-                        -- 		conditional40_119 = (num19_119 + 2);
+                        -- 	num20_74 = (conditional23_74);
+                        -- 	int num21_74;
+                        -- 	int conditional24_74;
+                        -- 	if ((num19_74 >= 0)) {
+                        -- 		conditional24_74 = (num19_74 + 2);
                         -- 	} else {
-                        -- 		conditional40_119 = (1 - num19_119);
+                        -- 		conditional24_74 = (1 - num19_74);
                         -- 	}
-                        -- 	num21_119 = (conditional40_119);
-                        -- 	ulong num22_119;
-                        -- 	num22_119 = (ulong)((long)(num17_119 & 3) << 62) | (((num15_119 << 3 - num16_119) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num23_119;
-                        -- 	num23_119 = num20_119 | (num22_119 >> num21_119);
-                        -- 	num18_119 = num23_119 >> 33;
-                        -- 	if ((num23_119 & 4294967296uL) != 0uL && ((num23_119 & 4294967295uL) != 0uL || (num18_119 & 1uL) != 0uL)) {
-                        -- 		num18_119 = (ulong)(num18_119 + 1uL);
+                        -- 	num21_74 = (conditional24_74);
+                        -- 	ulong num22_74;
+                        -- 	num22_74 = (ulong)((long)(num17_74 & 3) << 62) | (((num15_74 << 3 - num16_74) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num23_74;
+                        -- 	num23_74 = num20_74 | (num22_74 >> num21_74);
+                        -- 	num18_74 = num23_74 >> 33;
+                        -- 	if ((num23_74 & 4294967296uL) != 0uL && ((num23_74 & 4294967295uL) != 0uL || (num18_74 & 1uL) != 0uL)) {
+                        -- 		num18_74 = (ulong)(num18_74 + 1uL);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num19_119;
+                        -- int num19_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num19_119 = num17_119 >> 2;
+                        -- num19_74 = num17_74 >> 2;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.46\ := shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.46\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.46\ := shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.46\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num20_119;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional39_119;
+                        -- ulong num20_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_119 >= 0)) {
-                        -- 	conditional39_119 = (~(18446744073709551615uL >> num19_119 + 1));
+                        -- ulong conditional23_74;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_74 >= 0)) {
+                        -- 	conditional23_74 = (~(18446744073709551615uL >> num19_74 + 1));
                         -- } else {
-                        -- 	conditional39_119 = (9223372036854775808uL >> -num19_119);
+                        -- 	conditional23_74 = (9223372036854775808uL >> -num19_74);
                         -- }
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.47\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\ >= to_signed(0, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.47\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_53\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_54\.
@@ -4611,23 +4611,23 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num20_119 = (conditional39_119);
+                        -- num20_74 = (conditional23_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional39_119\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional23_74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num21_119;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional40_119;
+                        -- int num21_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_119 >= 0)) {
-                        -- 	conditional40_119 = (num19_119 + 2);
+                        -- int conditional24_74;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_74 >= 0)) {
+                        -- 	conditional24_74 = (num19_74 + 2);
                         -- } else {
-                        -- 	conditional40_119 = (1 - num19_119);
+                        -- 	conditional24_74 = (1 - num19_74);
                         -- }
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.51\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\ >= to_signed(0, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.51\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_58\ and ends in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_58\.
@@ -4644,21 +4644,21 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional39_119 = (~(18446744073709551615uL >> num19_119 + 1));
+                        -- 	conditional23_74 = (~(18446744073709551615uL >> num19_74 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional39_119 = (~(18446744073709551615uL >> num19_119 + 1));
+                        -- conditional23_74 = (~(18446744073709551615uL >> num19_74 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.48\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\ + to_signed(1, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.48\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\ + to_signed(1, 32);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_54\;
                         -- Clock cycles needed to complete this state (approximation): 0.60015
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_54\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.49\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.48\, 6) and "111111"))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.6\ := not((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.49\));
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional39_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.6\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional23_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.6\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_51\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_54\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\;
@@ -4668,20 +4668,20 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional39_119 = (9223372036854775808uL >> -num19_119);
+                        -- 	conditional23_74 = (9223372036854775808uL >> -num19_74);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional39_119 = (9223372036854775808uL >> -num19_119);
+                        -- conditional23_74 = (9223372036854775808uL >> -num19_74);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.7\ := -\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.7\ := -\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\;
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_56\;
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_56\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.50\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.7\, 6) and "111111"))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional39_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.50\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional23_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.50\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_51\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_56\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\;
@@ -4690,32 +4690,32 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_57\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num21_119 = (conditional40_119);
+                        -- num21_74 = (conditional24_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional40_119\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional24_74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num22_119;
+                        -- ulong num22_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num22_119 = (ulong)((long)(num17_119 & 3) << 62) | (((num15_119 << 3 - num16_119) & 9223372036854775807uL) >> 1);
+                        -- num22_74 = (ulong)((long)(num17_74 & 3) << 62) | (((num15_74 << 3 - num16_74) & 9223372036854775807uL) >> 1);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.54\ := SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_119\ and to_signed(3, 32), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.54\ := SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num17_74\ and to_signed(3, 32), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.55\ := SmartResize(unsigned(shift_left((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.54\), to_integer(unsigned(SmartResize(to_signed(62, 32), 6))))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.56\ := to_signed(3, 32) - \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.56\ := to_signed(3, 32) - \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num16_74\;
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_60\;
                         -- Clock cycles needed to complete this state (approximation): 0.5865
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_58\ => 
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional40_119 = (num19_119 + 2);
+                        -- 	conditional24_74 = (num19_74 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional40_119 = (num19_119 + 2);
+                        -- conditional24_74 = (num19_74 + 2);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.52\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\ + to_signed(2, 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional40_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.52\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.52\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\ + to_signed(2, 32);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional24_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.52\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_58\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_57\;
@@ -4725,14 +4725,14 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional40_119 = (1 - num19_119);
+                        -- 	conditional24_74 = (1 - num19_74);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional40_119 = (1 - num19_119);
+                        -- conditional24_74 = (1 - num19_74);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_119\;
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional40_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.53\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num19_74\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional24_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.53\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_52\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_59\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_57\;
@@ -4740,7 +4740,7 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3564
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_60\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.57\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_119\, to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.56\, 6)))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.57\ := SmartResize(shift_left(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num15_74\, to_integer(unsigned(SmartResize(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.56\, 6)))), 64);
                         -- Since the integer literal 9223372036854775807 was out of the VHDL integer range it was substituted with a binary literal (111111111111111111111111111111111111111111111111111111111111111).
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.58\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.57\) and "0111111111111111111111111111111111111111111111111111111111111111";
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_61\;
@@ -4749,32 +4749,32 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.59\ := SmartResize(shift_right((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.58\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111"))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.60\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.55\) or (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.59\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.60\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.60\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num23_119;
+                        -- ulong num23_74;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num23_119 = num20_119 | (num22_119 >> num21_119);
+                        -- num23_74 = num20_74 | (num22_74 >> num21_74);
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_62\;
                         -- Clock cycles needed to complete this state (approximation): 0.6897
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_62\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.61\ := SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_119\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_119\, 64), 6) and "111111"))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.61\ := SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num22_74\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num21_74\, 64), 6) and "111111"))), 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_63\;
                         -- Clock cycles needed to complete this state (approximation): 0.8055
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_63\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.62\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_119\ or (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.61\);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.62\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.62\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num20_74\ or (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.61\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.62\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_119 = num23_119 >> 33;
+                        -- num18_74 = num23_74 >> 33;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.63\ := SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_119\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.63\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.63\ := SmartResize(shift_right(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_74\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.63\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num23_119 & 4294967296uL) != 0uL && ((num23_119 & 4294967295uL) != 0uL || (num18_119 & 1uL) != 0uL)) {
-                        -- 	num18_119 = (ulong)(num18_119 + 1uL);
+                        -- if ((num23_74 & 4294967296uL) != 0uL && ((num23_74 & 4294967295uL) != 0uL || (num18_74 & 1uL) != 0uL)) {
+                        -- 	num18_74 = (ulong)(num18_74 + 1uL);
                         -- }
                         -- 
                         -- Since the integer literal 4294967296 was out of the VHDL integer range it was substituted with a binary literal (100000000000000000000000000000000).
@@ -4782,16 +4782,16 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.9195
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_64\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.64\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_119\ and "0000000000000000000000000000000100000000000000000000000000000000";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.64\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_74\ and "0000000000000000000000000000000100000000000000000000000000000000";
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.65\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.64\) /= to_unsigned(0, 64);
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.66\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_119\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.66\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num23_74\ and "0000000000000000000000000000000011111111111111111111111111111111";
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_65\;
                         -- Clock cycles needed to complete this state (approximation): 0.882
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_65\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.67\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.66\) /= to_unsigned(0, 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.68\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ and to_unsigned(1, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.68\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ and to_unsigned(1, 64);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_66\;
                         -- Clock cycles needed to complete this state (approximation): 0.6591
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_66\ => 
@@ -4822,14 +4822,14 @@ begin
                         -- True branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_66\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_119 = (ulong)(num18_119 + 1uL);
+                        -- 	num18_74 = (ulong)(num18_74 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_119 = (ulong)(num18_119 + 1uL);
+                        -- num18_74 = (ulong)(num18_74 + 1uL);
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.72\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ + to_unsigned(1, 64);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_119\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.72\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.72\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ + to_unsigned(1, 64);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num18_74\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.72\);
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_66\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_68\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_67\;
@@ -4838,11 +4838,11 @@ begin
                     when \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_69\ => 
                         -- State after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_119 = conditional41_119;
+                        -- return_74 = conditional25_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional41_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional25_74\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_119:
+                        -- Exit_74:
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::MultiplyBits(System.UInt32,System.UInt32).
                         -- 
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_3\;
@@ -4853,12 +4853,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_155;
-                        -- 	bits_155 = num24_119;
-                        -- 	uint return_155;
-                        -- 	return_155 = (uint)((long)(~bits_155) + 1L);
+                        -- 	uint bits_98;
+                        -- 	bits_98 = num24_74;
+                        -- 	uint return_98;
+                        -- 	return_98 = (uint)((long)(~bits_98) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
-                        -- 	conditional41_119 = return_155;
+                        -- 	conditional25_74 = return_98;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -4866,26 +4866,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_155;
+                        -- uint bits_98;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_155 = num24_119;
+                        -- bits_98 = num24_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_155\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_98\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_74\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_155;
+                        -- uint return_98;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_155 = (uint)((long)(~bits_155) + 1L);
+                        -- return_98 = (uint)((long)(~bits_98) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.8\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_155\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.8\ := not(\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.bits_98\);
                         \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.74\ := SmartResize(unsigned(signed(SmartResize((\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.unaryOperationResult.8\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_155\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.74\);
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_98\ := (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.binaryOperationResult.74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional41_119 = return_155;
+                        -- conditional25_74 = return_98;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional41_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_155\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional25_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return_98\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_46\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_70\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_69\;
@@ -4895,13 +4895,13 @@ begin
                         -- False branch of the if-else started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional41_119 = num24_119;
+                        -- 	conditional25_74 = num24_74;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional41_119 = num24_119;
+                        -- conditional25_74 = num24_74;
                         -- 
-                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional41_119\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_119\;
+                        \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.conditional25_74\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.num24_74\;
                         -- Going to the state after the if-else which was started in state \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_46\.
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_71\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_69\;
@@ -4911,11 +4911,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object89\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object62\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object89;
+                            -- return object62;
                             -- 
-                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return\ <= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object89\;
+                            \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.return\ <= \Posit32 Posit32::op_Multiply(Posit32,Posit32).0.object62\;
                             \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Multiply(Posit32,Posit32).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4932,7 +4932,7 @@ begin
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.this\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit32E2::.ctor(UInt32,Boolean).0.conditional42\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2::.ctor(UInt32,Boolean).0.conditional30\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -4941,7 +4941,7 @@ begin
                 \Posit32E2::.ctor(UInt32,Boolean).0._State\ := \Posit32E2::.ctor(UInt32,Boolean).0._State_0\;
                 \Posit32E2::.ctor(UInt32,Boolean).0.bits\ := to_unsigned(0, 32);
                 \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\ := false;
-                \Posit32E2::.ctor(UInt32,Boolean).0.conditional42\ := to_unsigned(0, 32);
+                \Posit32E2::.ctor(UInt32,Boolean).0.conditional30\ := to_unsigned(0, 32);
             else 
                 case \Posit32E2::.ctor(UInt32,Boolean).0._State\ is 
                     when \Posit32E2::.ctor(UInt32,Boolean).0._State_0\ => 
@@ -4968,16 +4968,16 @@ begin
                         \Posit32E2::.ctor(UInt32,Boolean).0.bits\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits.parameter.In\;
                         \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\ := \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional42;
+                        -- uint conditional30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional42 = bits;
+                        -- conditional30 = bits;
                         -- 
-                        \Posit32E2::.ctor(UInt32,Boolean).0.conditional42\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits\;
+                        \Posit32E2::.ctor(UInt32,Boolean).0.conditional30\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional42);
+                        -- @this.PositBits = (conditional30);
                         -- 
-                        \Posit32E2::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32E2::.ctor(UInt32,Boolean).0.conditional42\);
+                        \Posit32E2::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32E2::.ctor(UInt32,Boolean).0.conditional30\);
                         \Posit32E2::.ctor(UInt32,Boolean).0._State\ := \Posit32E2::.ctor(UInt32,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -4992,110 +4992,110 @@ begin
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._States\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_0\;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.left\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.right\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object91\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object64\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.2\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.3\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.4\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.5\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_132\: boolean := false;
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_81\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.6\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.7\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_132\: boolean := false;
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_81\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.8\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.9\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional53_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_156\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_156\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional35_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_100\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_100\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.10\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional54_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_157\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_157\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional36_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_101\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_101\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.11\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.12\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_132\: boolean := false;
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_81\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.13\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional55_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional37_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.14\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.15\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.18\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_132\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional56_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_81\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional38_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.21\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.22\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.23\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.25\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.26\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_132\: boolean := false;
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_81\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.27\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional57_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional39_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.28\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.29\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.30\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.32\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_132\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional58_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_81\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional40_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.33\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.35\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.38\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.39\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.40\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.42\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.43\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.44\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.45\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.46\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional59_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional41_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.47\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.48\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.49\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.6\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.50\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_132\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional60_132\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_81\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional42_81\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.51\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.52\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.53\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.54\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.55\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.56\: signed(31 downto 0) := to_signed(0, 32);
@@ -5103,7 +5103,7 @@ begin
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.59\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.60\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_132\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_81\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.61\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.62\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.63\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -5116,11 +5116,11 @@ begin
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.70\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.71\: boolean := false;
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.72\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional61_132\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional43_81\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.73\: boolean := false;
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_158\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_158\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_102\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_102\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.8\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.74\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
@@ -5132,109 +5132,109 @@ begin
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_0\;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_132\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_81\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.3\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.4\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.5\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_132\ := false;
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_81\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.6\ := to_signed(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.7\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_132\ := false;
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_81\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.8\ := to_signed(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.9\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_132\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional53_132\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_156\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_156\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_81\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional35_81\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_100\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_100\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.0\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.10\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_132\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional54_132\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_157\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_157\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_81\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional36_81\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_101\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_101\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.1\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.11\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.12\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_132\ := false;
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_81\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.13\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_132\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional55_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_81\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional37_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.2\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.14\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.15\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.16\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.17\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.18\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_132\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional56_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_81\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional38_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.20\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.21\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.22\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.23\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.24\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.25\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.26\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_132\ := false;
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_81\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.27\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_132\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional57_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_81\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional39_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.4\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.28\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.29\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.30\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.31\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.32\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_132\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional58_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_81\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional40_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.33\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.5\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.34\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.35\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.36\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.37\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.38\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.39\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.40\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.42\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.43\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.44\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.45\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.46\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_132\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional59_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_81\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional41_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.47\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.48\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.49\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.6\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.7\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.50\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_132\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional60_132\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_81\ := to_signed(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional42_81\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.51\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.52\ := to_signed(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.53\ := to_signed(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.54\ := to_signed(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.55\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.56\ := to_signed(0, 32);
@@ -5242,7 +5242,7 @@ begin
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.58\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.59\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.60\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_132\ := to_unsigned(0, 64);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_81\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.61\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.62\ := to_unsigned(0, 64);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.63\ := to_unsigned(0, 64);
@@ -5255,11 +5255,11 @@ begin
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.70\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.71\ := false;
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.72\ := to_unsigned(0, 64);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_132\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional61_132\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_81\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional43_81\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.73\ := false;
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_158\ := to_unsigned(0, 32);
-                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_158\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_102\ := to_unsigned(0, 32);
+                \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_102\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.8\ := to_unsigned(0, 32);
                 \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.74\ := to_unsigned(0, 32);
             else 
@@ -5285,36 +5285,36 @@ begin
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.left\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.left.parameter.In\;
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.right\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.right.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 object91;
+                        -- Posit32E2 object64;
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::MultiplyBits(System.UInt32,System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint leftBits_132;
+                        -- uint leftBits_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- leftBits_132 = left.PositBits;
+                        -- leftBits_81 = left.PositBits;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.left\.\PositBits\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.left\.\PositBits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint rightBits_132;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- rightBits_132 = right.PositBits;
-                        -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.right\.\PositBits\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint return_132;
+                        -- uint rightBits_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (leftBits_132 == 2147483648u || rightBits_132 == 2147483648u) {
-                        -- 	return_132 = 2147483648u;
-                        -- 	goto Exit_132;
+                        -- rightBits_81 = right.PositBits;
+                        -- 
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.right\.\PositBits\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- uint return_81;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (leftBits_81 == 2147483648u || rightBits_81 == 2147483648u) {
+                        -- 	return_81 = 2147483648u;
+                        -- 	goto Exit_81;
                         -- }
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\ = "10000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\ = "10000000000000000000000000000000";
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\ = "10000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\ = "10000000000000000000000000000000";
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.0\ or \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.1\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -5329,17 +5329,17 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.7866
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_3\ => 
-                        -- State for the label Exit_132.
+                        -- State for the label Exit_81.
                         -- The following section was transformed from the .NET statement below:
-                        -- object91 = new Posit32E2 (return_132, true);
+                        -- object64 = new Posit32E2 (return_81, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object91\.\IsNull\ := false;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object91\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object64\.\IsNull\ := false;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object64\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object91\;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object64\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_81\;
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= true;
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_72\;
@@ -5347,13 +5347,13 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)(leftBits_132) == 0L || (long)(rightBits_132) == 0L) {
-                        -- 	return_132 = 0u;
-                        -- 	goto Exit_132;
+                        -- if ((long)(leftBits_81) == 0L || (long)(rightBits_81) == 0L) {
+                        -- 	return_81 = 0u;
+                        -- 	goto Exit_81;
                         -- }
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.3\ := signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\), 64)) = to_signed(0, 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.4\ := signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\), 64)) = to_signed(0, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.3\ := signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\), 64)) = to_signed(0, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.4\ := signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\), 64)) = to_signed(0, 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.5\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.3\ or \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.4\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -5371,17 +5371,17 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_132 = 2147483648u;
-                        -- 	goto Exit_132;
+                        -- 	return_81 = 2147483648u;
+                        -- 	goto Exit_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_132 = 2147483648u;
+                        -- return_81 = 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_132\ := "10000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_81\ := "10000000000000000000000000000000";
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_132;
+                        -- goto Exit_81;
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5394,39 +5394,39 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag_132;
+                        -- bool flag_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_132 = (long)((leftBits_132 & 0x80000000u)) != 0L;
+                        -- flag_81 = (long)((leftBits_81 & 0x80000000u)) != 0L;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.6\ := signed(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\ and "10000000000000000000000000000000", 64));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.6\ := signed(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\ and "10000000000000000000000000000000", 64));
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.7\ := signed(SmartResize(((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.6\)), 64)) /= to_signed(0, 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.7\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.7\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag2_132;
+                        -- bool flag2_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag2_132 = (long)((rightBits_132 & 0x80000000u)) != 0L;
+                        -- flag2_81 = (long)((rightBits_81 & 0x80000000u)) != 0L;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.8\ := signed(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\ and "10000000000000000000000000000000", 64));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.8\ := signed(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\ and "10000000000000000000000000000000", 64));
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_10\;
                         -- Clock cycles needed to complete this state (approximation): 0.6954
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_8\ => 
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_132 = 0u;
-                        -- 	goto Exit_132;
+                        -- 	return_81 = 0u;
+                        -- 	goto Exit_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_132 = 0u;
+                        -- return_81 = 0u;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_132\ := to_unsigned(0, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_81\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_132;
+                        -- goto Exit_81;
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5439,25 +5439,25 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_10\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.9\ := signed(SmartResize(((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.8\)), 64)) /= to_signed(0, 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.9\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num_132;
+                        -- ulong num_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional53_132;
+                        -- uint conditional35_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_132) {
+                        -- if (flag_81) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_156;
-                        -- 	bits_156 = leftBits_132;
-                        -- 	uint return_156;
-                        -- 	return_156 = (uint)((long)(~bits_156) + 1L);
+                        -- 	uint bits_100;
+                        -- 	bits_100 = leftBits_81;
+                        -- 	uint return_100;
+                        -- 	return_100 = (uint)((long)(~bits_100) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	conditional53_132 = return_156;
+                        -- 	conditional35_81 = return_100;
                         -- } else {
-                        -- 	conditional53_132 = leftBits_132;
+                        -- 	conditional35_81 = leftBits_81;
                         -- }
                         -- 
 
@@ -5466,7 +5466,7 @@ begin
                         --     * The false branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_13\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_13\.
                         --     * Execution after either branch will continue in the following state: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\.
 
-                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_132\) then 
+                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_81\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_12\;
                         else 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_13\;
@@ -5475,27 +5475,27 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num_132 = (conditional53_132);
+                        -- num_81 = (conditional35_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_132\ := SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional53_132\), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_81\ := SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional35_81\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num2_132;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional54_132;
+                        -- ulong num2_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag2_132) {
+                        -- uint conditional36_81;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag2_81) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_157;
-                        -- 	bits_157 = rightBits_132;
-                        -- 	uint return_157;
-                        -- 	return_157 = (uint)((long)(~bits_157) + 1L);
+                        -- 	uint bits_101;
+                        -- 	bits_101 = rightBits_81;
+                        -- 	uint return_101;
+                        -- 	return_101 = (uint)((long)(~bits_101) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	conditional54_132 = return_157;
+                        -- 	conditional36_81 = return_101;
                         -- } else {
-                        -- 	conditional54_132 = rightBits_132;
+                        -- 	conditional36_81 = rightBits_81;
                         -- }
                         -- 
 
@@ -5504,7 +5504,7 @@ begin
                         --     * The false branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_16\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_16\.
                         --     * Execution after either branch will continue in the following state: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\.
 
-                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_132\) then 
+                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_81\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_15\;
                         else 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_16\;
@@ -5516,12 +5516,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_156;
-                        -- 	bits_156 = leftBits_132;
-                        -- 	uint return_156;
-                        -- 	return_156 = (uint)((long)(~bits_156) + 1L);
+                        -- 	uint bits_100;
+                        -- 	bits_100 = leftBits_81;
+                        -- 	uint return_100;
+                        -- 	return_100 = (uint)((long)(~bits_100) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	conditional53_132 = return_156;
+                        -- 	conditional35_81 = return_100;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -5529,26 +5529,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_156;
+                        -- uint bits_100;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_156 = leftBits_132;
+                        -- bits_100 = leftBits_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_156\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_100\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_156;
+                        -- uint return_100;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_156 = (uint)((long)(~bits_156) + 1L);
+                        -- return_100 = (uint)((long)(~bits_100) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.0\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_156\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.0\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_100\);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.10\ := SmartResize(unsigned(signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.0\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_156\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.10\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_100\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.10\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional53_132 = return_156;
+                        -- conditional35_81 = return_100;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional53_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_156\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional35_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_100\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_10\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_12\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\;
@@ -5558,13 +5558,13 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional53_132 = leftBits_132;
+                        -- 	conditional35_81 = leftBits_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional53_132 = leftBits_132;
+                        -- conditional35_81 = leftBits_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional53_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional35_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.leftBits_81\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_10\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_13\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\;
@@ -5573,37 +5573,37 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_132 = (conditional54_132);
+                        -- num2_81 = (conditional36_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_132\ := SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional54_132\), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_81\ := SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional36_81\), 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_132;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3_132 = num_132 << 33;
-                        -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.12\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_132\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.12\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag3_132;
+                        -- ulong num3_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_132 = num3_132 >= 9223372036854775808uL;
+                        -- num3_81 = num_81 << 33;
+                        -- 
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.12\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num_81\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.12\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag3_81;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag3_81 = num3_81 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.13\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.13\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.13\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num4_132;
+                        -- ulong num4_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional55_132;
+                        -- ulong conditional37_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_132) {
-                        -- 	conditional55_132 = (~num3_132);
+                        -- if (flag3_81) {
+                        -- 	conditional37_81 = (~num3_81);
                         -- } else {
-                        -- 	conditional55_132 = num3_132;
+                        -- 	conditional37_81 = num3_81;
                         -- }
                         -- 
 
@@ -5612,7 +5612,7 @@ begin
                         --     * The false branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_19\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_19\.
                         --     * Execution after either branch will continue in the following state: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\.
 
-                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_132\) then 
+                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_81\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_18\;
                         else 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_19\;
@@ -5624,12 +5624,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_157;
-                        -- 	bits_157 = rightBits_132;
-                        -- 	uint return_157;
-                        -- 	return_157 = (uint)((long)(~bits_157) + 1L);
+                        -- 	uint bits_101;
+                        -- 	bits_101 = rightBits_81;
+                        -- 	uint return_101;
+                        -- 	return_101 = (uint)((long)(~bits_101) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	conditional54_132 = return_157;
+                        -- 	conditional36_81 = return_101;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -5637,26 +5637,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_157;
+                        -- uint bits_101;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_157 = rightBits_132;
+                        -- bits_101 = rightBits_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_157\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_101\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_157;
+                        -- uint return_101;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_157 = (uint)((long)(~bits_157) + 1L);
+                        -- return_101 = (uint)((long)(~bits_101) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.1\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_157\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.1\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_101\);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.11\ := SmartResize(unsigned(signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.1\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_157\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.11\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_101\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.11\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional54_132 = return_157;
+                        -- conditional36_81 = return_101;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional54_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_157\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional36_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_101\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_15\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\;
@@ -5666,13 +5666,13 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional54_132 = rightBits_132;
+                        -- 	conditional36_81 = rightBits_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional54_132 = rightBits_132;
+                        -- conditional36_81 = rightBits_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional54_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional36_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.rightBits_81\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_11\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_16\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\;
@@ -5681,20 +5681,20 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_132 = (conditional55_132);
+                        -- num4_81 = (conditional37_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional55_132\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional37_81\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num5_132;
+                        -- int num5_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_132 = 0;
+                        -- num5_81 = 0;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\ := to_signed(0, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num4_132 < 9223372036854775808uL) {
-                        -- 	num4_132 = num4_132 << 1;
-                        -- 	num5_132 = num5_132 + 1;
+                        -- while (num4_81 < 9223372036854775808uL) {
+                        -- 	num4_81 = num4_81 << 1;
+                        -- 	num5_81 = num5_81 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -5704,14 +5704,14 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional55_132 = (~num3_132);
+                        -- 	conditional37_81 = (~num3_81);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional55_132 = (~num3_132);
+                        -- conditional37_81 = (~num3_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.2\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional55_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.2\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.2\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional37_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_18\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\;
@@ -5721,13 +5721,13 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional55_132 = num3_132;
+                        -- 	conditional37_81 = num3_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional55_132 = num3_132;
+                        -- conditional37_81 = num3_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional55_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional37_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_14\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_19\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\;
@@ -5737,21 +5737,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.14\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_132\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.14\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_81\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.14\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num4_132 = num4_132 << 1;
-                            -- 	num5_132 = num5_132 + 1;
+                            -- 	num4_81 = num4_81 << 1;
+                            -- 	num5_81 = num5_81 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_132 = num4_132 << 1;
+                            -- num4_81 = num4_81 << 1;
                             -- 
-                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.15\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_132\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.15\;
+                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.15\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_81\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num4_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.15\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num5_132 = num5_132 + 1;
+                            -- num5_81 = num5_81 + 1;
                             -- 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_22\;
                         else 
@@ -5761,18 +5761,18 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_21\ => 
                         -- State after the while loop which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num6_132;
+                        -- ulong num6_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_132 = num3_132 << num5_132 + 1;
+                        -- num6_81 = num3_81 << num5_81 + 1;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.17\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\ + to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.17\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\ + to_signed(1, 32);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_22\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.16\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\ + to_signed(1, 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.16\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.16\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\ + to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.16\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_17\ if the loop wasn't exited with a state change.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_22\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_20\;
@@ -5780,19 +5780,19 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.18\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_132\, to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.17\, 6)))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.18\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.18\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num3_81\, to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.17\, 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.18\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7_132;
+                        -- int num7_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional56_132;
+                        -- int conditional38_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_132) {
-                        -- 	conditional56_132 = (num5_132 - 1);
+                        -- if (flag3_81) {
+                        -- 	conditional38_81 = (num5_81 - 1);
                         -- } else {
-                        -- 	conditional56_132 = (-num5_132);
+                        -- 	conditional38_81 = (-num5_81);
                         -- }
                         -- 
 
@@ -5801,7 +5801,7 @@ begin
                         --     * The false branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_26\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_26\.
                         --     * Execution after either branch will continue in the following state: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_24\.
 
-                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_132\) then 
+                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag3_81\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_25\;
                         else 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_26\;
@@ -5810,24 +5810,24 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_24\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_132 = ((conditional56_132) << 2) + (int)(num6_132 >> 62);
+                        -- num7_81 = ((conditional38_81) << 2) + (int)(num6_81 >> 62);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.20\ := shift_left((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional56_132\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.21\ := signed(SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_132\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.20\ := shift_left((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional38_81\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.21\ := signed(SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_81\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_25\ => 
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional56_132 = (num5_132 - 1);
+                        -- 	conditional38_81 = (num5_81 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional56_132 = (num5_132 - 1);
+                        -- conditional38_81 = (num5_81 - 1);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.19\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\ - to_signed(1, 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional56_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.19\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.19\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\ - to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional38_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.19\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_25\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_24\;
@@ -5837,14 +5837,14 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional56_132 = (-num5_132);
+                        -- 	conditional38_81 = (-num5_81);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional56_132 = (-num5_132);
+                        -- conditional38_81 = (-num5_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.3\ := -\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_132\;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional56_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.3\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.3\ := -\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num5_81\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional38_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_23\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_26\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_24\;
@@ -5853,53 +5853,53 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_27\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.22\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.20\) + (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.21\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.22\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num8_132;
+                        -- ulong num8_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_132 = (ulong)(1073741824uL | (num6_132 << 2 >> 34));
+                        -- num8_81 = (ulong)(1073741824uL | (num6_81 << 2 >> 34));
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.23\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_132\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.23\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num6_81\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.24\ := SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.23\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_28\;
                         -- Clock cycles needed to complete this state (approximation): 0.984
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_28\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.25\ := to_unsigned(1073741824, 64) or (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.24\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.25\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.25\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num9_132;
+                        -- ulong num9_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_132 = num2_132 << 33;
+                        -- num9_81 = num2_81 << 33;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.26\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_132\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.26\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.26\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num2_81\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag4_132;
+                        -- bool flag4_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag4_132 = num9_132 >= 9223372036854775808uL;
+                        -- flag4_81 = num9_81 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\;
                         -- Clock cycles needed to complete this state (approximation): 0.36615
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.27\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.27\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.27\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.27\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num10_132;
+                        -- ulong num10_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional57_132;
+                        -- ulong conditional39_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_132) {
-                        -- 	conditional57_132 = (~num9_132);
+                        -- if (flag4_81) {
+                        -- 	conditional39_81 = (~num9_81);
                         -- } else {
-                        -- 	conditional57_132 = num9_132;
+                        -- 	conditional39_81 = num9_81;
                         -- }
                         -- 
 
@@ -5908,7 +5908,7 @@ begin
                         --     * The false branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_32\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_32\.
                         --     * Execution after either branch will continue in the following state: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\.
 
-                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_132\) then 
+                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_81\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_31\;
                         else 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_32\;
@@ -5917,20 +5917,20 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_132 = (conditional57_132);
+                        -- num10_81 = (conditional39_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional57_132\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional39_81\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num11_132;
+                        -- int num11_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_132 = 0;
+                        -- num11_81 = 0;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\ := to_signed(0, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num10_132 < 9223372036854775808uL) {
-                        -- 	num10_132 = num10_132 << 1;
-                        -- 	num11_132 = num11_132 + 1;
+                        -- while (num10_81 < 9223372036854775808uL) {
+                        -- 	num10_81 = num10_81 << 1;
+                        -- 	num11_81 = num11_81 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -5940,14 +5940,14 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional57_132 = (~num9_132);
+                        -- 	conditional39_81 = (~num9_81);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional57_132 = (~num9_132);
+                        -- conditional39_81 = (~num9_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.4\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional57_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.4\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.4\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional39_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.4\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_31\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\;
@@ -5957,13 +5957,13 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional57_132 = num9_132;
+                        -- 	conditional39_81 = num9_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional57_132 = num9_132;
+                        -- conditional39_81 = num9_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional57_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional39_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_29\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_32\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\;
@@ -5973,21 +5973,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.28\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_132\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.28\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_81\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.28\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num10_132 = num10_132 << 1;
-                            -- 	num11_132 = num11_132 + 1;
+                            -- 	num10_81 = num10_81 << 1;
+                            -- 	num11_81 = num11_81 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num10_132 = num10_132 << 1;
+                            -- num10_81 = num10_81 << 1;
                             -- 
-                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.29\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_132\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.29\;
+                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.29\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_81\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num10_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.29\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num11_132 = num11_132 + 1;
+                            -- num11_81 = num11_81 + 1;
                             -- 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_35\;
                         else 
@@ -5997,18 +5997,18 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_34\ => 
                         -- State after the while loop which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num12_132;
+                        -- ulong num12_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_132 = num9_132 << num11_132 + 1;
+                        -- num12_81 = num9_81 << num11_81 + 1;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.31\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\ + to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.31\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\ + to_signed(1, 32);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\;
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_35\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.30\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\ + to_signed(1, 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.30\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.30\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\ + to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.30\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_30\ if the loop wasn't exited with a state change.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_35\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_33\;
@@ -6016,19 +6016,19 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.32\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_132\, to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.31\, 6)))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.32\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.32\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num9_81\, to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.31\, 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.32\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num13_132;
+                        -- int num13_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional58_132;
+                        -- int conditional40_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_132) {
-                        -- 	conditional58_132 = (num11_132 - 1);
+                        -- if (flag4_81) {
+                        -- 	conditional40_81 = (num11_81 - 1);
                         -- } else {
-                        -- 	conditional58_132 = (-num11_132);
+                        -- 	conditional40_81 = (-num11_81);
                         -- }
                         -- 
 
@@ -6037,7 +6037,7 @@ begin
                         --     * The false branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_39\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_39\.
                         --     * Execution after either branch will continue in the following state: \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_37\.
 
-                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_132\) then 
+                        if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag4_81\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_38\;
                         else 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_39\;
@@ -6046,24 +6046,24 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_37\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_132 = ((conditional58_132) << 2) + (int)(num12_132 >> 62);
+                        -- num13_81 = ((conditional40_81) << 2) + (int)(num12_81 >> 62);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.34\ := shift_left((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional58_132\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.35\ := signed(SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_132\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.34\ := shift_left((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional40_81\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.35\ := signed(SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_81\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_40\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_38\ => 
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional58_132 = (num11_132 - 1);
+                        -- 	conditional40_81 = (num11_81 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional58_132 = (num11_132 - 1);
+                        -- conditional40_81 = (num11_81 - 1);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.33\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\ - to_signed(1, 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional58_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.33\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.33\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\ - to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional40_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.33\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_38\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_37\;
@@ -6073,14 +6073,14 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional58_132 = (-num11_132);
+                        -- 	conditional40_81 = (-num11_81);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional58_132 = (-num11_132);
+                        -- conditional40_81 = (-num11_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.5\ := -\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_132\;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional58_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.5\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.5\ := -\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num11_81\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional40_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.5\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_36\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_39\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_37\;
@@ -6089,92 +6089,92 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_40\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.36\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.34\) + (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.35\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.36\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.36\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num14_132;
+                        -- ulong num14_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_132 = (ulong)(1073741824uL | (num12_132 << 2 >> 34));
+                        -- num14_81 = (ulong)(1073741824uL | (num12_81 << 2 >> 34));
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.37\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_132\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.37\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num12_81\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.38\ := SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.37\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_41\;
                         -- Clock cycles needed to complete this state (approximation): 0.984
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_41\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.39\ := to_unsigned(1073741824, 64) or (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.38\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.39\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.39\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num15_132;
+                        -- ulong num15_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_132 = num8_132 * num14_132;
+                        -- num15_81 = num8_81 * num14_81;
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_42\;
                         -- Clock cycles needed to complete this state (approximation): 0.2229
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_42\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.40\ := SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_132\ * \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_132\, 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.40\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.40\ := SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num8_81\ * \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num14_81\, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.40\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num16_132;
+                        -- int num16_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_132 = (int)(num15_132 >> 61);
+                        -- num16_81 = (int)(num15_81 >> 61);
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_43\;
                         -- Clock cycles needed to complete this state (approximation): 0.82035
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_43\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.41\ := signed(SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_132\, to_integer(unsigned(SmartResize(to_signed(61, 32), 6) and "111111"))), 32));
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.41\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.41\ := signed(SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_81\, to_integer(unsigned(SmartResize(to_signed(61, 32), 6) and "111111"))), 32));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.41\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num17_132;
+                        -- int num17_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_132 = num7_132 + num13_132 + num16_132;
+                        -- num17_81 = num7_81 + num13_81 + num16_81;
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_44\;
                         -- Clock cycles needed to complete this state (approximation): 0.62655
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_44\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.42\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_132\ + \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_132\;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.43\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.42\ + \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_132\;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.43\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.42\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num7_81\ + \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num13_81\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.43\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.42\ + \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_81\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.43\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num18_132;
+                        -- ulong num18_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_132 >= 120) {
-                        -- 	num18_132 = 2147483647uL;
-                        -- } else if (num17_132 < -120) {
-                        -- 	num18_132 = 1uL;
+                        -- if (num17_81 >= 120) {
+                        -- 	num18_81 = 2147483647uL;
+                        -- } else if (num17_81 < -120) {
+                        -- 	num18_81 = 1uL;
                         -- } else {
-                        -- 	int num19_132;
-                        -- 	num19_132 = num17_132 >> 2;
-                        -- 	ulong num20_132;
-                        -- 	ulong conditional59_132;
-                        -- 	if ((num19_132 >= 0)) {
-                        -- 		conditional59_132 = (~(18446744073709551615uL >> num19_132 + 1));
+                        -- 	int num19_81;
+                        -- 	num19_81 = num17_81 >> 2;
+                        -- 	ulong num20_81;
+                        -- 	ulong conditional41_81;
+                        -- 	if ((num19_81 >= 0)) {
+                        -- 		conditional41_81 = (~(18446744073709551615uL >> num19_81 + 1));
                         -- 	} else {
-                        -- 		conditional59_132 = (9223372036854775808uL >> -num19_132);
+                        -- 		conditional41_81 = (9223372036854775808uL >> -num19_81);
                         -- 	}
-                        -- 	num20_132 = (conditional59_132);
-                        -- 	int num21_132;
-                        -- 	int conditional60_132;
-                        -- 	if ((num19_132 >= 0)) {
-                        -- 		conditional60_132 = (num19_132 + 2);
+                        -- 	num20_81 = (conditional41_81);
+                        -- 	int num21_81;
+                        -- 	int conditional42_81;
+                        -- 	if ((num19_81 >= 0)) {
+                        -- 		conditional42_81 = (num19_81 + 2);
                         -- 	} else {
-                        -- 		conditional60_132 = (1 - num19_132);
+                        -- 		conditional42_81 = (1 - num19_81);
                         -- 	}
-                        -- 	num21_132 = (conditional60_132);
-                        -- 	ulong num22_132;
-                        -- 	num22_132 = (ulong)((long)(num17_132 & 3) << 62) | (((num15_132 << 3 - num16_132) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num23_132;
-                        -- 	num23_132 = num20_132 | (num22_132 >> num21_132);
-                        -- 	num18_132 = num23_132 >> 33;
-                        -- 	if ((num23_132 & 4294967296uL) != 0uL && ((num23_132 & 4294967295uL) != 0uL || (num18_132 & 1uL) != 0uL)) {
-                        -- 		num18_132 = (ulong)(num18_132 + 1uL);
+                        -- 	num21_81 = (conditional42_81);
+                        -- 	ulong num22_81;
+                        -- 	num22_81 = (ulong)((long)(num17_81 & 3) << 62) | (((num15_81 << 3 - num16_81) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num23_81;
+                        -- 	num23_81 = num20_81 | (num22_81 >> num21_81);
+                        -- 	num18_81 = num23_81 >> 33;
+                        -- 	if ((num23_81 & 4294967296uL) != 0uL && ((num23_81 & 4294967295uL) != 0uL || (num18_81 & 1uL) != 0uL)) {
+                        -- 		num18_81 = (ulong)(num18_81 + 1uL);
                         -- 	}
                         -- }
                         -- 
@@ -6182,7 +6182,7 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.7962
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_45\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.44\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\ >= to_signed(120, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.44\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\ >= to_signed(120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_47\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_47\.
@@ -6198,30 +6198,30 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_46\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num24_132;
+                        -- uint num24_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num24_132 = (uint)num18_132;
+                        -- num24_81 = (uint)num18_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_132\ := SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_81\ := SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional61_132;
+                        -- uint conditional43_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((flag_132 != flag2_132)) {
+                        -- if ((flag_81 != flag2_81)) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_158;
-                        -- 	bits_158 = num24_132;
-                        -- 	uint return_158;
-                        -- 	return_158 = (uint)((long)(~bits_158) + 1L);
+                        -- 	uint bits_102;
+                        -- 	bits_102 = num24_81;
+                        -- 	uint return_102;
+                        -- 	return_102 = (uint)((long)(~bits_102) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	conditional61_132 = return_158;
+                        -- 	conditional43_81 = return_102;
                         -- } else {
-                        -- 	conditional61_132 = num24_132;
+                        -- 	conditional43_81 = num24_81;
                         -- }
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.73\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_132\ /= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.73\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag_81\ /= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.flag2_81\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_70\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_70\.
@@ -6238,13 +6238,13 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_132 = 2147483647uL;
+                        -- 	num18_81 = 2147483647uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_132 = 2147483647uL;
+                        -- num18_81 = 2147483647uL;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ := to_unsigned(2147483647, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ := to_unsigned(2147483647, 64);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_45\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_47\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_46\;
@@ -6253,38 +6253,38 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_48\ => 
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_132 < -120) {
-                        -- 	num18_132 = 1uL;
+                        -- if (num17_81 < -120) {
+                        -- 	num18_81 = 1uL;
                         -- } else {
-                        -- 	int num19_132;
-                        -- 	num19_132 = num17_132 >> 2;
-                        -- 	ulong num20_132;
-                        -- 	ulong conditional59_132;
-                        -- 	if ((num19_132 >= 0)) {
-                        -- 		conditional59_132 = (~(18446744073709551615uL >> num19_132 + 1));
+                        -- 	int num19_81;
+                        -- 	num19_81 = num17_81 >> 2;
+                        -- 	ulong num20_81;
+                        -- 	ulong conditional41_81;
+                        -- 	if ((num19_81 >= 0)) {
+                        -- 		conditional41_81 = (~(18446744073709551615uL >> num19_81 + 1));
                         -- 	} else {
-                        -- 		conditional59_132 = (9223372036854775808uL >> -num19_132);
+                        -- 		conditional41_81 = (9223372036854775808uL >> -num19_81);
                         -- 	}
-                        -- 	num20_132 = (conditional59_132);
-                        -- 	int num21_132;
-                        -- 	int conditional60_132;
-                        -- 	if ((num19_132 >= 0)) {
-                        -- 		conditional60_132 = (num19_132 + 2);
+                        -- 	num20_81 = (conditional41_81);
+                        -- 	int num21_81;
+                        -- 	int conditional42_81;
+                        -- 	if ((num19_81 >= 0)) {
+                        -- 		conditional42_81 = (num19_81 + 2);
                         -- 	} else {
-                        -- 		conditional60_132 = (1 - num19_132);
+                        -- 		conditional42_81 = (1 - num19_81);
                         -- 	}
-                        -- 	num21_132 = (conditional60_132);
-                        -- 	ulong num22_132;
-                        -- 	num22_132 = (ulong)((long)(num17_132 & 3) << 62) | (((num15_132 << 3 - num16_132) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num23_132;
-                        -- 	num23_132 = num20_132 | (num22_132 >> num21_132);
-                        -- 	num18_132 = num23_132 >> 33;
-                        -- 	if ((num23_132 & 4294967296uL) != 0uL && ((num23_132 & 4294967295uL) != 0uL || (num18_132 & 1uL) != 0uL)) {
-                        -- 		num18_132 = (ulong)(num18_132 + 1uL);
+                        -- 	num21_81 = (conditional42_81);
+                        -- 	ulong num22_81;
+                        -- 	num22_81 = (ulong)((long)(num17_81 & 3) << 62) | (((num15_81 << 3 - num16_81) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num23_81;
+                        -- 	num23_81 = num20_81 | (num22_81 >> num21_81);
+                        -- 	num18_81 = num23_81 >> 33;
+                        -- 	if ((num23_81 & 4294967296uL) != 0uL && ((num23_81 & 4294967295uL) != 0uL || (num18_81 & 1uL) != 0uL)) {
+                        -- 		num18_81 = (ulong)(num18_81 + 1uL);
                         -- 	}
                         -- }
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.45\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\ < to_signed(-120, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.45\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\ < to_signed(-120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_50\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_50\.
@@ -6308,13 +6308,13 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_132 = 1uL;
+                        -- 	num18_81 = 1uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_132 = 1uL;
+                        -- num18_81 = 1uL;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ := to_unsigned(1, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ := to_unsigned(1, 64);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_48\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_50\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_49\;
@@ -6324,56 +6324,56 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_48\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num19_132;
-                        -- 	num19_132 = num17_132 >> 2;
-                        -- 	ulong num20_132;
-                        -- 	ulong conditional59_132;
-                        -- 	if ((num19_132 >= 0)) {
-                        -- 		conditional59_132 = (~(18446744073709551615uL >> num19_132 + 1));
+                        -- 	int num19_81;
+                        -- 	num19_81 = num17_81 >> 2;
+                        -- 	ulong num20_81;
+                        -- 	ulong conditional41_81;
+                        -- 	if ((num19_81 >= 0)) {
+                        -- 		conditional41_81 = (~(18446744073709551615uL >> num19_81 + 1));
                         -- 	} else {
-                        -- 		conditional59_132 = (9223372036854775808uL >> -num19_132);
+                        -- 		conditional41_81 = (9223372036854775808uL >> -num19_81);
                         -- 	}
-                        -- 	num20_132 = (conditional59_132);
-                        -- 	int num21_132;
-                        -- 	int conditional60_132;
-                        -- 	if ((num19_132 >= 0)) {
-                        -- 		conditional60_132 = (num19_132 + 2);
+                        -- 	num20_81 = (conditional41_81);
+                        -- 	int num21_81;
+                        -- 	int conditional42_81;
+                        -- 	if ((num19_81 >= 0)) {
+                        -- 		conditional42_81 = (num19_81 + 2);
                         -- 	} else {
-                        -- 		conditional60_132 = (1 - num19_132);
+                        -- 		conditional42_81 = (1 - num19_81);
                         -- 	}
-                        -- 	num21_132 = (conditional60_132);
-                        -- 	ulong num22_132;
-                        -- 	num22_132 = (ulong)((long)(num17_132 & 3) << 62) | (((num15_132 << 3 - num16_132) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num23_132;
-                        -- 	num23_132 = num20_132 | (num22_132 >> num21_132);
-                        -- 	num18_132 = num23_132 >> 33;
-                        -- 	if ((num23_132 & 4294967296uL) != 0uL && ((num23_132 & 4294967295uL) != 0uL || (num18_132 & 1uL) != 0uL)) {
-                        -- 		num18_132 = (ulong)(num18_132 + 1uL);
+                        -- 	num21_81 = (conditional42_81);
+                        -- 	ulong num22_81;
+                        -- 	num22_81 = (ulong)((long)(num17_81 & 3) << 62) | (((num15_81 << 3 - num16_81) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num23_81;
+                        -- 	num23_81 = num20_81 | (num22_81 >> num21_81);
+                        -- 	num18_81 = num23_81 >> 33;
+                        -- 	if ((num23_81 & 4294967296uL) != 0uL && ((num23_81 & 4294967295uL) != 0uL || (num18_81 & 1uL) != 0uL)) {
+                        -- 		num18_81 = (ulong)(num18_81 + 1uL);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num19_132;
+                        -- int num19_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num19_132 = num17_132 >> 2;
+                        -- num19_81 = num17_81 >> 2;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.46\ := shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.46\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.46\ := shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.46\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num20_132;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional59_132;
+                        -- ulong num20_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_132 >= 0)) {
-                        -- 	conditional59_132 = (~(18446744073709551615uL >> num19_132 + 1));
+                        -- ulong conditional41_81;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_81 >= 0)) {
+                        -- 	conditional41_81 = (~(18446744073709551615uL >> num19_81 + 1));
                         -- } else {
-                        -- 	conditional59_132 = (9223372036854775808uL >> -num19_132);
+                        -- 	conditional41_81 = (9223372036854775808uL >> -num19_81);
                         -- }
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.47\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\ >= to_signed(0, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.47\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_53\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_54\.
@@ -6389,23 +6389,23 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num20_132 = (conditional59_132);
+                        -- num20_81 = (conditional41_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional59_132\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional41_81\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num21_132;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional60_132;
+                        -- int num21_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_132 >= 0)) {
-                        -- 	conditional60_132 = (num19_132 + 2);
+                        -- int conditional42_81;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_81 >= 0)) {
+                        -- 	conditional42_81 = (num19_81 + 2);
                         -- } else {
-                        -- 	conditional60_132 = (1 - num19_132);
+                        -- 	conditional42_81 = (1 - num19_81);
                         -- }
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.51\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\ >= to_signed(0, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.51\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_58\ and ends in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_58\.
@@ -6422,21 +6422,21 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional59_132 = (~(18446744073709551615uL >> num19_132 + 1));
+                        -- 	conditional41_81 = (~(18446744073709551615uL >> num19_81 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional59_132 = (~(18446744073709551615uL >> num19_132 + 1));
+                        -- conditional41_81 = (~(18446744073709551615uL >> num19_81 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.48\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\ + to_signed(1, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.48\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\ + to_signed(1, 32);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_54\;
                         -- Clock cycles needed to complete this state (approximation): 0.60015
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_54\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.49\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.48\, 6) and "111111"))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.6\ := not((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.49\));
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional59_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.6\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional41_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.6\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_51\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_54\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\;
@@ -6446,20 +6446,20 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional59_132 = (9223372036854775808uL >> -num19_132);
+                        -- 	conditional41_81 = (9223372036854775808uL >> -num19_81);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional59_132 = (9223372036854775808uL >> -num19_132);
+                        -- conditional41_81 = (9223372036854775808uL >> -num19_81);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.7\ := -\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.7\ := -\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\;
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_56\;
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_56\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.50\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.7\, 6) and "111111"))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional59_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.50\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional41_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.50\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_51\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_56\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\;
@@ -6468,32 +6468,32 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_57\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num21_132 = (conditional60_132);
+                        -- num21_81 = (conditional42_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional60_132\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional42_81\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num22_132;
+                        -- ulong num22_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num22_132 = (ulong)((long)(num17_132 & 3) << 62) | (((num15_132 << 3 - num16_132) & 9223372036854775807uL) >> 1);
+                        -- num22_81 = (ulong)((long)(num17_81 & 3) << 62) | (((num15_81 << 3 - num16_81) & 9223372036854775807uL) >> 1);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.54\ := SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_132\ and to_signed(3, 32), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.54\ := SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num17_81\ and to_signed(3, 32), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.55\ := SmartResize(unsigned(shift_left((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.54\), to_integer(unsigned(SmartResize(to_signed(62, 32), 6))))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.56\ := to_signed(3, 32) - \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.56\ := to_signed(3, 32) - \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num16_81\;
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_60\;
                         -- Clock cycles needed to complete this state (approximation): 0.5865
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_58\ => 
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional60_132 = (num19_132 + 2);
+                        -- 	conditional42_81 = (num19_81 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional60_132 = (num19_132 + 2);
+                        -- conditional42_81 = (num19_81 + 2);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.52\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\ + to_signed(2, 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional60_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.52\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.52\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\ + to_signed(2, 32);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional42_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.52\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_58\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_57\;
@@ -6503,14 +6503,14 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional60_132 = (1 - num19_132);
+                        -- 	conditional42_81 = (1 - num19_81);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional60_132 = (1 - num19_132);
+                        -- conditional42_81 = (1 - num19_81);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_132\;
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional60_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.53\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num19_81\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional42_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.53\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_52\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_59\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_57\;
@@ -6518,7 +6518,7 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3564
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_60\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.57\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_132\, to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.56\, 6)))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.57\ := SmartResize(shift_left(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num15_81\, to_integer(unsigned(SmartResize(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.56\, 6)))), 64);
                         -- Since the integer literal 9223372036854775807 was out of the VHDL integer range it was substituted with a binary literal (111111111111111111111111111111111111111111111111111111111111111).
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.58\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.57\) and "0111111111111111111111111111111111111111111111111111111111111111";
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_61\;
@@ -6527,32 +6527,32 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.59\ := SmartResize(shift_right((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.58\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111"))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.60\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.55\) or (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.59\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.60\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.60\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num23_132;
+                        -- ulong num23_81;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num23_132 = num20_132 | (num22_132 >> num21_132);
+                        -- num23_81 = num20_81 | (num22_81 >> num21_81);
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_62\;
                         -- Clock cycles needed to complete this state (approximation): 0.6897
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_62\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.61\ := SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_132\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_132\, 64), 6) and "111111"))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.61\ := SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num22_81\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num21_81\, 64), 6) and "111111"))), 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_63\;
                         -- Clock cycles needed to complete this state (approximation): 0.8055
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_63\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.62\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_132\ or (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.61\);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.62\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.62\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num20_81\ or (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.61\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.62\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_132 = num23_132 >> 33;
+                        -- num18_81 = num23_81 >> 33;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.63\ := SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_132\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.63\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.63\ := SmartResize(shift_right(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_81\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.63\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num23_132 & 4294967296uL) != 0uL && ((num23_132 & 4294967295uL) != 0uL || (num18_132 & 1uL) != 0uL)) {
-                        -- 	num18_132 = (ulong)(num18_132 + 1uL);
+                        -- if ((num23_81 & 4294967296uL) != 0uL && ((num23_81 & 4294967295uL) != 0uL || (num18_81 & 1uL) != 0uL)) {
+                        -- 	num18_81 = (ulong)(num18_81 + 1uL);
                         -- }
                         -- 
                         -- Since the integer literal 4294967296 was out of the VHDL integer range it was substituted with a binary literal (100000000000000000000000000000000).
@@ -6560,16 +6560,16 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.9195
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_64\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.64\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_132\ and "0000000000000000000000000000000100000000000000000000000000000000";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.64\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_81\ and "0000000000000000000000000000000100000000000000000000000000000000";
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.65\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.64\) /= to_unsigned(0, 64);
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.66\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_132\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.66\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num23_81\ and "0000000000000000000000000000000011111111111111111111111111111111";
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_65\;
                         -- Clock cycles needed to complete this state (approximation): 0.882
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_65\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.67\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.66\) /= to_unsigned(0, 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.68\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ and to_unsigned(1, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.68\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ and to_unsigned(1, 64);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_66\;
                         -- Clock cycles needed to complete this state (approximation): 0.6591
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_66\ => 
@@ -6600,14 +6600,14 @@ begin
                         -- True branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_66\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_132 = (ulong)(num18_132 + 1uL);
+                        -- 	num18_81 = (ulong)(num18_81 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_132 = (ulong)(num18_132 + 1uL);
+                        -- num18_81 = (ulong)(num18_81 + 1uL);
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.72\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ + to_unsigned(1, 64);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_132\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.72\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.72\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ + to_unsigned(1, 64);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num18_81\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.72\);
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_66\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_68\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_67\;
@@ -6616,11 +6616,11 @@ begin
                     when \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_69\ => 
                         -- State after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_132 = conditional61_132;
+                        -- return_81 = conditional43_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional61_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional43_81\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_132:
+                        -- Exit_81:
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::MultiplyBits(System.UInt32,System.UInt32).
                         -- 
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_3\;
@@ -6631,12 +6631,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	uint bits_158;
-                        -- 	bits_158 = num24_132;
-                        -- 	uint return_158;
-                        -- 	return_158 = (uint)((long)(~bits_158) + 1L);
+                        -- 	uint bits_102;
+                        -- 	bits_102 = num24_81;
+                        -- 	uint return_102;
+                        -- 	return_102 = (uint)((long)(~bits_102) + 1L);
                         -- 	// Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
-                        -- 	conditional61_132 = return_158;
+                        -- 	conditional43_81 = return_102;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -6644,26 +6644,26 @@ begin
                         -- // Starting inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint bits_158;
+                        -- uint bits_102;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_158 = num24_132;
+                        -- bits_102 = num24_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_158\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_102\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_81\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint return_158;
+                        -- uint return_102;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_158 = (uint)((long)(~bits_158) + 1L);
+                        -- return_102 = (uint)((long)(~bits_102) + 1L);
                         -- // Ending inlined block of the method System.UInt32 Lombiq.Arithmetics.Posit32E2::GetTwosComplement(System.UInt32).
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.8\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_158\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.8\ := not(\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.bits_102\);
                         \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.74\ := SmartResize(unsigned(signed(SmartResize((\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.unaryOperationResult.8\), 64)) + to_signed(1, 64)), 32);
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_158\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.74\);
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_102\ := (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.binaryOperationResult.74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional61_132 = return_158;
+                        -- conditional43_81 = return_102;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional61_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_158\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional43_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return_102\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_46\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_70\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_69\;
@@ -6673,13 +6673,13 @@ begin
                         -- False branch of the if-else started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional61_132 = num24_132;
+                        -- 	conditional43_81 = num24_81;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional61_132 = num24_132;
+                        -- conditional43_81 = num24_81;
                         -- 
-                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional61_132\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_132\;
+                        \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.conditional43_81\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.num24_81\;
                         -- Going to the state after the if-else which was started in state \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_46\.
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_71\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_69\;
@@ -6689,11 +6689,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ = \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object91\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object64\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object91;
+                            -- return object64;
                             -- 
-                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return\ <= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object91\;
+                            \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.return\ <= \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0.object64\;
                             \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State\ := \Posit32E2 Posit32E2::op_Multiply(Posit32E2,Posit32E2).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6710,7 +6710,7 @@ begin
         Variable \Posit8E2::.ctor(Byte,Boolean).0.this\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Posit8E2::.ctor(Byte,Boolean).0.bits\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit8E2::.ctor(Byte,Boolean).0.conditional62\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2::.ctor(Byte,Boolean).0.conditional44\: unsigned(7 downto 0) := to_unsigned(0, 8);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -6719,7 +6719,7 @@ begin
                 \Posit8E2::.ctor(Byte,Boolean).0._State\ := \Posit8E2::.ctor(Byte,Boolean).0._State_0\;
                 \Posit8E2::.ctor(Byte,Boolean).0.bits\ := to_unsigned(0, 8);
                 \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\ := false;
-                \Posit8E2::.ctor(Byte,Boolean).0.conditional62\ := to_unsigned(0, 8);
+                \Posit8E2::.ctor(Byte,Boolean).0.conditional44\ := to_unsigned(0, 8);
             else 
                 case \Posit8E2::.ctor(Byte,Boolean).0._State\ is 
                     when \Posit8E2::.ctor(Byte,Boolean).0._State_0\ => 
@@ -6746,16 +6746,16 @@ begin
                         \Posit8E2::.ctor(Byte,Boolean).0.bits\ := \Posit8E2::.ctor(Byte,Boolean).0.bits.parameter.In\;
                         \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\ := \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte conditional62;
+                        -- byte conditional44;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional62 = bits;
+                        -- conditional44 = bits;
                         -- 
-                        \Posit8E2::.ctor(Byte,Boolean).0.conditional62\ := \Posit8E2::.ctor(Byte,Boolean).0.bits\;
+                        \Posit8E2::.ctor(Byte,Boolean).0.conditional44\ := \Posit8E2::.ctor(Byte,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional62);
+                        -- @this.PositBits = (conditional44);
                         -- 
-                        \Posit8E2::.ctor(Byte,Boolean).0.this\.\PositBits\ := (\Posit8E2::.ctor(Byte,Boolean).0.conditional62\);
+                        \Posit8E2::.ctor(Byte,Boolean).0.this\.\PositBits\ := (\Posit8E2::.ctor(Byte,Boolean).0.conditional44\);
                         \Posit8E2::.ctor(Byte,Boolean).0._State\ := \Posit8E2::.ctor(Byte,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -6770,110 +6770,110 @@ begin
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._States\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_0\;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.left\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.right\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object95\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object66\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.2\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.3\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.4\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.5\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_146\: boolean := false;
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_87\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.6\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.7\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_146\: boolean := false;
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_87\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.9\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional74_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_159\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_159\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional49_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_104\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_104\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.0\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.10\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional75_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_160\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_160\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional50_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_105\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_105\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.11\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.12\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_146\: boolean := false;
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_87\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.13\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional76_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional51_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.14\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.15\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.16\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.18\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_146\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional77_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional52_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.20\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.21\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.22\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.23\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.24\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.25\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.26\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_146\: boolean := false;
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_87\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.27\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional78_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional53_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.4\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.28\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.29\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.30\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.32\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_146\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional79_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional54_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.33\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.35\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.37\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.38\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.39\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.40\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.42\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.43\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.44\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.45\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.46\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional80_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional55_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.47\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.48\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.49\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.50\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_146\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional81_146\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional56_87\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.51\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.52\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.53\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.54\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.56\: signed(31 downto 0) := to_signed(0, 32);
@@ -6881,11 +6881,11 @@ begin
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.58\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.59\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.60\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.61\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.62\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.63\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional82_146\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional57_87\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.64\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.65\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.66\: signed(63 downto 0) := to_signed(0, 64);
@@ -6895,11 +6895,11 @@ begin
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.70\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.71\: boolean := false;
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.72\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional83_146\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional58_87\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.73\: boolean := false;
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_161\: unsigned(7 downto 0) := to_unsigned(0, 8);
-        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_161\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_106\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_106\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.74\: unsigned(7 downto 0) := to_unsigned(0, 8);
     begin 
@@ -6911,109 +6911,109 @@ begin
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).fromBitMask.parameter.Out.0\ <= false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_0\;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_146\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_87\ := to_unsigned(0, 8);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.3\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.4\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.5\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_146\ := false;
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_87\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.6\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.7\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_146\ := false;
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_87\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.9\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_146\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional74_146\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_159\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_159\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_87\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional49_87\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_104\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_104\ := to_unsigned(0, 8);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.0\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.10\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_146\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional75_146\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_160\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_160\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_87\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional50_87\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_105\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_105\ := to_unsigned(0, 8);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.11\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.12\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_146\ := false;
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_87\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.13\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_146\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional76_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_87\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional51_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.2\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.14\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.15\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.16\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.17\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.18\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_146\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional77_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_87\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional52_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.20\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.21\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.22\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.23\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.24\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.25\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.26\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_146\ := false;
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_87\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.27\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_146\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional78_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_87\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional53_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.4\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.28\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.29\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.30\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.31\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.32\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_146\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional79_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_87\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional54_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.33\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.5\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.34\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.35\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.36\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.37\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.38\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.39\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.40\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.42\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.43\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.44\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.45\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.46\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_146\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional80_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_87\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional55_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.47\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.48\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.49\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.6\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.7\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.50\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_146\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional81_146\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_87\ := to_signed(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional56_87\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.51\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.52\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.53\ := to_signed(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.54\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.55\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.56\ := to_signed(0, 32);
@@ -7021,11 +7021,11 @@ begin
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.58\ := to_signed(0, 64);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.59\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.60\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.61\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.62\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.63\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional82_146\ := to_unsigned(0, 32);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional57_87\ := to_unsigned(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.64\ := to_signed(0, 64);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.65\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.66\ := to_signed(0, 64);
@@ -7035,11 +7035,11 @@ begin
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.70\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.71\ := false;
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.72\ := to_unsigned(0, 32);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_146\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional83_146\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_87\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional58_87\ := to_unsigned(0, 8);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.73\ := false;
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_161\ := to_unsigned(0, 8);
-                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_161\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_106\ := to_unsigned(0, 8);
+                \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_106\ := to_unsigned(0, 8);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.8\ := to_signed(0, 32);
                 \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.74\ := to_unsigned(0, 8);
             else 
@@ -7065,34 +7065,34 @@ begin
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.left\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.left.parameter.In\;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.right\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.right.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 object95;
+                        -- Posit8E2 object66;
                         -- // Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::MultiplyBits(System.Byte,System.Byte).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- byte leftBits_146;
+                        -- byte leftBits_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- leftBits_146 = left.PositBits;
+                        -- leftBits_87 = left.PositBits;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.left\.\PositBits\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.left\.\PositBits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte rightBits_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- rightBits_146 = right.PositBits;
-                        -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.right\.\PositBits\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte return_146;
+                        -- byte rightBits_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(leftBits_146) == 128 || (int)(rightBits_146) == 128) {
-                        -- 	return_146 = 128;
-                        -- 	goto Exit_146;
+                        -- rightBits_87 = right.PositBits;
+                        -- 
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.right\.\PositBits\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- byte return_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(leftBits_87) == 128 || (int)(rightBits_87) == 128) {
+                        -- 	return_87 = 128;
+                        -- 	goto Exit_87;
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\), 32)) = to_signed(128, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\), 32)) = to_signed(128, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\), 32)) = to_signed(128, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\), 32)) = to_signed(128, 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.0\ or \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.1\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -7107,17 +7107,17 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.7866
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_3\ => 
-                        -- State for the label Exit_146.
+                        -- State for the label Exit_87.
                         -- The following section was transformed from the .NET statement below:
-                        -- object95 = new Posit8E2 (return_146, true);
+                        -- object66 = new Posit8E2 (return_87, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object95\.\IsNull\ := false;
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object95\.\PositBits\ := to_unsigned(0, 8);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object66\.\IsNull\ := false;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object66\.\PositBits\ := to_unsigned(0, 8);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object95\;
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object66\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_87\;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= true;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_63\;
@@ -7125,13 +7125,13 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(leftBits_146) == 0 || (int)(rightBits_146) == 0) {
-                        -- 	return_146 = 0;
-                        -- 	goto Exit_146;
+                        -- if ((int)(leftBits_87) == 0 || (int)(rightBits_87) == 0) {
+                        -- 	return_87 = 0;
+                        -- 	goto Exit_87;
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.3\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\), 32)) = to_signed(0, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.4\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\), 32)) = to_signed(0, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.3\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\), 32)) = to_signed(0, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.4\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\), 32)) = to_signed(0, 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.5\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.3\ or \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.4\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -7149,16 +7149,16 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_146 = 128;
-                        -- 	goto Exit_146;
+                        -- 	return_87 = 128;
+                        -- 	goto Exit_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_146 = 128;
+                        -- return_87 = 128;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_146\ := SmartResize(unsigned(to_signed(128, 32)), 8);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_87\ := SmartResize(unsigned(to_signed(128, 32)), 8);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_146;
+                        -- goto Exit_87;
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -7171,41 +7171,41 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag_146;
+                        -- bool flag_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_146 = ((int)(leftBits_146) & 128) != 0;
+                        -- flag_87 = ((int)(leftBits_87) & 128) != 0;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.6\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\), 32)) and to_signed(128, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.6\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\), 32)) and to_signed(128, 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.7\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.6\) /= to_signed(0, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.7\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.7\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag2_146;
+                        -- bool flag2_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag2_146 = ((int)(rightBits_146) & 128) != 0;
+                        -- flag2_87 = ((int)(rightBits_87) & 128) != 0;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.8\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\), 32)) and to_signed(128, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.8\ := signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\), 32)) and to_signed(128, 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.9\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.8\) /= to_signed(0, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.9\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num_146;
+                        -- uint num_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- byte conditional74_146;
+                        -- byte conditional49_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_146) {
+                        -- if (flag_87) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	byte bits_159;
-                        -- 	bits_159 = leftBits_146;
-                        -- 	byte return_159;
-                        -- 	return_159 = (byte)(~(int)(bits_159) + 1);
+                        -- 	byte bits_104;
+                        -- 	bits_104 = leftBits_87;
+                        -- 	byte return_104;
+                        -- 	return_104 = (byte)(~(int)(bits_104) + 1);
                         -- 	// Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	conditional74_146 = return_159;
+                        -- 	conditional49_87 = return_104;
                         -- } else {
-                        -- 	conditional74_146 = leftBits_146;
+                        -- 	conditional49_87 = leftBits_87;
                         -- }
                         -- 
 
@@ -7214,7 +7214,7 @@ begin
                         --     * The false branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_12\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_12\.
                         --     * Execution after either branch will continue in the following state: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\.
 
-                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_146\) then 
+                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_87\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_11\;
                         else 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_12\;
@@ -7224,16 +7224,16 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_146 = 0;
-                        -- 	goto Exit_146;
+                        -- 	return_87 = 0;
+                        -- 	goto Exit_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_146 = 0;
+                        -- return_87 = 0;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_146\ := SmartResize(unsigned(to_signed(0, 32)), 8);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_87\ := SmartResize(unsigned(to_signed(0, 32)), 8);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_146;
+                        -- goto Exit_87;
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -7246,27 +7246,27 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num_146 = (conditional74_146);
+                        -- num_87 = (conditional49_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_146\ := SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional74_146\), 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_87\ := SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional49_87\), 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num2_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- byte conditional75_146;
+                        -- uint num2_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag2_146) {
+                        -- byte conditional50_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag2_87) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	byte bits_160;
-                        -- 	bits_160 = rightBits_146;
-                        -- 	byte return_160;
-                        -- 	return_160 = (byte)(~(int)(bits_160) + 1);
+                        -- 	byte bits_105;
+                        -- 	bits_105 = rightBits_87;
+                        -- 	byte return_105;
+                        -- 	return_105 = (byte)(~(int)(bits_105) + 1);
                         -- 	// Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	conditional75_146 = return_160;
+                        -- 	conditional50_87 = return_105;
                         -- } else {
-                        -- 	conditional75_146 = rightBits_146;
+                        -- 	conditional50_87 = rightBits_87;
                         -- }
                         -- 
 
@@ -7275,7 +7275,7 @@ begin
                         --     * The false branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_15\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_15\.
                         --     * Execution after either branch will continue in the following state: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\.
 
-                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_146\) then 
+                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_87\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_14\;
                         else 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_15\;
@@ -7287,12 +7287,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	byte bits_159;
-                        -- 	bits_159 = leftBits_146;
-                        -- 	byte return_159;
-                        -- 	return_159 = (byte)(~(int)(bits_159) + 1);
+                        -- 	byte bits_104;
+                        -- 	bits_104 = leftBits_87;
+                        -- 	byte return_104;
+                        -- 	return_104 = (byte)(~(int)(bits_104) + 1);
                         -- 	// Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	conditional74_146 = return_159;
+                        -- 	conditional49_87 = return_104;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -7300,26 +7300,26 @@ begin
                         -- // Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- byte bits_159;
+                        -- byte bits_104;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_159 = leftBits_146;
+                        -- bits_104 = leftBits_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_159\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_104\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte return_159;
+                        -- byte return_104;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_159 = (byte)(~(int)(bits_159) + 1);
+                        -- return_104 = (byte)(~(int)(bits_104) + 1);
                         -- // Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.0\ := not(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_159\), 32)));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.0\ := not(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_104\), 32)));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.10\ := SmartResize(unsigned(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.0\ + to_signed(1, 32)), 8);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_159\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.10\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_104\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.10\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional74_146 = return_159;
+                        -- conditional49_87 = return_104;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional74_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_159\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional49_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_104\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_7\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_11\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\;
@@ -7329,13 +7329,13 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_7\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional74_146 = leftBits_146;
+                        -- 	conditional49_87 = leftBits_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional74_146 = leftBits_146;
+                        -- conditional49_87 = leftBits_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional74_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional49_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.leftBits_87\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_7\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_12\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\;
@@ -7344,37 +7344,37 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_146 = (conditional75_146);
+                        -- num2_87 = (conditional50_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_146\ := SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional75_146\), 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_87\ := SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional50_87\), 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num3_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num3_146 = num_146 << 25;
-                        -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.12\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_146\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.12\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag3_146;
+                        -- uint num3_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag3_146 = num3_146 >= 2147483648u;
+                        -- num3_87 = num_87 << 25;
+                        -- 
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.12\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num_87\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.12\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag3_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag3_87 = num3_87 >= 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.13\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\ >= "10000000000000000000000000000000";
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.13\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.13\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\ >= "10000000000000000000000000000000";
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num4_146;
+                        -- uint num4_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional76_146;
+                        -- uint conditional51_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_146) {
-                        -- 	conditional76_146 = (~num3_146);
+                        -- if (flag3_87) {
+                        -- 	conditional51_87 = (~num3_87);
                         -- } else {
-                        -- 	conditional76_146 = num3_146;
+                        -- 	conditional51_87 = num3_87;
                         -- }
                         -- 
 
@@ -7383,7 +7383,7 @@ begin
                         --     * The false branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_18\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_18\.
                         --     * Execution after either branch will continue in the following state: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\.
 
-                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_146\) then 
+                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_87\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_17\;
                         else 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_18\;
@@ -7395,12 +7395,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	byte bits_160;
-                        -- 	bits_160 = rightBits_146;
-                        -- 	byte return_160;
-                        -- 	return_160 = (byte)(~(int)(bits_160) + 1);
+                        -- 	byte bits_105;
+                        -- 	bits_105 = rightBits_87;
+                        -- 	byte return_105;
+                        -- 	return_105 = (byte)(~(int)(bits_105) + 1);
                         -- 	// Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	conditional75_146 = return_160;
+                        -- 	conditional50_87 = return_105;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -7408,26 +7408,26 @@ begin
                         -- // Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- byte bits_160;
+                        -- byte bits_105;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_160 = rightBits_146;
+                        -- bits_105 = rightBits_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_160\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_105\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte return_160;
+                        -- byte return_105;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_160 = (byte)(~(int)(bits_160) + 1);
+                        -- return_105 = (byte)(~(int)(bits_105) + 1);
                         -- // Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.1\ := not(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_160\), 32)));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.1\ := not(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_105\), 32)));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.11\ := SmartResize(unsigned(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.1\ + to_signed(1, 32)), 8);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_160\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.11\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_105\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.11\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional75_146 = return_160;
+                        -- conditional50_87 = return_105;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional75_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_160\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional50_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_105\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_14\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\;
@@ -7437,13 +7437,13 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional75_146 = rightBits_146;
+                        -- 	conditional50_87 = rightBits_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional75_146 = rightBits_146;
+                        -- conditional50_87 = rightBits_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional75_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional50_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.rightBits_87\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_10\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_15\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\;
@@ -7452,20 +7452,20 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_146 = (conditional76_146);
+                        -- num4_87 = (conditional51_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional76_146\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional51_87\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num5_146;
+                        -- int num5_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_146 = 0;
+                        -- num5_87 = 0;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\ := to_signed(0, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num4_146 < 2147483648u) {
-                        -- 	num4_146 = num4_146 << 1;
-                        -- 	num5_146 = num5_146 + 1;
+                        -- while (num4_87 < 2147483648u) {
+                        -- 	num4_87 = num4_87 << 1;
+                        -- 	num5_87 = num5_87 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -7475,14 +7475,14 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional76_146 = (~num3_146);
+                        -- 	conditional51_87 = (~num3_87);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional76_146 = (~num3_146);
+                        -- conditional51_87 = (~num3_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.2\ := not(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional76_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.2\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.2\ := not(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional51_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_17\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\;
@@ -7492,13 +7492,13 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional76_146 = num3_146;
+                        -- 	conditional51_87 = num3_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional76_146 = num3_146;
+                        -- conditional51_87 = num3_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional76_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional51_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_13\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_18\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\;
@@ -7508,21 +7508,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\.
                         -- The while loop's condition:
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.14\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_146\ < "10000000000000000000000000000000";
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.14\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_87\ < "10000000000000000000000000000000";
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.14\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num4_146 = num4_146 << 1;
-                            -- 	num5_146 = num5_146 + 1;
+                            -- 	num4_87 = num4_87 << 1;
+                            -- 	num5_87 = num5_87 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_146 = num4_146 << 1;
+                            -- num4_87 = num4_87 << 1;
                             -- 
-                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.15\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_146\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.15\;
+                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.15\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_87\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num4_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.15\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num5_146 = num5_146 + 1;
+                            -- num5_87 = num5_87 + 1;
                             -- 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_21\;
                         else 
@@ -7532,25 +7532,25 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_20\ => 
                         -- State after the while loop which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num6_146;
+                        -- uint num6_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_146 = num3_146 << num5_146 + 1;
+                        -- num6_87 = num3_87 << num5_87 + 1;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.17\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\ + to_signed(1, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.18\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_146\, to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.17\, 5))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.18\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.17\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\ + to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.18\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num3_87\, to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.17\, 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.18\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional77_146;
+                        -- int num7_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag3_146) {
-                        -- 	conditional77_146 = (num5_146 - 1);
+                        -- int conditional52_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag3_87) {
+                        -- 	conditional52_87 = (num5_87 - 1);
                         -- } else {
-                        -- 	conditional77_146 = (-num5_146);
+                        -- 	conditional52_87 = (-num5_87);
                         -- }
                         -- 
 
@@ -7559,7 +7559,7 @@ begin
                         --     * The false branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_24\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_24\.
                         --     * Execution after either branch will continue in the following state: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_22\.
 
-                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_146\) then 
+                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag3_87\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_23\;
                         else 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_24\;
@@ -7567,8 +7567,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.837
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_21\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.16\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\ + to_signed(1, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.16\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.16\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\ + to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.16\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_16\ if the loop wasn't exited with a state change.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_21\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_19\;
@@ -7577,17 +7577,17 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_22\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_146 = ((conditional77_146) << 2) + (int)(num6_146 >> 30);
+                        -- num7_87 = ((conditional52_87) << 2) + (int)(num6_87 >> 30);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.20\ := shift_left((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional77_146\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.21\ := signed(shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_146\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.20\ := shift_left((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional52_87\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.21\ := signed(shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_87\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.22\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.20\) + (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.21\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.22\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.22\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num8_146;
+                        -- uint num8_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_146 = 0x40u | (num6_146 << 2 >> 26);
+                        -- num8_87 = 0x40u | (num6_87 << 2 >> 26);
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_25\;
                         -- Clock cycles needed to complete this state (approximation): 0.8601
@@ -7595,14 +7595,14 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional77_146 = (num5_146 - 1);
+                        -- 	conditional52_87 = (num5_87 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional77_146 = (num5_146 - 1);
+                        -- conditional52_87 = (num5_87 - 1);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.19\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\ - to_signed(1, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional77_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.19\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.19\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\ - to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional52_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.19\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_20\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_23\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_22\;
@@ -7612,14 +7612,14 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional77_146 = (-num5_146);
+                        -- 	conditional52_87 = (-num5_87);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional77_146 = (-num5_146);
+                        -- conditional52_87 = (-num5_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.3\ := -\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_146\;
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional77_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.3\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.3\ := -\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num5_87\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional52_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_20\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_24\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_22\;
@@ -7627,42 +7627,42 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_25\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.23\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_146\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.23\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num6_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.24\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.23\, to_integer(unsigned(SmartResize(to_signed(26, 32), 5) and "11111")));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.25\ := to_unsigned(64, 32) or (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.24\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.25\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num9_146;
+                        -- uint num9_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_146 = num2_146 << 25;
+                        -- num9_87 = num2_87 << 25;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.26\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_146\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.26\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.26\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num2_87\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- bool flag4_146;
+                        -- bool flag4_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag4_146 = num9_146 >= 2147483648u;
+                        -- flag4_87 = num9_87 >= 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\;
                         -- Clock cycles needed to complete this state (approximation): 0.7089
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.27\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\ >= "10000000000000000000000000000000";
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.27\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.27\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\ >= "10000000000000000000000000000000";
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.27\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num10_146;
+                        -- uint num10_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional78_146;
+                        -- uint conditional53_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_146) {
-                        -- 	conditional78_146 = (~num9_146);
+                        -- if (flag4_87) {
+                        -- 	conditional53_87 = (~num9_87);
                         -- } else {
-                        -- 	conditional78_146 = num9_146;
+                        -- 	conditional53_87 = num9_87;
                         -- }
                         -- 
 
@@ -7671,7 +7671,7 @@ begin
                         --     * The false branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_29\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_29\.
                         --     * Execution after either branch will continue in the following state: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\.
 
-                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_146\) then 
+                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_87\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_28\;
                         else 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_29\;
@@ -7680,20 +7680,20 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_146 = (conditional78_146);
+                        -- num10_87 = (conditional53_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional78_146\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional53_87\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num11_146;
+                        -- int num11_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_146 = 0;
+                        -- num11_87 = 0;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\ := to_signed(0, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num10_146 < 2147483648u) {
-                        -- 	num10_146 = num10_146 << 1;
-                        -- 	num11_146 = num11_146 + 1;
+                        -- while (num10_87 < 2147483648u) {
+                        -- 	num10_87 = num10_87 << 1;
+                        -- 	num11_87 = num11_87 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -7703,14 +7703,14 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional78_146 = (~num9_146);
+                        -- 	conditional53_87 = (~num9_87);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional78_146 = (~num9_146);
+                        -- conditional53_87 = (~num9_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.4\ := not(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional78_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.4\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.4\ := not(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional53_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.4\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_28\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\;
@@ -7720,13 +7720,13 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional78_146 = num9_146;
+                        -- 	conditional53_87 = num9_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional78_146 = num9_146;
+                        -- conditional53_87 = num9_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional78_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional53_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_26\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_29\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\;
@@ -7736,21 +7736,21 @@ begin
                         -- Repeated state of the while loop which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\.
                         -- The while loop's condition:
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.28\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_146\ < "10000000000000000000000000000000";
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.28\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_87\ < "10000000000000000000000000000000";
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.28\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num10_146 = num10_146 << 1;
-                            -- 	num11_146 = num11_146 + 1;
+                            -- 	num10_87 = num10_87 << 1;
+                            -- 	num11_87 = num11_87 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num10_146 = num10_146 << 1;
+                            -- num10_87 = num10_87 << 1;
                             -- 
-                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.29\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_146\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.29\;
+                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.29\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_87\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num10_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.29\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num11_146 = num11_146 + 1;
+                            -- num11_87 = num11_87 + 1;
                             -- 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_32\;
                         else 
@@ -7760,25 +7760,25 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_31\ => 
                         -- State after the while loop which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num12_146;
+                        -- uint num12_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_146 = num9_146 << num11_146 + 1;
+                        -- num12_87 = num9_87 << num11_87 + 1;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.31\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\ + to_signed(1, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.32\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_146\, to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.31\, 5))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.32\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.31\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\ + to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.32\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num9_87\, to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.31\, 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.32\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num13_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional79_146;
+                        -- int num13_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag4_146) {
-                        -- 	conditional79_146 = (num11_146 - 1);
+                        -- int conditional54_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag4_87) {
+                        -- 	conditional54_87 = (num11_87 - 1);
                         -- } else {
-                        -- 	conditional79_146 = (-num11_146);
+                        -- 	conditional54_87 = (-num11_87);
                         -- }
                         -- 
 
@@ -7787,7 +7787,7 @@ begin
                         --     * The false branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_35\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_35\.
                         --     * Execution after either branch will continue in the following state: \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_33\.
 
-                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_146\) then 
+                        if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag4_87\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_34\;
                         else 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_35\;
@@ -7795,8 +7795,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.837
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_32\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.30\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\ + to_signed(1, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.30\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.30\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\ + to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.30\;
                         -- Returning to the repeated state of the while loop which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_27\ if the loop wasn't exited with a state change.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_32\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_30\;
@@ -7805,17 +7805,17 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_33\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_146 = ((conditional79_146) << 2) + (int)(num12_146 >> 30);
+                        -- num13_87 = ((conditional54_87) << 2) + (int)(num12_87 >> 30);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.34\ := shift_left((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional79_146\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.35\ := signed(shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_146\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.34\ := shift_left((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional54_87\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.35\ := signed(shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_87\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.36\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.34\) + (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.35\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.36\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.36\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num14_146;
+                        -- uint num14_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_146 = 0x40u | (num12_146 << 2 >> 26);
+                        -- num14_87 = 0x40u | (num12_87 << 2 >> 26);
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_36\;
                         -- Clock cycles needed to complete this state (approximation): 0.8601
@@ -7823,14 +7823,14 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional79_146 = (num11_146 - 1);
+                        -- 	conditional54_87 = (num11_87 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional79_146 = (num11_146 - 1);
+                        -- conditional54_87 = (num11_87 - 1);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.33\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\ - to_signed(1, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional79_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.33\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.33\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\ - to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional54_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.33\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_31\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_34\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_33\;
@@ -7840,14 +7840,14 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional79_146 = (-num11_146);
+                        -- 	conditional54_87 = (-num11_87);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional79_146 = (-num11_146);
+                        -- conditional54_87 = (-num11_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.5\ := -\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_146\;
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional79_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.5\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.5\ := -\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num11_87\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional54_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.5\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_31\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_35\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_33\;
@@ -7855,83 +7855,83 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_36\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.37\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_146\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.37\ := shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num12_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.38\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.37\, to_integer(unsigned(SmartResize(to_signed(26, 32), 5) and "11111")));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.39\ := to_unsigned(64, 32) or (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.38\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.39\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.39\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num15_146;
+                        -- uint num15_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_146 = num8_146 * num14_146;
+                        -- num15_87 = num8_87 * num14_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.40\ := SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_146\ * \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_146\, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.40\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.40\ := SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num8_87\ * \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num14_87\, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.40\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num16_146;
+                        -- int num16_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_146 = (int)(num15_146 >> 13);
+                        -- num16_87 = (int)(num15_87 >> 13);
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_37\;
                         -- Clock cycles needed to complete this state (approximation): 0.94935
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_37\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.41\ := signed(shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_146\, to_integer(unsigned(SmartResize(to_signed(13, 32), 5) and "11111"))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.41\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.41\ := signed(shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_87\, to_integer(unsigned(SmartResize(to_signed(13, 32), 5) and "11111"))));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.41\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num17_146;
+                        -- int num17_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_146 = num7_146 + num13_146 + num16_146;
+                        -- num17_87 = num7_87 + num13_87 + num16_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.42\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_146\ + \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.42\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num7_87\ + \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num13_87\;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_38\;
                         -- Clock cycles needed to complete this state (approximation): 0.7257
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_38\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.43\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.42\ + \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_146\;
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.43\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.43\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.42\ + \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_87\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.43\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num18_146;
+                        -- uint num18_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_146 >= 24) {
-                        -- 	num18_146 = 127u;
-                        -- } else if (num17_146 < -24) {
-                        -- 	num18_146 = 1u;
+                        -- if (num17_87 >= 24) {
+                        -- 	num18_87 = 127u;
+                        -- } else if (num17_87 < -24) {
+                        -- 	num18_87 = 1u;
                         -- } else {
-                        -- 	int num19_146;
-                        -- 	num19_146 = num17_146 >> 2;
-                        -- 	uint num20_146;
-                        -- 	uint conditional80_146;
-                        -- 	if ((num19_146 >= 0)) {
-                        -- 		conditional80_146 = (~(4294967295u >> num19_146 + 1));
+                        -- 	int num19_87;
+                        -- 	num19_87 = num17_87 >> 2;
+                        -- 	uint num20_87;
+                        -- 	uint conditional55_87;
+                        -- 	if ((num19_87 >= 0)) {
+                        -- 		conditional55_87 = (~(4294967295u >> num19_87 + 1));
                         -- 	} else {
-                        -- 		conditional80_146 = (2147483648u >> -num19_146);
+                        -- 		conditional55_87 = (2147483648u >> -num19_87);
                         -- 	}
-                        -- 	num20_146 = (conditional80_146);
-                        -- 	int num21_146;
-                        -- 	int conditional81_146;
-                        -- 	if ((num19_146 >= 0)) {
-                        -- 		conditional81_146 = (num19_146 + 2);
+                        -- 	num20_87 = (conditional55_87);
+                        -- 	int num21_87;
+                        -- 	int conditional56_87;
+                        -- 	if ((num19_87 >= 0)) {
+                        -- 		conditional56_87 = (num19_87 + 2);
                         -- 	} else {
-                        -- 		conditional81_146 = (1 - num19_146);
+                        -- 		conditional56_87 = (1 - num19_87);
                         -- 	}
-                        -- 	num21_146 = (conditional81_146);
-                        -- 	uint num22_146;
-                        -- 	num22_146 = (uint)((num17_146 & 3) << 30) | (((long)((num15_146 << 19 - num16_146)) & 2147483647L) >> 1);
-                        -- 	uint num23_146;
-                        -- 	num23_146 = num20_146 | (num22_146 >> num21_146);
-                        -- 	num18_146 = num23_146 >> 25;
-                        -- 	uint conditional82_146;
-                        -- 	conditional82_146 = 1u;
-                        -- 	if ((long)((num23_146 & 0x1000000u)) != 0L && ((long)((num23_146 & 0xFFFFFFu)) != 0L || (long)((num18_146 & (conditional82_146))) != 0L)) {
-                        -- 		num18_146 = (uint)((long)(num18_146) + 1L);
+                        -- 	num21_87 = (conditional56_87);
+                        -- 	uint num22_87;
+                        -- 	num22_87 = (uint)((num17_87 & 3) << 30) | (((long)((num15_87 << 19 - num16_87)) & 2147483647L) >> 1);
+                        -- 	uint num23_87;
+                        -- 	num23_87 = num20_87 | (num22_87 >> num21_87);
+                        -- 	num18_87 = num23_87 >> 25;
+                        -- 	uint conditional57_87;
+                        -- 	conditional57_87 = 1u;
+                        -- 	if ((long)((num23_87 & 0x1000000u)) != 0L && ((long)((num23_87 & 0xFFFFFFu)) != 0L || (long)((num18_87 & (conditional57_87))) != 0L)) {
+                        -- 		num18_87 = (uint)((long)(num18_87) + 1L);
                         -- 	}
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.44\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\ >= to_signed(24, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.44\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\ >= to_signed(24, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_40\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_40\.
@@ -7947,30 +7947,30 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_39\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
-                        -- byte b_146;
+                        -- byte b_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b_146 = (byte)num18_146;
+                        -- b_87 = (byte)num18_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_146\ := SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\, 8);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_87\ := SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\, 8);
                         -- The following section was transformed from the .NET statement below:
-                        -- byte conditional83_146;
+                        -- byte conditional58_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((flag_146 != flag2_146)) {
+                        -- if ((flag_87 != flag2_87)) {
                         -- 	;
                         -- 	// Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	byte bits_161;
-                        -- 	bits_161 = b_146;
-                        -- 	byte return_161;
-                        -- 	return_161 = (byte)(~(int)(bits_161) + 1);
+                        -- 	byte bits_106;
+                        -- 	bits_106 = b_87;
+                        -- 	byte return_106;
+                        -- 	return_106 = (byte)(~(int)(bits_106) + 1);
                         -- 	// Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	conditional83_146 = return_161;
+                        -- 	conditional58_87 = return_106;
                         -- } else {
-                        -- 	conditional83_146 = b_146;
+                        -- 	conditional58_87 = b_87;
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.73\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_146\ /= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.73\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag_87\ /= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.flag2_87\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_61\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_61\.
@@ -7987,13 +7987,13 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_146 = 127u;
+                        -- 	num18_87 = 127u;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_146 = 127u;
+                        -- num18_87 = 127u;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\ := to_unsigned(127, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\ := to_unsigned(127, 32);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_38\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_40\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_39\;
@@ -8002,40 +8002,40 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_41\ => 
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_38\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num17_146 < -24) {
-                        -- 	num18_146 = 1u;
+                        -- if (num17_87 < -24) {
+                        -- 	num18_87 = 1u;
                         -- } else {
-                        -- 	int num19_146;
-                        -- 	num19_146 = num17_146 >> 2;
-                        -- 	uint num20_146;
-                        -- 	uint conditional80_146;
-                        -- 	if ((num19_146 >= 0)) {
-                        -- 		conditional80_146 = (~(4294967295u >> num19_146 + 1));
+                        -- 	int num19_87;
+                        -- 	num19_87 = num17_87 >> 2;
+                        -- 	uint num20_87;
+                        -- 	uint conditional55_87;
+                        -- 	if ((num19_87 >= 0)) {
+                        -- 		conditional55_87 = (~(4294967295u >> num19_87 + 1));
                         -- 	} else {
-                        -- 		conditional80_146 = (2147483648u >> -num19_146);
+                        -- 		conditional55_87 = (2147483648u >> -num19_87);
                         -- 	}
-                        -- 	num20_146 = (conditional80_146);
-                        -- 	int num21_146;
-                        -- 	int conditional81_146;
-                        -- 	if ((num19_146 >= 0)) {
-                        -- 		conditional81_146 = (num19_146 + 2);
+                        -- 	num20_87 = (conditional55_87);
+                        -- 	int num21_87;
+                        -- 	int conditional56_87;
+                        -- 	if ((num19_87 >= 0)) {
+                        -- 		conditional56_87 = (num19_87 + 2);
                         -- 	} else {
-                        -- 		conditional81_146 = (1 - num19_146);
+                        -- 		conditional56_87 = (1 - num19_87);
                         -- 	}
-                        -- 	num21_146 = (conditional81_146);
-                        -- 	uint num22_146;
-                        -- 	num22_146 = (uint)((num17_146 & 3) << 30) | (((long)((num15_146 << 19 - num16_146)) & 2147483647L) >> 1);
-                        -- 	uint num23_146;
-                        -- 	num23_146 = num20_146 | (num22_146 >> num21_146);
-                        -- 	num18_146 = num23_146 >> 25;
-                        -- 	uint conditional82_146;
-                        -- 	conditional82_146 = 1u;
-                        -- 	if ((long)((num23_146 & 0x1000000u)) != 0L && ((long)((num23_146 & 0xFFFFFFu)) != 0L || (long)((num18_146 & (conditional82_146))) != 0L)) {
-                        -- 		num18_146 = (uint)((long)(num18_146) + 1L);
+                        -- 	num21_87 = (conditional56_87);
+                        -- 	uint num22_87;
+                        -- 	num22_87 = (uint)((num17_87 & 3) << 30) | (((long)((num15_87 << 19 - num16_87)) & 2147483647L) >> 1);
+                        -- 	uint num23_87;
+                        -- 	num23_87 = num20_87 | (num22_87 >> num21_87);
+                        -- 	num18_87 = num23_87 >> 25;
+                        -- 	uint conditional57_87;
+                        -- 	conditional57_87 = 1u;
+                        -- 	if ((long)((num23_87 & 0x1000000u)) != 0L && ((long)((num23_87 & 0xFFFFFFu)) != 0L || (long)((num18_87 & (conditional57_87))) != 0L)) {
+                        -- 		num18_87 = (uint)((long)(num18_87) + 1L);
                         -- 	}
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.45\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\ < to_signed(-24, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.45\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\ < to_signed(-24, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_43\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_43\.
@@ -8059,13 +8059,13 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_146 = 1u;
+                        -- 	num18_87 = 1u;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_146 = 1u;
+                        -- num18_87 = 1u;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\ := to_unsigned(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\ := to_unsigned(1, 32);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_41\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_43\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_42\;
@@ -8075,58 +8075,58 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num19_146;
-                        -- 	num19_146 = num17_146 >> 2;
-                        -- 	uint num20_146;
-                        -- 	uint conditional80_146;
-                        -- 	if ((num19_146 >= 0)) {
-                        -- 		conditional80_146 = (~(4294967295u >> num19_146 + 1));
+                        -- 	int num19_87;
+                        -- 	num19_87 = num17_87 >> 2;
+                        -- 	uint num20_87;
+                        -- 	uint conditional55_87;
+                        -- 	if ((num19_87 >= 0)) {
+                        -- 		conditional55_87 = (~(4294967295u >> num19_87 + 1));
                         -- 	} else {
-                        -- 		conditional80_146 = (2147483648u >> -num19_146);
+                        -- 		conditional55_87 = (2147483648u >> -num19_87);
                         -- 	}
-                        -- 	num20_146 = (conditional80_146);
-                        -- 	int num21_146;
-                        -- 	int conditional81_146;
-                        -- 	if ((num19_146 >= 0)) {
-                        -- 		conditional81_146 = (num19_146 + 2);
+                        -- 	num20_87 = (conditional55_87);
+                        -- 	int num21_87;
+                        -- 	int conditional56_87;
+                        -- 	if ((num19_87 >= 0)) {
+                        -- 		conditional56_87 = (num19_87 + 2);
                         -- 	} else {
-                        -- 		conditional81_146 = (1 - num19_146);
+                        -- 		conditional56_87 = (1 - num19_87);
                         -- 	}
-                        -- 	num21_146 = (conditional81_146);
-                        -- 	uint num22_146;
-                        -- 	num22_146 = (uint)((num17_146 & 3) << 30) | (((long)((num15_146 << 19 - num16_146)) & 2147483647L) >> 1);
-                        -- 	uint num23_146;
-                        -- 	num23_146 = num20_146 | (num22_146 >> num21_146);
-                        -- 	num18_146 = num23_146 >> 25;
-                        -- 	uint conditional82_146;
-                        -- 	conditional82_146 = 1u;
-                        -- 	if ((long)((num23_146 & 0x1000000u)) != 0L && ((long)((num23_146 & 0xFFFFFFu)) != 0L || (long)((num18_146 & (conditional82_146))) != 0L)) {
-                        -- 		num18_146 = (uint)((long)(num18_146) + 1L);
+                        -- 	num21_87 = (conditional56_87);
+                        -- 	uint num22_87;
+                        -- 	num22_87 = (uint)((num17_87 & 3) << 30) | (((long)((num15_87 << 19 - num16_87)) & 2147483647L) >> 1);
+                        -- 	uint num23_87;
+                        -- 	num23_87 = num20_87 | (num22_87 >> num21_87);
+                        -- 	num18_87 = num23_87 >> 25;
+                        -- 	uint conditional57_87;
+                        -- 	conditional57_87 = 1u;
+                        -- 	if ((long)((num23_87 & 0x1000000u)) != 0L && ((long)((num23_87 & 0xFFFFFFu)) != 0L || (long)((num18_87 & (conditional57_87))) != 0L)) {
+                        -- 		num18_87 = (uint)((long)(num18_87) + 1L);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num19_146;
+                        -- int num19_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num19_146 = num17_146 >> 2;
+                        -- num19_87 = num17_87 >> 2;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.46\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.46\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.46\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.46\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num20_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional80_146;
+                        -- uint num20_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_146 >= 0)) {
-                        -- 	conditional80_146 = (~(4294967295u >> num19_146 + 1));
+                        -- uint conditional55_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_87 >= 0)) {
+                        -- 	conditional55_87 = (~(4294967295u >> num19_87 + 1));
                         -- } else {
-                        -- 	conditional80_146 = (2147483648u >> -num19_146);
+                        -- 	conditional55_87 = (2147483648u >> -num19_87);
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.47\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\ >= to_signed(0, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.47\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_46\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_47\.
@@ -8142,23 +8142,23 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num20_146 = (conditional80_146);
+                        -- num20_87 = (conditional55_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional80_146\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional55_87\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num21_146;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional81_146;
+                        -- int num21_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_146 >= 0)) {
-                        -- 	conditional81_146 = (num19_146 + 2);
+                        -- int conditional56_87;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num19_87 >= 0)) {
+                        -- 	conditional56_87 = (num19_87 + 2);
                         -- } else {
-                        -- 	conditional81_146 = (1 - num19_146);
+                        -- 	conditional56_87 = (1 - num19_87);
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.51\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\ >= to_signed(0, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.51\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_50\ and ends in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_50\.
@@ -8175,21 +8175,21 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional80_146 = (~(4294967295u >> num19_146 + 1));
+                        -- 	conditional55_87 = (~(4294967295u >> num19_87 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional80_146 = (~(4294967295u >> num19_146 + 1));
+                        -- conditional55_87 = (~(4294967295u >> num19_87 + 1));
                         -- 
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.48\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\ + to_signed(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.48\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\ + to_signed(1, 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_47\;
                         -- Clock cycles needed to complete this state (approximation): 0.51825
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_47\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.49\ := shift_right("11111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.48\, 5) and "11111")));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.6\ := not((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.49\));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional80_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.6\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional55_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.6\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_44\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_47\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\;
@@ -8199,16 +8199,16 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional80_146 = (2147483648u >> -num19_146);
+                        -- 	conditional55_87 = (2147483648u >> -num19_87);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional80_146 = (2147483648u >> -num19_146);
+                        -- conditional55_87 = (2147483648u >> -num19_87);
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.7\ := -\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.7\ := -\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.50\ := shift_right("10000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.7\, 5) and "11111")));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional80_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.50\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional55_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.50\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_44\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_48\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\;
@@ -8217,32 +8217,32 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_49\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num21_146 = (conditional81_146);
+                        -- num21_87 = (conditional56_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional81_146\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional56_87\);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num22_146;
+                        -- uint num22_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num22_146 = (uint)((num17_146 & 3) << 30) | (((long)((num15_146 << 19 - num16_146)) & 2147483647L) >> 1);
+                        -- num22_87 = (uint)((num17_87 & 3) << 30) | (((long)((num15_87 << 19 - num16_87)) & 2147483647L) >> 1);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.54\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_146\ and to_signed(3, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.54\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num17_87\ and to_signed(3, 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.55\ := unsigned(shift_left((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.54\), to_integer(unsigned(SmartResize(to_signed(30, 32), 5)))));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.56\ := to_signed(19, 32) - \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.56\ := to_signed(19, 32) - \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num16_87\;
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_52\;
                         -- Clock cycles needed to complete this state (approximation): 0.58665
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_50\ => 
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional81_146 = (num19_146 + 2);
+                        -- 	conditional56_87 = (num19_87 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional81_146 = (num19_146 + 2);
+                        -- conditional56_87 = (num19_87 + 2);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.52\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\ + to_signed(2, 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional81_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.52\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.52\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\ + to_signed(2, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional56_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.52\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_50\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_49\;
@@ -8252,14 +8252,14 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional81_146 = (1 - num19_146);
+                        -- 	conditional56_87 = (1 - num19_87);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional81_146 = (1 - num19_146);
+                        -- conditional56_87 = (1 - num19_87);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_146\;
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional81_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.53\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.53\ := to_signed(1, 32) - \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num19_87\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional56_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.53\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_45\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_51\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_49\;
@@ -8267,7 +8267,7 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3564
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_52\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.57\ := signed(SmartResize(shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_146\, to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.56\, 5)))), 64));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.57\ := signed(SmartResize(shift_left(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num15_87\, to_integer(unsigned(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.56\, 5)))), 64));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.58\ := signed(SmartResize(((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.57\)), 64)) and to_signed(2147483647, 64);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_53\;
                         -- Clock cycles needed to complete this state (approximation): 0.6618
@@ -8275,50 +8275,50 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.59\ := SmartResize(unsigned(shift_right((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.58\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111")))), 32);
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.60\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.55\) or (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.59\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.60\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.60\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num23_146;
+                        -- uint num23_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num23_146 = num20_146 | (num22_146 >> num21_146);
+                        -- num23_87 = num20_87 | (num22_87 >> num21_87);
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_54\;
                         -- Clock cycles needed to complete this state (approximation): 0.4947
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_54\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.61\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_146\, to_integer(unsigned(SmartResize(unsigned(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_146\), 5) and "11111")));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.62\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_146\ or (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.61\);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.62\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.61\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num22_87\, to_integer(unsigned(SmartResize(unsigned(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num21_87\), 5) and "11111")));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.62\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num20_87\ or (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.61\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.62\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_146 = num23_146 >> 25;
+                        -- num18_87 = num23_87 >> 25;
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_55\;
                         -- Clock cycles needed to complete this state (approximation): 0.76485
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_55\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.63\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_146\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5) and "11111")));
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.63\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.63\ := shift_right(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_87\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5) and "11111")));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.63\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional82_146;
+                        -- uint conditional57_87;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional82_146 = 1u;
+                        -- conditional57_87 = 1u;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional82_146\ := to_unsigned(1, 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional57_87\ := to_unsigned(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)((num23_146 & 0x1000000u)) != 0L && ((long)((num23_146 & 0xFFFFFFu)) != 0L || (long)((num18_146 & (conditional82_146))) != 0L)) {
-                        -- 	num18_146 = (uint)((long)(num18_146) + 1L);
+                        -- if ((long)((num23_87 & 0x1000000u)) != 0L && ((long)((num23_87 & 0xFFFFFFu)) != 0L || (long)((num18_87 & (conditional57_87))) != 0L)) {
+                        -- 	num18_87 = (uint)((long)(num18_87) + 1L);
                         -- }
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.64\ := signed(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_146\ and to_unsigned(16777216, 32), 64));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.64\ := signed(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_87\ and to_unsigned(16777216, 32), 64));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.65\ := signed(SmartResize(((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.64\)), 64)) /= to_signed(0, 64);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.66\ := signed(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_146\ and to_unsigned(16777215, 32), 64));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.66\ := signed(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num23_87\ and to_unsigned(16777215, 32), 64));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_56\;
                         -- Clock cycles needed to complete this state (approximation): 0.9945
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_56\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.67\ := signed(SmartResize(((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.66\)), 64)) /= to_signed(0, 64);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.68\ := signed(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\ and (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional82_146\), 64));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.68\ := signed(SmartResize(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\ and (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional57_87\), 64));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_57\;
                         -- Clock cycles needed to complete this state (approximation): 0.5658
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_57\ => 
@@ -8349,14 +8349,14 @@ begin
                         -- True branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_57\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num18_146 = (uint)((long)(num18_146) + 1L);
+                        -- 	num18_87 = (uint)((long)(num18_87) + 1L);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_146 = (uint)((long)(num18_146) + 1L);
+                        -- num18_87 = (uint)((long)(num18_87) + 1L);
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.72\ := SmartResize(unsigned(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\), 64)) + to_signed(1, 64)), 32);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_146\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.72\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.72\ := SmartResize(unsigned(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\), 64)) + to_signed(1, 64)), 32);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.num18_87\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.72\);
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_57\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_59\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_58\;
@@ -8365,11 +8365,11 @@ begin
                     when \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_60\ => 
                         -- State after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_39\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_146 = conditional83_146;
+                        -- return_87 = conditional58_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional83_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional58_87\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_146:
+                        -- Exit_87:
                         -- // Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::MultiplyBits(System.Byte,System.Byte).
                         -- 
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_3\;
@@ -8380,12 +8380,12 @@ begin
                         -- {
                         -- 	;
                         -- 	// Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	byte bits_161;
-                        -- 	bits_161 = b_146;
-                        -- 	byte return_161;
-                        -- 	return_161 = (byte)(~(int)(bits_161) + 1);
+                        -- 	byte bits_106;
+                        -- 	bits_106 = b_87;
+                        -- 	byte return_106;
+                        -- 	return_106 = (byte)(~(int)(bits_106) + 1);
                         -- 	// Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
-                        -- 	conditional83_146 = return_161;
+                        -- 	conditional58_87 = return_106;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
@@ -8393,26 +8393,26 @@ begin
                         -- // Starting inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- byte bits_161;
+                        -- byte bits_106;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- bits_161 = b_146;
+                        -- bits_106 = b_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_161\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_106\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_87\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte return_161;
+                        -- byte return_106;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_161 = (byte)(~(int)(bits_161) + 1);
+                        -- return_106 = (byte)(~(int)(bits_106) + 1);
                         -- // Ending inlined block of the method System.Byte Lombiq.Arithmetics.Posit8E2::GetTwosComplement(System.Byte).
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.8\ := not(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_161\), 32)));
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.8\ := not(signed(SmartResize((\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.bits_106\), 32)));
                         \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.74\ := SmartResize(unsigned(\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.unaryOperationResult.8\ + to_signed(1, 32)), 8);
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_161\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.74\);
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_106\ := (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.binaryOperationResult.74\);
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional83_146 = return_161;
+                        -- conditional58_87 = return_106;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional83_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_161\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional58_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return_106\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_39\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_61\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_60\;
@@ -8422,13 +8422,13 @@ begin
                         -- False branch of the if-else started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_39\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional83_146 = b_146;
+                        -- 	conditional58_87 = b_87;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional83_146 = b_146;
+                        -- conditional58_87 = b_87;
                         -- 
-                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional83_146\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_146\;
+                        \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.conditional58_87\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.b_87\;
                         -- Going to the state after the if-else which was started in state \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_39\.
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_62\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_60\;
@@ -8438,11 +8438,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
                         if (\Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ = \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean)._Finished.0\) then 
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
-                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object95\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
+                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object66\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object95;
+                            -- return object66;
                             -- 
-                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return\ <= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object95\;
+                            \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.return\ <= \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0.object66\;
                             \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State\ := \Posit8E2 Posit8E2::op_Multiply(Posit8E2,Posit8E2).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0

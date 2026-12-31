@@ -33,6 +33,13 @@ give NaR. CPU tests check all posit8 pairs and independent exact 16/32-bit bound
 and seeded pairs; the Catapult VHDL regression covers transformation. Vendor synthesis, simulation, and device execution
 remain deferred. This source-only sample is excluded from the NuGet test solution like `PositUnaryCalculator`.
 
+`PositIntegerConversionCalculator` uses 21 cells for each of `Posit8E2`, `Posit16E2`, `Posit32E2` and `Posit32`.
+Cells 0-1 hold raw integer bits, and cell 2 an independent posit encoding. Cells 3-10 return posit encodings for
+the low 8, 16, 32 and 64 input bits, signed then unsigned per width. Cells 11-20 return integer encodings in the
+same order. Narrow results are zero-extended; 64-bit values use two cells, low word first. MSB-only integer inputs
+mean NaR. Integer outputs use nearest-even before range checks. Independent CPU checks and Catapult VHDL approval
+cover both directions; synthesis, simulation and device checks are deferred.
+
 `PositSqrtCalculator` uses two 32-bit cells: cell 0 holds a raw `Posit8E2`, `Posit16E2`, `Posit32E2`, or `Posit32`
 encoding and cell 1 receives its square root (NaR for NaR or negative inputs). Narrow encodings occupy the low bits.
 CPU tests compare every 8/16-bit input and 32-bit square, boundary and seeded vectors with independently squared

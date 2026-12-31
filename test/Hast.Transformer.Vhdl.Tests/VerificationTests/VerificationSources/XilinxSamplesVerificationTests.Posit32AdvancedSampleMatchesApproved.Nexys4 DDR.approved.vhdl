@@ -771,7 +771,7 @@ begin
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.num2\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.0\: boolean := false;
-        Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object19\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.1\: std_logic_vector(31 downto 0) := (others => '0');
         Variable \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.return.0\: \Lombiq.Arithmetics.Posit32\;
@@ -844,9 +844,9 @@ begin
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.num2\ := to_signed(0, 32);
                             -- The following section was transformed from the .NET statement below:
                             -- while ((long)(num2) < (long)(num)) {
-                            -- 	Posit32 object24;
-                            -- 	object24 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
-                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object24).PositBits);
+                            -- 	Posit32 object19;
+                            -- 	object19 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
+                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object19).PositBits);
                             -- 	num2 = num2 + 1;
                             -- }
                             -- 
@@ -861,21 +861,21 @@ begin
                         if (\Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.0\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	Posit32 object24;
-                            -- 	object24 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
-                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object24).PositBits);
+                            -- 	Posit32 object19;
+                            -- 	object19 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
+                            -- 	memory.WriteUInt32 (num2, Posit32.Sqrt (object19).PositBits);
                             -- 	num2 = num2 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32 object24;
+                            -- Posit32 object19;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- object24 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
+                            -- object19 = new Posit32 (memory.ReadUInt32 (1 + num2), true);
                             -- 
                             -- Initializing record fields to their defaults.
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\.\IsNull\ := false;
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\.\PositBits\ := to_unsigned(0, 32);
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object19\.\IsNull\ := false;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object19\.\PositBits\ := to_unsigned(0, 32);
                             -- Invoking the target's constructor.
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.binaryOperationResult.1\ := to_signed(1, 32) + \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.num2\;
                             -- Begin SimpleMemory read.
@@ -897,7 +897,7 @@ begin
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.SimpleMemory.ReadEnable\ <= false;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.1\ := \DataIn\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object19\;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= ConvertStdLogicVectorToUInt32(\Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.dataIn.1\);
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -908,12 +908,12 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object19\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- memory.WriteUInt32 (num2, Posit32.Sqrt (object24).PositBits);
+                            -- memory.WriteUInt32 (num2, Posit32.Sqrt (object19).PositBits);
                             -- 
                             -- Starting state machine invocation for the following method: Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32)
-                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::Sqrt(Posit32).number.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object24\;
+                            \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::Sqrt(Posit32).number.parameter.Out.0\ <= \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.object19\;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0.Posit32::Sqrt(Posit32)._Started.0\ <= true;
                             \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0._State\ := \Posit32AdvancedCalculator::SqrtOfPositsInArray(SimpleMemory).0._State_8\;
                         end if;
@@ -1072,7 +1072,7 @@ begin
         Variable \Posit32::Sqrt(Posit32).0.number\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.1\: boolean := false;
-        Variable \Posit32::Sqrt(Posit32).0.object26\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32::Sqrt(Posit32).0.object21\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.2\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.num\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.num2\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -1080,7 +1080,7 @@ begin
         Variable \Posit32::Sqrt(Posit32).0.flag\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.num3\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::Sqrt(Posit32).0.conditional11\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.conditional2\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.num4\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\: boolean := false;
@@ -1090,7 +1090,7 @@ begin
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.num6\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.conditional12\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.conditional3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
@@ -1127,7 +1127,7 @@ begin
         Variable \Posit32::Sqrt(Posit32).0.num15\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.num16\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::Sqrt(Posit32).0.conditional13\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::Sqrt(Posit32).0.conditional4\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.35\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -1135,7 +1135,7 @@ begin
         Variable \Posit32::Sqrt(Posit32).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.38\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::Sqrt(Posit32).0.num17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::Sqrt(Posit32).0.conditional14\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::Sqrt(Posit32).0.conditional5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.39\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.40\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
@@ -1161,7 +1161,7 @@ begin
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.59\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.60\: boolean := false;
         Variable \Posit32::Sqrt(Posit32).0.binaryOperationResult.61\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::Sqrt(Posit32).0.object27\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32::Sqrt(Posit32).0.object22\: \Lombiq.Arithmetics.Posit32\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -1180,7 +1180,7 @@ begin
                 \Posit32::Sqrt(Posit32).0.flag\ := false;
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.4\ := false;
                 \Posit32::Sqrt(Posit32).0.num3\ := to_unsigned(0, 64);
-                \Posit32::Sqrt(Posit32).0.conditional11\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.conditional2\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.num4\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.5\ := false;
@@ -1190,7 +1190,7 @@ begin
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.9\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.num6\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.conditional12\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.conditional3\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := to_signed(0, 32);
@@ -1227,7 +1227,7 @@ begin
                 \Posit32::Sqrt(Posit32).0.num15\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.34\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.num16\ := to_unsigned(0, 64);
-                \Posit32::Sqrt(Posit32).0.conditional13\ := to_unsigned(0, 64);
+                \Posit32::Sqrt(Posit32).0.conditional4\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.35\ := false;
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.36\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.37\ := to_unsigned(0, 64);
@@ -1235,7 +1235,7 @@ begin
                 \Posit32::Sqrt(Posit32).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.38\ := to_unsigned(0, 64);
                 \Posit32::Sqrt(Posit32).0.num17\ := to_signed(0, 32);
-                \Posit32::Sqrt(Posit32).0.conditional14\ := to_signed(0, 32);
+                \Posit32::Sqrt(Posit32).0.conditional5\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.39\ := false;
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.40\ := to_signed(0, 32);
                 \Posit32::Sqrt(Posit32).0.binaryOperationResult.41\ := to_signed(0, 32);
@@ -1284,9 +1284,9 @@ begin
                         \Posit32::Sqrt(Posit32).0.number\ := \Posit32::Sqrt(Posit32).0.number.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
                         -- if ((long)((number.PositBits & 0x80000000u)) != 0L) {
-                        -- 	Posit32 object26;
-                        -- 	object26 = new Posit32 (2147483648u, true);
-                        -- 	return object26;
+                        -- 	Posit32 object21;
+                        -- 	object21 = new Posit32 (2147483648u, true);
+                        -- 	return object21;
                         -- }
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
@@ -1328,24 +1328,24 @@ begin
                         -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	Posit32 object26;
-                        -- 	object26 = new Posit32 (2147483648u, true);
-                        -- 	return object26;
+                        -- 	Posit32 object21;
+                        -- 	object21 = new Posit32 (2147483648u, true);
+                        -- 	return object21;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object26;
+                        -- Posit32 object21;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object26 = new Posit32 (2147483648u, true);
+                        -- object21 = new Posit32 (2147483648u, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32::Sqrt(Posit32).0.object26\.\IsNull\ := false;
-                        \Posit32::Sqrt(Posit32).0.object26\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32::Sqrt(Posit32).0.object21\.\IsNull\ := false;
+                        \Posit32::Sqrt(Posit32).0.object21\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object26\;
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object21\;
                         \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= "10000000000000000000000000000000";
                         \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -1355,11 +1355,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.object26\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32::Sqrt(Posit32).0.object21\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object26;
+                            -- return object21;
                             -- 
-                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object26\;
+                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object21\;
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_1\;
                             -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_2\.
                             if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_5\) then 
@@ -1397,13 +1397,13 @@ begin
                         -- ulong num3;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional11;
+                        -- ulong conditional2;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag) {
-                        -- 	conditional11 = (~num2);
+                        -- 	conditional2 = (~num2);
                         -- } else {
-                        -- 	conditional11 = num2;
+                        -- 	conditional2 = num2;
                         -- }
                         -- 
 
@@ -1438,9 +1438,9 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_8\ => 
                         -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num3 = (conditional11);
+                        -- num3 = (conditional2);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.num3\ := (\Posit32::Sqrt(Posit32).0.conditional11\);
+                        \Posit32::Sqrt(Posit32).0.num3\ := (\Posit32::Sqrt(Posit32).0.conditional2\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num4;
                         -- 
@@ -1461,14 +1461,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional11 = (~num2);
+                        -- 	conditional2 = (~num2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional11 = (~num2);
+                        -- conditional2 = (~num2);
                         -- 
                         \Posit32::Sqrt(Posit32).0.unaryOperationResult.0\ := not(\Posit32::Sqrt(Posit32).0.num2\);
-                        \Posit32::Sqrt(Posit32).0.conditional11\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.0\);
+                        \Posit32::Sqrt(Posit32).0.conditional2\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_9\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_8\;
@@ -1478,13 +1478,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional11 = num2;
+                        -- 	conditional2 = num2;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional11 = num2;
+                        -- conditional2 = num2;
                         -- 
-                        \Posit32::Sqrt(Posit32).0.conditional11\ := \Posit32::Sqrt(Posit32).0.num2\;
+                        \Posit32::Sqrt(Posit32).0.conditional2\ := \Posit32::Sqrt(Posit32).0.num2\;
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_6\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_10\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_8\;
@@ -1531,13 +1531,13 @@ begin
                         -- int num6;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional12;
+                        -- int conditional3;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag) {
-                        -- 	conditional12 = (num4 - 1);
+                        -- 	conditional3 = (num4 - 1);
                         -- } else {
-                        -- 	conditional12 = (-num4);
+                        -- 	conditional3 = (-num4);
                         -- }
                         -- 
 
@@ -1555,9 +1555,9 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_13\ => 
                         -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num6 = ((conditional12) << 2) + (int)(num5 >> 62);
+                        -- num6 = ((conditional3) << 2) + (int)(num5 >> 62);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := shift_left((\Posit32::Sqrt(Posit32).0.conditional12\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32::Sqrt(Posit32).0.binaryOperationResult.11\ := shift_left((\Posit32::Sqrt(Posit32).0.conditional3\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.12\ := signed(SmartResize(shift_right(\Posit32::Sqrt(Posit32).0.num5\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_16\;
                         -- Clock cycles needed to complete this state (approximation): 0.7662
@@ -1565,14 +1565,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional12 = (num4 - 1);
+                        -- 	conditional3 = (num4 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional12 = (num4 - 1);
+                        -- conditional3 = (num4 - 1);
                         -- 
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.10\ := \Posit32::Sqrt(Posit32).0.num4\ - to_signed(1, 32);
-                        \Posit32::Sqrt(Posit32).0.conditional12\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.10\);
+                        \Posit32::Sqrt(Posit32).0.conditional3\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.10\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_12\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_14\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_13\;
@@ -1582,14 +1582,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional12 = (-num4);
+                        -- 	conditional3 = (-num4);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional12 = (-num4);
+                        -- conditional3 = (-num4);
                         -- 
                         \Posit32::Sqrt(Posit32).0.unaryOperationResult.1\ := -\Posit32::Sqrt(Posit32).0.num4\;
-                        \Posit32::Sqrt(Posit32).0.conditional12\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.1\);
+                        \Posit32::Sqrt(Posit32).0.conditional3\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_12\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_15\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_13\;
@@ -1713,21 +1713,21 @@ begin
                         -- 	int num15;
                         -- 	num15 = num8 >> 2;
                         -- 	ulong num16;
-                        -- 	ulong conditional13;
+                        -- 	ulong conditional4;
                         -- 	if ((num15 >= 0)) {
-                        -- 		conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 		conditional4 = (~(18446744073709551615uL >> num15 + 1));
                         -- 	} else {
-                        -- 		conditional13 = (9223372036854775808uL >> -num15);
+                        -- 		conditional4 = (9223372036854775808uL >> -num15);
                         -- 	}
-                        -- 	num16 = (conditional13);
+                        -- 	num16 = (conditional4);
                         -- 	int num17;
-                        -- 	int conditional14;
+                        -- 	int conditional5;
                         -- 	if ((num15 >= 0)) {
-                        -- 		conditional14 = (num15 + 2);
+                        -- 		conditional5 = (num15 + 2);
                         -- 	} else {
-                        -- 		conditional14 = (1 - num15);
+                        -- 		conditional5 = (1 - num15);
                         -- 	}
-                        -- 	num17 = (conditional14);
+                        -- 	num17 = (conditional5);
                         -- 	ulong num18;
                         -- 	num18 = (ulong)((long)(num8 & 3) << 62) | (((num10 << 35) & 9223372036854775807uL) >> 1);
                         -- 	ulong num19;
@@ -1836,17 +1836,17 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_25\ => 
                         -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object27;
+                        -- Posit32 object22;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object27 = new Posit32 ((uint)num14, true);
+                        -- object22 = new Posit32 ((uint)num14, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32::Sqrt(Posit32).0.object27\.\IsNull\ := false;
-                        \Posit32::Sqrt(Posit32).0.object27\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32::Sqrt(Posit32).0.object22\.\IsNull\ := false;
+                        \Posit32::Sqrt(Posit32).0.object22\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object27\;
+                        \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32::Sqrt(Posit32).0.object22\;
                         \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= SmartResize(\Posit32::Sqrt(Posit32).0.num14\, 32);
                         \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -1875,21 +1875,21 @@ begin
                         -- 	int num15;
                         -- 	num15 = num8 >> 2;
                         -- 	ulong num16;
-                        -- 	ulong conditional13;
+                        -- 	ulong conditional4;
                         -- 	if ((num15 >= 0)) {
-                        -- 		conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 		conditional4 = (~(18446744073709551615uL >> num15 + 1));
                         -- 	} else {
-                        -- 		conditional13 = (9223372036854775808uL >> -num15);
+                        -- 		conditional4 = (9223372036854775808uL >> -num15);
                         -- 	}
-                        -- 	num16 = (conditional13);
+                        -- 	num16 = (conditional4);
                         -- 	int num17;
-                        -- 	int conditional14;
+                        -- 	int conditional5;
                         -- 	if ((num15 >= 0)) {
-                        -- 		conditional14 = (num15 + 2);
+                        -- 		conditional5 = (num15 + 2);
                         -- 	} else {
-                        -- 		conditional14 = (1 - num15);
+                        -- 		conditional5 = (1 - num15);
                         -- 	}
-                        -- 	num17 = (conditional14);
+                        -- 	num17 = (conditional5);
                         -- 	ulong num18;
                         -- 	num18 = (ulong)((long)(num8 & 3) << 62) | (((num10 << 35) & 9223372036854775807uL) >> 1);
                         -- 	ulong num19;
@@ -1912,13 +1912,13 @@ begin
                         -- ulong num16;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional13;
+                        -- ulong conditional4;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num15 >= 0)) {
-                        -- 	conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 	conditional4 = (~(18446744073709551615uL >> num15 + 1));
                         -- } else {
-                        -- 	conditional13 = (9223372036854775808uL >> -num15);
+                        -- 	conditional4 = (9223372036854775808uL >> -num15);
                         -- }
                         -- 
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.35\ := \Posit32::Sqrt(Posit32).0.num15\ >= to_signed(0, 32);
@@ -1937,20 +1937,20 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_28\ => 
                         -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num16 = (conditional13);
+                        -- num16 = (conditional4);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.num16\ := (\Posit32::Sqrt(Posit32).0.conditional13\);
+                        \Posit32::Sqrt(Posit32).0.num16\ := (\Posit32::Sqrt(Posit32).0.conditional4\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num17;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional14;
+                        -- int conditional5;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num15 >= 0)) {
-                        -- 	conditional14 = (num15 + 2);
+                        -- 	conditional5 = (num15 + 2);
                         -- } else {
-                        -- 	conditional14 = (1 - num15);
+                        -- 	conditional5 = (1 - num15);
                         -- }
                         -- 
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.39\ := \Posit32::Sqrt(Posit32).0.num15\ >= to_signed(0, 32);
@@ -1970,11 +1970,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- 	conditional4 = (~(18446744073709551615uL >> num15 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13 = (~(18446744073709551615uL >> num15 + 1));
+                        -- conditional4 = (~(18446744073709551615uL >> num15 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.36\ := \Posit32::Sqrt(Posit32).0.num15\ + to_signed(1, 32);
@@ -1984,7 +1984,7 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.37\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32::Sqrt(Posit32).0.binaryOperationResult.36\, 6) and "111111"))), 64);
                         \Posit32::Sqrt(Posit32).0.unaryOperationResult.2\ := not((\Posit32::Sqrt(Posit32).0.binaryOperationResult.37\));
-                        \Posit32::Sqrt(Posit32).0.conditional13\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.2\);
+                        \Posit32::Sqrt(Posit32).0.conditional4\ := (\Posit32::Sqrt(Posit32).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_27\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_30\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_28\;
@@ -1994,11 +1994,11 @@ begin
                         -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13 = (9223372036854775808uL >> -num15);
+                        -- 	conditional4 = (9223372036854775808uL >> -num15);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13 = (9223372036854775808uL >> -num15);
+                        -- conditional4 = (9223372036854775808uL >> -num15);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
                         \Posit32::Sqrt(Posit32).0.unaryOperationResult.3\ := -\Posit32::Sqrt(Posit32).0.num15\;
@@ -2007,7 +2007,7 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_32\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.38\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32::Sqrt(Posit32).0.unaryOperationResult.3\, 6) and "111111"))), 64);
-                        \Posit32::Sqrt(Posit32).0.conditional13\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.38\);
+                        \Posit32::Sqrt(Posit32).0.conditional4\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.38\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_27\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_32\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_28\;
@@ -2016,9 +2016,9 @@ begin
                     when \Posit32::Sqrt(Posit32).0._State_33\ => 
                         -- State after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num17 = (conditional14);
+                        -- num17 = (conditional5);
                         -- 
-                        \Posit32::Sqrt(Posit32).0.num17\ := (\Posit32::Sqrt(Posit32).0.conditional14\);
+                        \Posit32::Sqrt(Posit32).0.num17\ := (\Posit32::Sqrt(Posit32).0.conditional5\);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num18;
                         -- 
@@ -2037,14 +2037,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14 = (num15 + 2);
+                        -- 	conditional5 = (num15 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14 = (num15 + 2);
+                        -- conditional5 = (num15 + 2);
                         -- 
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.40\ := \Posit32::Sqrt(Posit32).0.num15\ + to_signed(2, 32);
-                        \Posit32::Sqrt(Posit32).0.conditional14\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.40\);
+                        \Posit32::Sqrt(Posit32).0.conditional5\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.40\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_28\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_34\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_33\;
@@ -2054,14 +2054,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::Sqrt(Posit32).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14 = (1 - num15);
+                        -- 	conditional5 = (1 - num15);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14 = (1 - num15);
+                        -- conditional5 = (1 - num15);
                         -- 
                         \Posit32::Sqrt(Posit32).0.binaryOperationResult.41\ := to_signed(1, 32) - \Posit32::Sqrt(Posit32).0.num15\;
-                        \Posit32::Sqrt(Posit32).0.conditional14\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.41\);
+                        \Posit32::Sqrt(Posit32).0.conditional5\ := (\Posit32::Sqrt(Posit32).0.binaryOperationResult.41\);
                         -- Going to the state after the if-else which was started in state \Posit32::Sqrt(Posit32).0._State_28\.
                         if (\Posit32::Sqrt(Posit32).0._State\ = \Posit32::Sqrt(Posit32).0._State_35\) then 
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_33\;
@@ -2158,11 +2158,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32::Sqrt(Posit32).0.object27\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32::Sqrt(Posit32).0.object22\ := \Posit32::Sqrt(Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object27;
+                            -- return object22;
                             -- 
-                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object27\;
+                            \Posit32::Sqrt(Posit32).0.return\ <= \Posit32::Sqrt(Posit32).0.object22\;
                             \Posit32::Sqrt(Posit32).0._State\ := \Posit32::Sqrt(Posit32).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -2178,7 +2178,7 @@ begin
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0._State\: \Posit32 Posit32::op_Division(Posit32,Posit32).0._States\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0._State_0\;
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.object23\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32 Posit32::op_Division(Posit32,Posit32).0.return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
@@ -2216,14 +2216,14 @@ begin
                         \Posit32 Posit32::op_Division(Posit32,Posit32).0.left\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.left.parameter.In\;
                         \Posit32 Posit32::op_Division(Posit32,Posit32).0.right\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.right.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object28;
+                        -- Posit32 object23;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object28 = new Posit32 (Posit32.DivideBits (left.PositBits, right.PositBits), true);
+                        -- object23 = new Posit32 (Posit32.DivideBits (left.PositBits, right.PositBits), true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\.\IsNull\ := false;
-                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\.\PositBits\ := to_unsigned(0, 32);
+                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object23\.\IsNull\ := false;
+                        \Posit32 Posit32::op_Division(Posit32,Posit32).0.object23\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::DivideBits(System.UInt32,System.UInt32)
                         \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32).leftBits.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.left\.\PositBits\;
@@ -2237,7 +2237,7 @@ begin
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32)._Started.0\ <= false;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.return.0\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::DivideBits(UInt32,UInt32).return.0\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\;
+                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object23\;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.return.0\;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -2248,11 +2248,11 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.object23\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return object28;
+                            -- return object23;
                             -- 
-                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.return\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object28\;
+                            \Posit32 Posit32::op_Division(Posit32,Posit32).0.return\ <= \Posit32 Posit32::op_Division(Posit32,Posit32).0.object23\;
                             \Posit32 Posit32::op_Division(Posit32,Posit32).0._State\ := \Posit32 Posit32::op_Division(Posit32,Posit32).0._State_1\;
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -2281,17 +2281,17 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.8\: signed(63 downto 0) := to_signed(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.9\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional15\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional6\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.return.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num2\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional16\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional7\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.return.1\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num3\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.10\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.flag3\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.11\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num4\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional17\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional8\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.12\: boolean := false;
@@ -2301,7 +2301,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.15\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.16\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional18\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional9\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
@@ -2316,7 +2316,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.flag4\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.25\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num10\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional19\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional10\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.26\: boolean := false;
@@ -2326,7 +2326,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.29\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional20\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
@@ -2355,7 +2355,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.48\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num20\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional21\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional12\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.49\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -2363,7 +2363,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num21\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional22\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional13\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.53\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\: signed(31 downto 0) := to_signed(0, 32);
@@ -2389,7 +2389,7 @@ begin
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.73\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.74\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.num24\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional23\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::DivideBits(UInt32,UInt32).0.conditional14\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.75\: boolean := false;
         Variable \Posit32::DivideBits(UInt32,UInt32).0.return.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
         attribute dont_touch of \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.39\: Variable is "true";
@@ -2417,17 +2417,17 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.8\ := to_signed(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.9\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.num\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional15\ := to_unsigned(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional6\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.return.0\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.num2\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional16\ := to_unsigned(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional7\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.return.1\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.num3\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.10\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.flag3\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.11\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.num4\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional17\ := to_unsigned(0, 64);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional8\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num5\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.12\ := false;
@@ -2437,7 +2437,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.15\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.16\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num7\ := to_signed(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional18\ := to_signed(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional9\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\ := to_signed(0, 32);
@@ -2452,7 +2452,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.flag4\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.25\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.num10\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional19\ := to_unsigned(0, 64);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional10\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num11\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.26\ := false;
@@ -2462,7 +2462,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.29\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.30\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num13\ := to_signed(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional20\ := to_signed(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional11\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\ := to_signed(0, 32);
@@ -2491,7 +2491,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.num19\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.48\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.num20\ := to_unsigned(0, 64);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional21\ := to_unsigned(0, 64);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional12\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.49\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\ := to_unsigned(0, 64);
@@ -2499,7 +2499,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num21\ := to_signed(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := to_signed(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional13\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.53\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\ := to_signed(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\ := to_signed(0, 32);
@@ -2525,7 +2525,7 @@ begin
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.73\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.74\ := to_unsigned(0, 64);
                 \Posit32::DivideBits(UInt32,UInt32).0.num24\ := to_unsigned(0, 32);
-                \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := to_unsigned(0, 32);
+                \Posit32::DivideBits(UInt32,UInt32).0.conditional14\ := to_unsigned(0, 32);
                 \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.75\ := false;
                 \Posit32::DivideBits(UInt32,UInt32).0.return.2\ := to_unsigned(0, 32);
             else 
@@ -2642,13 +2642,13 @@ begin
                         -- ulong num;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional15;
+                        -- uint conditional6;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag) {
-                        -- 	conditional15 = Posit32.GetTwosComplement (leftBits);
+                        -- 	conditional6 = Posit32.GetTwosComplement (leftBits);
                         -- } else {
-                        -- 	conditional15 = leftBits;
+                        -- 	conditional6 = leftBits;
                         -- }
                         -- 
 
@@ -2683,20 +2683,20 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_8\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num = (conditional15);
+                        -- num = (conditional6);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional15\), 64);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional6\), 64);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num2;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional16;
+                        -- uint conditional7;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag2) {
-                        -- 	conditional16 = Posit32.GetTwosComplement (rightBits);
+                        -- 	conditional7 = Posit32.GetTwosComplement (rightBits);
                         -- } else {
-                        -- 	conditional16 = rightBits;
+                        -- 	conditional7 = rightBits;
                         -- }
                         -- 
 
@@ -2715,11 +2715,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15 = Posit32.GetTwosComplement (leftBits);
+                        -- 	conditional6 = Posit32.GetTwosComplement (leftBits);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15 = Posit32.GetTwosComplement (leftBits);
+                        -- conditional6 = Posit32.GetTwosComplement (leftBits);
                         -- 
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
                         \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.leftBits\;
@@ -2731,7 +2731,7 @@ begin
                         if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
                             \Posit32::DivideBits(UInt32,UInt32).0.return.0\ := \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::DivideBits(UInt32,UInt32).0.conditional15\ := \Posit32::DivideBits(UInt32,UInt32).0.return.0\;
+                            \Posit32::DivideBits(UInt32,UInt32).0.conditional6\ := \Posit32::DivideBits(UInt32,UInt32).0.return.0\;
                             -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_6\.
                             if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_10\) then 
                                 \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_8\;
@@ -2742,13 +2742,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15 = leftBits;
+                        -- 	conditional6 = leftBits;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15 = leftBits;
+                        -- conditional6 = leftBits;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional15\ := \Posit32::DivideBits(UInt32,UInt32).0.leftBits\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional6\ := \Posit32::DivideBits(UInt32,UInt32).0.leftBits\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_6\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_11\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_8\;
@@ -2757,9 +2757,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_12\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2 = (conditional16);
+                        -- num2 = (conditional7);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num2\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional16\), 64);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num2\ := SmartResize((\Posit32::DivideBits(UInt32,UInt32).0.conditional7\), 64);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num3;
                         -- 
@@ -2781,13 +2781,13 @@ begin
                         -- ulong num4;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional17;
+                        -- ulong conditional8;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag3) {
-                        -- 	conditional17 = (~num3);
+                        -- 	conditional8 = (~num3);
                         -- } else {
-                        -- 	conditional17 = num3;
+                        -- 	conditional8 = num3;
                         -- }
                         -- 
 
@@ -2806,11 +2806,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16 = Posit32.GetTwosComplement (rightBits);
+                        -- 	conditional7 = Posit32.GetTwosComplement (rightBits);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16 = Posit32.GetTwosComplement (rightBits);
+                        -- conditional7 = Posit32.GetTwosComplement (rightBits);
                         -- 
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
                         \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.rightBits\;
@@ -2822,7 +2822,7 @@ begin
                         if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
                             \Posit32::DivideBits(UInt32,UInt32).0.return.1\ := \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::DivideBits(UInt32,UInt32).0.conditional16\ := \Posit32::DivideBits(UInt32,UInt32).0.return.1\;
+                            \Posit32::DivideBits(UInt32,UInt32).0.conditional7\ := \Posit32::DivideBits(UInt32,UInt32).0.return.1\;
                             -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                             if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_14\) then 
                                 \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_12\;
@@ -2833,13 +2833,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16 = rightBits;
+                        -- 	conditional7 = rightBits;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16 = rightBits;
+                        -- conditional7 = rightBits;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional16\ := \Posit32::DivideBits(UInt32,UInt32).0.rightBits\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional7\ := \Posit32::DivideBits(UInt32,UInt32).0.rightBits\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_8\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_15\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_12\;
@@ -2848,9 +2848,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_16\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num4 = (conditional17);
+                        -- num4 = (conditional8);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num4\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional17\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num4\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional8\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num5;
                         -- 
@@ -2871,14 +2871,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional17 = (~num3);
+                        -- 	conditional8 = (~num3);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17 = (~num3);
+                        -- conditional8 = (~num3);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\ := not(\Posit32::DivideBits(UInt32,UInt32).0.num3\);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional17\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional8\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_12\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_17\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_16\;
@@ -2888,13 +2888,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_12\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional17 = num3;
+                        -- 	conditional8 = num3;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17 = num3;
+                        -- conditional8 = num3;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional17\ := \Posit32::DivideBits(UInt32,UInt32).0.num3\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional8\ := \Posit32::DivideBits(UInt32,UInt32).0.num3\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_12\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_18\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_16\;
@@ -2941,13 +2941,13 @@ begin
                         -- int num7;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional18;
+                        -- int conditional9;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag3) {
-                        -- 	conditional18 = (num5 - 1);
+                        -- 	conditional9 = (num5 - 1);
                         -- } else {
-                        -- 	conditional18 = (-num5);
+                        -- 	conditional9 = (-num5);
                         -- }
                         -- 
 
@@ -2965,9 +2965,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_21\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num7 = ((conditional18) << 2) + (int)(num6 >> 62);
+                        -- num7 = ((conditional9) << 2) + (int)(num6 >> 62);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional18\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.18\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional9\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.19\ := signed(SmartResize(shift_right(\Posit32::DivideBits(UInt32,UInt32).0.num6\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_24\;
                         -- Clock cycles needed to complete this state (approximation): 0.7662
@@ -2975,14 +2975,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional18 = (num5 - 1);
+                        -- 	conditional9 = (num5 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = (num5 - 1);
+                        -- conditional9 = (num5 - 1);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\ := \Posit32::DivideBits(UInt32,UInt32).0.num5\ - to_signed(1, 32);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional18\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional9\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.17\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_20\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_22\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_21\;
@@ -2992,14 +2992,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_20\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional18 = (-num5);
+                        -- 	conditional9 = (-num5);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = (-num5);
+                        -- conditional9 = (-num5);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\ := -\Posit32::DivideBits(UInt32,UInt32).0.num5\;
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional18\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional9\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_20\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_23\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_21\;
@@ -3044,13 +3044,13 @@ begin
                         -- ulong num10;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional19;
+                        -- ulong conditional10;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag4) {
-                        -- 	conditional19 = (~num9);
+                        -- 	conditional10 = (~num9);
                         -- } else {
-                        -- 	conditional19 = num9;
+                        -- 	conditional10 = num9;
                         -- }
                         -- 
 
@@ -3068,9 +3068,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_26\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num10 = (conditional19);
+                        -- num10 = (conditional10);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num10\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional19\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num10\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional10\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num11;
                         -- 
@@ -3091,14 +3091,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional19 = (~num9);
+                        -- 	conditional10 = (~num9);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19 = (~num9);
+                        -- conditional10 = (~num9);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\ := not(\Posit32::DivideBits(UInt32,UInt32).0.num9\);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional19\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional10\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_25\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_27\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_26\;
@@ -3108,13 +3108,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional19 = num9;
+                        -- 	conditional10 = num9;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional19 = num9;
+                        -- conditional10 = num9;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional19\ := \Posit32::DivideBits(UInt32,UInt32).0.num9\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional10\ := \Posit32::DivideBits(UInt32,UInt32).0.num9\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_25\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_28\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_26\;
@@ -3161,13 +3161,13 @@ begin
                         -- int num13;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional20;
+                        -- int conditional11;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if (flag4) {
-                        -- 	conditional20 = (num11 - 1);
+                        -- 	conditional11 = (num11 - 1);
                         -- } else {
-                        -- 	conditional20 = (-num11);
+                        -- 	conditional11 = (-num11);
                         -- }
                         -- 
 
@@ -3185,9 +3185,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_31\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num13 = ((conditional20) << 2) + (int)(num12 >> 62);
+                        -- num13 = ((conditional11) << 2) + (int)(num12 >> 62);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional20\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.32\ := shift_left((\Posit32::DivideBits(UInt32,UInt32).0.conditional11\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.33\ := signed(SmartResize(shift_right(\Posit32::DivideBits(UInt32,UInt32).0.num12\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_34\;
                         -- Clock cycles needed to complete this state (approximation): 0.7662
@@ -3195,14 +3195,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20 = (num11 - 1);
+                        -- 	conditional11 = (num11 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20 = (num11 - 1);
+                        -- conditional11 = (num11 - 1);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\ := \Posit32::DivideBits(UInt32,UInt32).0.num11\ - to_signed(1, 32);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional20\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional11\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.31\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_30\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_32\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_31\;
@@ -3212,14 +3212,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_30\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional20 = (-num11);
+                        -- 	conditional11 = (-num11);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional20 = (-num11);
+                        -- conditional11 = (-num11);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\ := -\Posit32::DivideBits(UInt32,UInt32).0.num11\;
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional20\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional11\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.3\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_30\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_33\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_31\;
@@ -3326,21 +3326,21 @@ begin
                         -- 	int num19;
                         -- 	num19 = num17 >> 2;
                         -- 	ulong num20;
-                        -- 	ulong conditional21;
+                        -- 	ulong conditional12;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional21 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 		conditional12 = (~(18446744073709551615uL >> num19 + 1));
                         -- 	} else {
-                        -- 		conditional21 = (9223372036854775808uL >> -num19);
+                        -- 		conditional12 = (9223372036854775808uL >> -num19);
                         -- 	}
-                        -- 	num20 = (conditional21);
+                        -- 	num20 = (conditional12);
                         -- 	int num21;
-                        -- 	int conditional22;
+                        -- 	int conditional13;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional22 = (num19 + 2);
+                        -- 		conditional13 = (num19 + 2);
                         -- 	} else {
-                        -- 		conditional22 = (1 - num19);
+                        -- 		conditional13 = (1 - num19);
                         -- 	}
-                        -- 	num21 = (conditional22);
+                        -- 	num21 = (conditional13);
                         -- 	ulong num22;
                         -- 	num22 = (ulong)((long)(num17 & 3) << 62) | (((num16 << 34) & 9223372036854775807uL) >> 1);
                         -- 	ulong num23;
@@ -3397,13 +3397,13 @@ begin
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.num24\ := SmartResize(\Posit32::DivideBits(UInt32,UInt32).0.num18\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional23;
+                        -- uint conditional14;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((flag != flag2)) {
-                        -- 	conditional23 = Posit32.GetTwosComplement (num24);
+                        -- 	conditional14 = Posit32.GetTwosComplement (num24);
                         -- } else {
-                        -- 	conditional23 = num24;
+                        -- 	conditional14 = num24;
                         -- }
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.75\ := \Posit32::DivideBits(UInt32,UInt32).0.flag\ /= \Posit32::DivideBits(UInt32,UInt32).0.flag2\;
@@ -3444,21 +3444,21 @@ begin
                         -- 	int num19;
                         -- 	num19 = num17 >> 2;
                         -- 	ulong num20;
-                        -- 	ulong conditional21;
+                        -- 	ulong conditional12;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional21 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 		conditional12 = (~(18446744073709551615uL >> num19 + 1));
                         -- 	} else {
-                        -- 		conditional21 = (9223372036854775808uL >> -num19);
+                        -- 		conditional12 = (9223372036854775808uL >> -num19);
                         -- 	}
-                        -- 	num20 = (conditional21);
+                        -- 	num20 = (conditional12);
                         -- 	int num21;
-                        -- 	int conditional22;
+                        -- 	int conditional13;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional22 = (num19 + 2);
+                        -- 		conditional13 = (num19 + 2);
                         -- 	} else {
-                        -- 		conditional22 = (1 - num19);
+                        -- 		conditional13 = (1 - num19);
                         -- 	}
-                        -- 	num21 = (conditional22);
+                        -- 	num21 = (conditional13);
                         -- 	ulong num22;
                         -- 	num22 = (ulong)((long)(num17 & 3) << 62) | (((num16 << 34) & 9223372036854775807uL) >> 1);
                         -- 	ulong num23;
@@ -3512,21 +3512,21 @@ begin
                         -- 	int num19;
                         -- 	num19 = num17 >> 2;
                         -- 	ulong num20;
-                        -- 	ulong conditional21;
+                        -- 	ulong conditional12;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional21 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 		conditional12 = (~(18446744073709551615uL >> num19 + 1));
                         -- 	} else {
-                        -- 		conditional21 = (9223372036854775808uL >> -num19);
+                        -- 		conditional12 = (9223372036854775808uL >> -num19);
                         -- 	}
-                        -- 	num20 = (conditional21);
+                        -- 	num20 = (conditional12);
                         -- 	int num21;
-                        -- 	int conditional22;
+                        -- 	int conditional13;
                         -- 	if ((num19 >= 0)) {
-                        -- 		conditional22 = (num19 + 2);
+                        -- 		conditional13 = (num19 + 2);
                         -- 	} else {
-                        -- 		conditional22 = (1 - num19);
+                        -- 		conditional13 = (1 - num19);
                         -- 	}
-                        -- 	num21 = (conditional22);
+                        -- 	num21 = (conditional13);
                         -- 	ulong num22;
                         -- 	num22 = (ulong)((long)(num17 & 3) << 62) | (((num16 << 34) & 9223372036854775807uL) >> 1);
                         -- 	ulong num23;
@@ -3549,13 +3549,13 @@ begin
                         -- ulong num20;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional21;
+                        -- ulong conditional12;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num19 >= 0)) {
-                        -- 	conditional21 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 	conditional12 = (~(18446744073709551615uL >> num19 + 1));
                         -- } else {
-                        -- 	conditional21 = (9223372036854775808uL >> -num19);
+                        -- 	conditional12 = (9223372036854775808uL >> -num19);
                         -- }
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.49\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ >= to_signed(0, 32);
@@ -3574,20 +3574,20 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_47\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num20 = (conditional21);
+                        -- num20 = (conditional12);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num20\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional21\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num20\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional12\);
                         -- The following section was transformed from the .NET statement below:
                         -- int num21;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional22;
+                        -- int conditional13;
                         -- 
                         -- The following section was transformed from the .NET statement below:
                         -- if ((num19 >= 0)) {
-                        -- 	conditional22 = (num19 + 2);
+                        -- 	conditional13 = (num19 + 2);
                         -- } else {
-                        -- 	conditional22 = (1 - num19);
+                        -- 	conditional13 = (1 - num19);
                         -- }
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.53\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ >= to_signed(0, 32);
@@ -3607,11 +3607,11 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21 = (~(18446744073709551615uL >> num19 + 1));
+                        -- 	conditional12 = (~(18446744073709551615uL >> num19 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21 = (~(18446744073709551615uL >> num19 + 1));
+                        -- conditional12 = (~(18446744073709551615uL >> num19 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ + to_signed(1, 32);
@@ -3621,7 +3621,7 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.50\, 6) and "111111"))), 64);
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.4\ := not((\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.51\));
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional21\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.4\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional12\ := (\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.4\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_46\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_49\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_47\;
@@ -3631,11 +3631,11 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_46\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional21 = (9223372036854775808uL >> -num19);
+                        -- 	conditional12 = (9223372036854775808uL >> -num19);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional21 = (9223372036854775808uL >> -num19);
+                        -- conditional12 = (9223372036854775808uL >> -num19);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
                         \Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\ := -\Posit32::DivideBits(UInt32,UInt32).0.num19\;
@@ -3644,7 +3644,7 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_51\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\Posit32::DivideBits(UInt32,UInt32).0.unaryOperationResult.5\, 6) and "111111"))), 64);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional21\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional12\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.52\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_46\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_51\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_47\;
@@ -3653,9 +3653,9 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_52\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_47\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num21 = (conditional22);
+                        -- num21 = (conditional13);
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.num21\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional22\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.num21\ := (\Posit32::DivideBits(UInt32,UInt32).0.conditional13\);
                         -- The following section was transformed from the .NET statement below:
                         -- ulong num22;
                         -- 
@@ -3674,14 +3674,14 @@ begin
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_47\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22 = (num19 + 2);
+                        -- 	conditional13 = (num19 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22 = (num19 + 2);
+                        -- conditional13 = (num19 + 2);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\ := \Posit32::DivideBits(UInt32,UInt32).0.num19\ + to_signed(2, 32);
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional13\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.54\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_47\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_53\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_52\;
@@ -3691,14 +3691,14 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_47\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional22 = (1 - num19);
+                        -- 	conditional13 = (1 - num19);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional22 = (1 - num19);
+                        -- conditional13 = (1 - num19);
                         -- 
                         \Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\ := to_signed(1, 32) - \Posit32::DivideBits(UInt32,UInt32).0.num19\;
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional22\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\);
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional13\ := (\Posit32::DivideBits(UInt32,UInt32).0.binaryOperationResult.55\);
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_47\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_54\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_52\;
@@ -3789,20 +3789,20 @@ begin
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_61\ => 
                         -- State after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return conditional23;
+                        -- return conditional14;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.return\ <= \Posit32::DivideBits(UInt32,UInt32).0.conditional23\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.return\ <= \Posit32::DivideBits(UInt32,UInt32).0.conditional14\;
                         \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \Posit32::DivideBits(UInt32,UInt32).0._State_62\ => 
                         -- True branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional23 = Posit32.GetTwosComplement (num24);
+                        -- 	conditional14 = Posit32.GetTwosComplement (num24);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23 = Posit32.GetTwosComplement (num24);
+                        -- conditional14 = Posit32.GetTwosComplement (num24);
                         -- 
                         -- Starting state machine invocation for the following method: System.UInt32 Lombiq.Arithmetics.Posit32::GetTwosComplement(System.UInt32)
                         \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).bits.parameter.Out.0\ <= \Posit32::DivideBits(UInt32,UInt32).0.num24\;
@@ -3814,7 +3814,7 @@ begin
                         if (\Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ = \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Finished.0\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32)._Started.0\ <= false;
                             \Posit32::DivideBits(UInt32,UInt32).0.return.2\ := \Posit32::DivideBits(UInt32,UInt32).0.Posit32::GetTwosComplement(UInt32).return.0\;
-                            \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := \Posit32::DivideBits(UInt32,UInt32).0.return.2\;
+                            \Posit32::DivideBits(UInt32,UInt32).0.conditional14\ := \Posit32::DivideBits(UInt32,UInt32).0.return.2\;
                             -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_41\.
                             if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_63\) then 
                                 \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_61\;
@@ -3825,13 +3825,13 @@ begin
                         -- False branch of the if-else started in state \Posit32::DivideBits(UInt32,UInt32).0._State_41\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional23 = num24;
+                        -- 	conditional14 = num24;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional23 = num24;
+                        -- conditional14 = num24;
                         -- 
-                        \Posit32::DivideBits(UInt32,UInt32).0.conditional23\ := \Posit32::DivideBits(UInt32,UInt32).0.num24\;
+                        \Posit32::DivideBits(UInt32,UInt32).0.conditional14\ := \Posit32::DivideBits(UInt32,UInt32).0.num24\;
                         -- Going to the state after the if-else which was started in state \Posit32::DivideBits(UInt32,UInt32).0._State_41\.
                         if (\Posit32::DivideBits(UInt32,UInt32).0._State\ = \Posit32::DivideBits(UInt32,UInt32).0._State_64\) then 
                             \Posit32::DivideBits(UInt32,UInt32).0._State\ := \Posit32::DivideBits(UInt32,UInt32).0._State_61\;
