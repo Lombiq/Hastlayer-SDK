@@ -235,6 +235,12 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
                 configuration.TransformerConfiguration().EnableMethodInlining = false;
             }));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositLog2SampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositLog2Calculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositLog2Calculator>()));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositMultiplicationSampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),

@@ -6,7 +6,7 @@ This solution serves as a testbed for the Hastlayer NuGet packages. It's also a 
 The source-only `PositAdditionCalculator`, `PositComparisonCalculator`, `PositDecimalFormattingCalculator`, `PositDecimalParsingCalculator`,
 `PositDivisionCalculator`, `PositExp2Calculator`, `PositExp2Minus1Calculator`, `PositExpCalculator`,
 `PositFmmCalculator`, `PositIeeeConversionCalculator`,
-`PositIntegerConversionCalculator`, `PositMultiplicationCalculator`, `PositPrecisionConversionCalculator`,
+`PositIntegerConversionCalculator`, `PositLog2Calculator`, `PositMultiplicationCalculator`, `PositPrecisionConversionCalculator`,
 `PositQuireArithmeticCalculator`, `PositQuireConversionCalculator`, `PositQuireProductCalculator`,
 `PositRSqrtCalculator`, `PositSqrtCalculator`,
 `PositUnaryCalculator`, and `PositWideIntegerConversionCalculator` samples
