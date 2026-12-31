@@ -170,6 +170,192 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
                     });
             }));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositComparisonSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositComparisonCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositComparisonCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositDecimalFormattingSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositDecimalFormattingCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositDecimalFormattingCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositDecimalParsingSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositDecimalParsingCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositDecimalParsingCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositDivisionSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositDivisionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositDivisionCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositExp2SampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositExp2Calculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositExp2Calculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositExp2Minus1SampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositExp2Minus1Calculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositExp2Minus1Calculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositExpSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositExpCalculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositExpCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositExp10SampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositExp10Calculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositExp10Calculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositFmmSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositFmmCalculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositFmmCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositIeeeConversionSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositIeeeConversionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositIeeeConversionCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositIntegerConversionSampleAsync<TCalculator>() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(TCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                configuration.AddHardwareEntryPointType<TCalculator>();
+                // Share the conversion kernels across the integer formats of each posit type.
+                configuration.TransformerConfiguration().EnableMethodInlining = false;
+            }));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositLog2SampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositLog2Calculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositLog2Calculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositMultiplicationSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositMultiplicationCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositMultiplicationCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositPrecisionConversionSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositPrecisionConversionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositPrecisionConversionCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireArithmeticSampleAsync(int size) =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositQuireArithmeticCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                // Share one limb adder across Abs, addition and subtraction.
+                configuration.TransformerConfiguration().EnableMethodInlining = false;
+                configuration.TransformerConfiguration().AddLengthForMultipleArrays(
+                    size / 4,
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments",
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments()");
+                configuration.AddHardwareEntryPointMethod<PositQuireArithmeticCalculator>(size switch
+                {
+                    8 => c => c.CalculatePosit8(memory: null),
+                    16 => c => c.CalculatePosit16(memory: null),
+                    32 => c => c.CalculatePosit32(memory: null),
+                    _ => throw new System.InvalidOperationException("Unsupported posit precision."),
+                });
+            }));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireConversionSampleAsync(int size) =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositQuireConversionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                configuration.TransformerConfiguration().AddLengthForMultipleArrays(
+                    size / 4,
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments()");
+                switch (size)
+                {
+                    case 8:
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertPosit8ToQuire(memory: null));
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertQuireToPosit8(memory: null));
+                        break;
+                    case 16:
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertPosit16ToQuire(memory: null));
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertQuireToPosit16(memory: null));
+                        break;
+                    case 32:
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertPosit32ToQuire(memory: null));
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertQuireToPosit32(memory: null));
+                        break;
+                    default:
+                        throw new System.InvalidOperationException("Unsupported posit precision.");
+                }
+            }));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireProductSampleAsync(int size) =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositQuireProductCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                configuration.TransformerConfiguration().EnableMethodInlining = false;
+                configuration.TransformerConfiguration().AddLengthForMultipleArrays(
+                    size / 4,
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments",
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments()");
+                configuration.AddHardwareEntryPointMethod<PositQuireProductCalculator>(size switch
+                {
+                    8 => c => c.CalculatePosit8(memory: null),
+                    16 => c => c.CalculatePosit16(memory: null),
+                    32 => c => c.CalculatePosit32E2(memory: null),
+                    _ => throw new System.InvalidOperationException("Unsupported posit precision."),
+                });
+                if (size == 32)
+                {
+                    configuration.AddHardwareEntryPointMethod<PositQuireProductCalculator>(c => c.CalculatePosit32(memory: null));
+                }
+            }));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositRSqrtSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositRSqrtCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositRSqrtCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositSqrtSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositSqrtCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositSqrtCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositUnarySampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositUnaryCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositUnaryCalculator>()));
+
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositAdditionSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositAdditionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositAdditionCalculator>()));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPosit32SampleWithInliningAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),

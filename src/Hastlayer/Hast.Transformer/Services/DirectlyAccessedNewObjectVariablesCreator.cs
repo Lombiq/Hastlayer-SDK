@@ -64,7 +64,8 @@ public class DirectlyAccessedNewObjectVariablesCreator : IConverter
         {
             var resolveResult = expression.GetResolveResult();
             var typeName = astType.GetFullName();
-            if (expression.Parent is AssignmentExpression ||
+            // Keep the exception creation inside the throw, which the VHDL backend omits as a whole.
+            if (expression.Parent is AssignmentExpression or ThrowStatement ||
                 typeName.IsDisplayOrClosureClassName() ||
                 // Omitting Funcs for now, as those are used in parallel code with Tasks and handled separately.
                 resolveResult.Type.IsFunc())

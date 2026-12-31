@@ -19,6 +19,20 @@
   </ItemGroup>
   <ItemGroup>
     <None Remove="xunit.runner.json" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositAdditionReference.cs" Link="Reference\PositAdditionReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositDecimalReference.cs" Link="Reference\PositDecimalReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositDivisionReference.cs" Link="Reference\PositDivisionReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositEncodingReference.cs" Link="Reference\PositEncodingReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositExp2Reference.cs" Link="Reference\PositExp2Reference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositExpReference.cs" Link="Reference\PositExpReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositIeeeReference.cs" Link="Reference\PositIeeeReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositIntegerReference.cs" Link="Reference\PositIntegerReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositLog2Reference.cs" Link="Reference\PositLog2Reference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositMultiplicationReference.cs" Link="Reference\PositMultiplicationReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositQuireReference.cs" Link="Reference\PositQuireReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositRoundingReference.cs" Link="Reference\PositRoundingReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositSqrtReference.cs" Link="Reference\PositSqrtReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositUnaryReference.cs" Link="Reference\PositUnaryReference.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Hastlayer\Hast.Catapult\Hast.Catapult.csproj" />
