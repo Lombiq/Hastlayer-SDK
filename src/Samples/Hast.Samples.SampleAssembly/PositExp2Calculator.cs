@@ -11,4 +11,13 @@ public class PositExp2Calculator
         var input = new Posit8E2((byte)memory.ReadUInt32(0), fromBitMask: true);
         memory.WriteUInt32(1, Posit8E2.Exp2(input).PositBits);
     }
+
+    public virtual void Exp2Posit16(SimpleMemory memory) =>
+        memory.WriteUInt32(1, Posit16E2.Exp2(new Posit16E2((ushort)memory.ReadUInt32(0), fromBitMask: true)).PositBits);
+
+    public virtual void Exp2Posit32E2(SimpleMemory memory) =>
+        memory.WriteUInt32(1, Posit32E2.Exp2(new Posit32E2(memory.ReadUInt32(0), fromBitMask: true)).PositBits);
+
+    public virtual void Exp2Posit32(SimpleMemory memory) =>
+        memory.WriteUInt32(1, Posit32.Exp2(new Posit32(memory.ReadUInt32(0), fromBitMask: true)).PositBits);
 }

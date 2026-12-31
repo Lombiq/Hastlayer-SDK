@@ -1,5 +1,6 @@
 using Hast.Samples.SampleAssembly;
 using Lombiq.Arithmetics.Tests;
+using System;
 using Xunit;
 
 using Memory = Hast.Transformer.SimpleMemory.SimpleMemory;
@@ -8,17 +9,38 @@ namespace Hast.Transformer.Vhdl.Tests;
 
 public class PositExp2Tests
 {
-    [Fact]
-    public void HardwareEntryPointMatchesCertifiedExp2ForEveryInput()
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
+    public void HardwareEntryPointsMatchCertifiedExp2(int size)
     {
         var calculator = new PositExp2Calculator();
         var memory = Memory.CreateSoftwareMemory(2);
-        for (uint bits = 0; bits <= byte.MaxValue; bits++)
+        Action<Memory> exp2 = size switch
         {
+            8 => calculator.Exp2Posit8,
+            16 => calculator.Exp2Posit16,
+            _ => calculator.Exp2Posit32E2,
+        };
+
+        foreach (var bits in PositExp2Reference.Inputs(size))
+        {
+            var expected = PositExp2Reference.Exp2(bits, size);
             memory.WriteUInt32(0, bits);
-            calculator.Exp2Posit8(memory);
-            Assert.Equal(bits, memory.ReadUInt32(0));
-            Assert.Equal(PositExp2Reference.Exp2(bits), memory.ReadUInt32(1));
+            Check(exp2);
+            if (size == 32) Check(calculator.Exp2Posit32);
+
+            void Check(Action<Memory> entryPoint)
+            {
+                memory.WriteUInt32(1, ~expected);
+                entryPoint(memory);
+                Assert.Equal(bits, memory.ReadUInt32(0));
+                var actual = memory.ReadUInt32(1);
+                Assert.True(
+                    expected == actual,
+                    $"{entryPoint.Method.Name}(0x{bits:X8}): expected 0x{expected:X8}, got 0x{actual:X8}.");
+            }
         }
     }
 }
