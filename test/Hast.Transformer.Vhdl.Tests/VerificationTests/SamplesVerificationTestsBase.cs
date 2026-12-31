@@ -211,6 +211,34 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositPrecisionConversionCalculator).Assembly, typeof(Posit32).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositPrecisionConversionCalculator>()));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireConversionSampleAsync(int size) =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositQuireConversionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                configuration.TransformerConfiguration().AddLengthForMultipleArrays(
+                    size / 4,
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments()");
+                switch (size)
+                {
+                    case 8:
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertPosit8ToQuire(memory: null));
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertQuireToPosit8(memory: null));
+                        break;
+                    case 16:
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertPosit16ToQuire(memory: null));
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertQuireToPosit16(memory: null));
+                        break;
+                    case 32:
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertPosit32ToQuire(memory: null));
+                        configuration.AddHardwareEntryPointMethod<PositQuireConversionCalculator>(c => c.ConvertQuireToPosit32(memory: null));
+                        break;
+                    default:
+                        throw new System.InvalidOperationException("Unsupported posit precision.");
+                }
+            }));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositSqrtSampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),

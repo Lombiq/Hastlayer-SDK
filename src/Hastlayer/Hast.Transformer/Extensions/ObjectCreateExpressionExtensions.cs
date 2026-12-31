@@ -23,6 +23,8 @@ public static class ObjectCreateExpressionExtensions
 
         var constructorType = typeDeclarationLookupTable.Lookup(createdTypeName);
 
+        // Throw statements are omitted by the VHDL backend. Their exception types needn't be hardware inputs.
+        if (constructorType == null && objectCreateExpression.Parent is ThrowStatement) return null;
         if (constructorType == null) ExceptionHelper.ThrowDeclarationNotFoundException(createdTypeName, objectCreateExpression);
 
         return constructorType!

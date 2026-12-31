@@ -1,4 +1,5 @@
 using Hast.Catapult.Drivers;
+using System.Globalization;
 using System.Linq;
 using System.Threading.Tasks;
 using Xunit;
@@ -56,6 +57,14 @@ public class CatapultSamplesVerificationTests : SamplesVerificationTestsBase
     [Fact]
     public async Task PositPrecisionConversionSampleMatchesApproved() =>
         (await CreateVhdlForPositPrecisionConversionSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
+
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
+    public async Task PositQuireConversionSampleMatchesApproved(int size) =>
+        (await CreateVhdlForPositQuireConversionSampleAsync(size))
+            .ShouldMatchApprovedWithVhdlConfiguration(size.ToString(CultureInfo.InvariantCulture));
 
     [Fact]
     public async Task PositSqrtSampleMatchesApproved() =>
