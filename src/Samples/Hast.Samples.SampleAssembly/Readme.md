@@ -55,3 +55,11 @@ remain deferred. This sample is source-only until the published package includes
 `PositExp2Minus1Calculator` uses the same two-cell layout for 2 raised to the input minus one, rounded only
 after subtraction. CPU checks include tiny inputs and all hard cases from the rounding certificate. This source-only
 sample has a separate Catapult VHDL approval; synthesis, simulation and device execution remain deferred.
+
+`PositExpCalculator` uses the same two cells for the natural exponential, rounded once. CPU checks compare
+all four entry points with direct Taylor enclosures, including all 48 hard cases. This source-only sample has
+a separate Catapult VHDL approval; synthesis, simulation and device execution remain deferred.
+
+`PositExp10Calculator` uses the same two cells for 10 raised to the input, rounded once. CPU checks compare
+all four entry points against independent integer powers and root enclosures. The sample is source-only;
+Catapult VHDL approval covers transformation, not synthesis, simulation or device execution.

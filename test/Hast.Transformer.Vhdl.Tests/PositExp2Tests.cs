@@ -66,6 +66,23 @@ public class PositExp2Tests
         CheckEntryPoints(size, exp, calculator.ExpPosit32, PositExpReference.Exp, PositExpReference.Inputs(size));
     }
 
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
+    public void HardwareEntryPointsMatchCertifiedExp10(int size)
+    {
+        var calculator = new PositExp10Calculator();
+        Action<Memory> exp10 = size switch
+        {
+            8 => calculator.Exp10Posit8,
+            16 => calculator.Exp10Posit16,
+            _ => calculator.Exp10Posit32E2,
+        };
+
+        CheckEntryPoints(size, exp10, calculator.Exp10Posit32, PositExp2Reference.Exp10, PositExp2Reference.Exp10Inputs(size));
+    }
+
     private static void CheckEntryPoints(
         int size,
         Action<Memory> generated,
