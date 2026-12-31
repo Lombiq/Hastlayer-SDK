@@ -1,4 +1,5 @@
 using Hast.Catapult.Drivers;
+using Hast.Samples.SampleAssembly;
 using System.Globalization;
 using System.Linq;
 using System.Threading.Tasks;
@@ -51,12 +52,22 @@ public class CatapultSamplesVerificationTests : SamplesVerificationTestsBase
         (await CreateVhdlForPositExp2SampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
 
     [Fact]
+    public async Task PositFmmSampleMatchesApproved() =>
+        (await CreateVhdlForPositFmmSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
+
+    [Fact]
     public async Task PositIeeeConversionSampleMatchesApproved() =>
         (await CreateVhdlForPositIeeeConversionSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
 
     [Fact]
     public async Task PositIntegerConversionSampleMatchesApproved() =>
-        (await CreateVhdlForPositIntegerConversionSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
+        (await CreateVhdlForPositIntegerConversionSampleAsync<PositIntegerConversionCalculator>())
+            .ShouldMatchApprovedWithVhdlConfiguration();
+
+    [Fact]
+    public async Task PositWideIntegerConversionSampleMatchesApproved() =>
+        (await CreateVhdlForPositIntegerConversionSampleAsync<PositWideIntegerConversionCalculator>())
+            .ShouldMatchApprovedWithVhdlConfiguration();
 
     [Fact]
     public async Task PositMultiplicationSampleMatchesApproved() =>
