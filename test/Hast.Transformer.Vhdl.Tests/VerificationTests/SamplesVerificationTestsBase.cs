@@ -200,14 +200,14 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositIeeeConversionCalculator).Assembly, typeof(Posit32).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositIeeeConversionCalculator>()));
 
-    protected Task<VhdlHardwareDescription> CreateVhdlForPositIntegerConversionSampleAsync() =>
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositIntegerConversionSampleAsync<TCalculator>() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),
-            [typeof(PositIntegerConversionCalculator).Assembly, typeof(Posit32).Assembly],
+            [typeof(TCalculator).Assembly, typeof(Posit32).Assembly],
             configuration =>
             {
-                configuration.AddHardwareEntryPointType<PositIntegerConversionCalculator>();
-                // Share the two conversion kernels across all eight integer formats of each posit type.
+                configuration.AddHardwareEntryPointType<TCalculator>();
+                // Share the conversion kernels across the integer formats of each posit type.
                 configuration.TransformerConfiguration().EnableMethodInlining = false;
             }));
 
