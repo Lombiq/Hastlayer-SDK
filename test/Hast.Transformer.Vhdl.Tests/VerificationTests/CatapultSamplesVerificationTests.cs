@@ -40,6 +40,10 @@ public class CatapultSamplesVerificationTests : SamplesVerificationTestsBase
         (await CreateVhdlForPositComparisonSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
 
     [Fact]
+    public async Task PositDecimalFormattingSampleMatchesApproved() =>
+        (await CreateVhdlForPositDecimalFormattingSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
+
+    [Fact]
     public async Task PositDecimalParsingSampleMatchesApproved() =>
         (await CreateVhdlForPositDecimalParsingSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
 
