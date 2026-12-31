@@ -24,6 +24,7 @@
     <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositEncodingReference.cs" Link="Reference\PositEncodingReference.cs" />
     <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositMultiplicationReference.cs" Link="Reference\PositMultiplicationReference.cs" />
     <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositRoundingReference.cs" Link="Reference\PositRoundingReference.cs" />
+    <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositSqrtReference.cs" Link="Reference\PositSqrtReference.cs" />
     <Compile Include="..\..\src\Libraries\External\Lombiq.Arithmetics\Lombiq.Arithmetics.Tests\PositTests\PositUnaryReference.cs" Link="Reference\PositUnaryReference.cs" />
   </ItemGroup>
   <ItemGroup>
