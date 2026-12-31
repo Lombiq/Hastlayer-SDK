@@ -10,26 +10,33 @@ namespace Hast.Transformer.Vhdl.Tests;
 public class PositSqrtTests
 {
     [Theory]
-    [InlineData(8)]
-    [InlineData(16)]
-    [InlineData(32)]
-    public void HardwareEntryPointsMatchIndependentSquareRoots(int size)
+    [InlineData(8, false)]
+    [InlineData(16, false)]
+    [InlineData(32, false)]
+    [InlineData(8, true)]
+    [InlineData(16, true)]
+    [InlineData(32, true)]
+    public void HardwareEntryPointsMatchIndependentSquareRoots(int size, bool reciprocal)
     {
         var calculator = new PositSqrtCalculator();
+        var reciprocalCalculator = new PositRSqrtCalculator();
         var memory = Memory.CreateSoftwareMemory(2);
-        Action<Memory> sqrt = size switch
+        Action<Memory> sqrt = (size, reciprocal) switch
         {
-            8 => calculator.SqrtPosit8,
-            16 => calculator.SqrtPosit16,
+            (8, true) => reciprocalCalculator.RSqrtPosit8,
+            (16, true) => reciprocalCalculator.RSqrtPosit16,
+            (32, true) => reciprocalCalculator.RSqrtPosit32E2,
+            (8, false) => calculator.SqrtPosit8,
+            (16, false) => calculator.SqrtPosit16,
             _ => calculator.SqrtPosit32E2,
         };
 
-        foreach (var bits in PositSqrtReference.Inputs(size))
+        foreach (var bits in PositSqrtReference.Inputs(size, reciprocal))
         {
-            var expected = PositSqrtReference.Sqrt(bits, size);
+            var expected = PositSqrtReference.Sqrt(bits, size, reciprocal);
             memory.WriteUInt32(0, bits);
             Check(sqrt);
-            if (size == 32) Check(calculator.SqrtPosit32);
+            if (size == 32) Check(reciprocal ? reciprocalCalculator.RSqrtPosit32 : calculator.SqrtPosit32);
 
             void Check(Action<Memory> entryPoint)
             {
