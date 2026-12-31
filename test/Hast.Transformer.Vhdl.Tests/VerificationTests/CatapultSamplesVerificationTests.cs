@@ -70,6 +70,14 @@ public class CatapultSamplesVerificationTests : SamplesVerificationTestsBase
     [InlineData(8)]
     [InlineData(16)]
     [InlineData(32)]
+    public async Task PositQuireArithmeticSampleMatchesApproved(int size) =>
+        (await CreateVhdlForPositQuireArithmeticSampleAsync(size))
+            .ShouldMatchApprovedWithVhdlConfiguration(size.ToString(CultureInfo.InvariantCulture));
+
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
     public async Task PositQuireConversionSampleMatchesApproved(int size) =>
         (await CreateVhdlForPositQuireConversionSampleAsync(size))
             .ShouldMatchApprovedWithVhdlConfiguration(size.ToString(CultureInfo.InvariantCulture));

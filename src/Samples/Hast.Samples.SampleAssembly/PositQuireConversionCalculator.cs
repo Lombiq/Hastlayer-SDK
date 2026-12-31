@@ -49,7 +49,7 @@ public class PositQuireConversionCalculator
         return quire;
     }
 
-    private static void WriteQuire(SimpleMemory memory, Quire quire, int start)
+    internal static void WriteQuire(SimpleMemory memory, Quire quire, int start)
     {
         for (var i = 0; i < quire.SegmentCount; i++)
         {

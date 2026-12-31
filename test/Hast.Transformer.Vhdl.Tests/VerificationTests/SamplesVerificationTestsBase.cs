@@ -223,6 +223,27 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositPrecisionConversionCalculator).Assembly, typeof(Posit32).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositPrecisionConversionCalculator>()));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireArithmeticSampleAsync(int size) =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositQuireArithmeticCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                // Share one limb adder across Abs, addition and subtraction.
+                configuration.TransformerConfiguration().EnableMethodInlining = false;
+                configuration.TransformerConfiguration().AddLengthForMultipleArrays(
+                    size / 4,
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments",
+                    "System.UInt64[] Lombiq.Arithmetics.Quire::Segments()");
+                configuration.AddHardwareEntryPointMethod<PositQuireArithmeticCalculator>(size switch
+                {
+                    8 => c => c.CalculatePosit8(memory: null),
+                    16 => c => c.CalculatePosit16(memory: null),
+                    32 => c => c.CalculatePosit32(memory: null),
+                    _ => throw new System.InvalidOperationException("Unsupported posit precision."),
+                });
+            }));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositQuireConversionSampleAsync(int size) =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),

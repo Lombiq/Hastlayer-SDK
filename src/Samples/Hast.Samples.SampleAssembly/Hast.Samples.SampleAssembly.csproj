@@ -17,7 +17,7 @@
     <PackageReference Include="Lombiq.Arithmetics" Version="0.0.1-alpha.3.hast-175" />
     <PackageReference Include="Hast.Vitis.HardwareFramework" Version="1.2.0" />
     <!-- These source-only samples use E2 APIs not available in the published Arithmetics package. -->
-    <Compile Remove="PositAdditionCalculator.cs;PositComparisonCalculator.cs;PositDecimalParsingCalculator.cs;PositDivisionCalculator.cs;PositExp2Calculator.cs;PositIeeeConversionCalculator.cs;PositIntegerConversionCalculator.cs;PositMultiplicationCalculator.cs;PositPrecisionConversionCalculator.cs;PositQuireConversionCalculator.cs;PositRSqrtCalculator.cs;PositSqrtCalculator.cs;PositUnaryCalculator.cs" />
+    <Compile Remove="PositAdditionCalculator.cs;PositComparisonCalculator.cs;PositDecimalParsingCalculator.cs;PositDivisionCalculator.cs;PositExp2Calculator.cs;PositIeeeConversionCalculator.cs;PositIntegerConversionCalculator.cs;PositMultiplicationCalculator.cs;PositPrecisionConversionCalculator.cs;PositQuireArithmeticCalculator.cs;PositQuireConversionCalculator.cs;PositRSqrtCalculator.cs;PositSqrtCalculator.cs;PositUnaryCalculator.cs" />
   </ItemGroup>
 
   <ItemGroup>
