@@ -3649,11 +3649,11 @@ begin
         Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State\: \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._States\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_0\;
         Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.left\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.right\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.this_88\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.obj_88\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_88\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_88\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_88\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.this_51\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.obj_51\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_51\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_51\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_51\: signed(15 downto 0) := to_signed(0, 16);
         Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\: boolean := false;
@@ -3664,9 +3664,9 @@ begin
                 \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._Finished\ <= false;
                 \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return\ <= false;
                 \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_0\;
-                \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_88\ := to_signed(0, 32);
-                \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_88\ := to_signed(0, 16);
-                \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_88\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_51\ := to_signed(0, 32);
+                \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_51\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_51\ := to_signed(0, 16);
                 \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := false;
@@ -3697,43 +3697,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit16E2 this_88;
+                        -- Lombiq.Arithmetics.Posit16E2 this_51;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_88 = left;
+                        -- this_51 = left;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.this_88\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.left\;
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.this_51\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 obj_88;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_88 = right;
-                        -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.obj_88\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_88;
+                        -- Posit16E2 obj_51;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- short num_88;
+                        -- obj_51 = right;
+                        -- 
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.obj_51\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_51;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num_88 = (short)this_88.PositBits;
-                        -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_88\ := signed(\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.this_88\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- short num2_88;
+                        -- short num_51;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_88 = (short)obj_88.PositBits;
+                        -- num_51 = (short)this_51.PositBits;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_88\ := signed(\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.obj_88\.\PositBits\);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_51\ := signed(\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.this_51\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_88) < (int)(num2_88)) {
-                        -- 	return_88 = -1;
-                        -- 	goto Exit_88;
+                        -- short num2_51;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num2_51 = (short)obj_51.PositBits;
+                        -- 
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_51\ := signed(\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.obj_51\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(num_51) < (int)(num2_51)) {
+                        -- 	return_51 = -1;
+                        -- 	goto Exit_51;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_88\), 32) < SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_88\), 32);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_51\), 32) < SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_51\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_5\ and ends in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_6\.
@@ -3747,23 +3747,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_3\ => 
-                        -- State for the label Exit_88.
+                        -- State for the label Exit_51.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_88 > 0;
+                        -- return return_51 > 0;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_88\ > to_signed(0, 32);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_51\ > to_signed(0, 32);
                         \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return\ <= \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\;
                         \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.50535
                     when \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_88) > (int)(num2_88)) {
-                        -- 	return_88 = 1;
-                        -- 	goto Exit_88;
+                        -- if ((int)(num_51) > (int)(num2_51)) {
+                        -- 	return_51 = 1;
+                        -- 	goto Exit_51;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_88\), 32) > SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_88\), 32);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num_51\), 32) > SmartResize((\Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.num2_51\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_8\ and ends in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_9\.
@@ -3780,16 +3780,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_88 = -1;
-                        -- 	goto Exit_88;
+                        -- 	return_51 = -1;
+                        -- 	goto Exit_51;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_88 = -1;
+                        -- return_51 = -1;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_88\ := to_signed(-1, 32);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_51\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_88;
+                        -- goto Exit_51;
                         -- 
                         \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3802,11 +3802,11 @@ begin
                     when \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_88 = 0;
+                        -- return_51 = 0;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_88\ := to_signed(0, 32);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_51\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_88:
+                        -- Exit_51:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_3\;
@@ -3815,16 +3815,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_88 = 1;
-                        -- 	goto Exit_88;
+                        -- 	return_51 = 1;
+                        -- 	goto Exit_51;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_88 = 1;
+                        -- return_51 = 1;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_88\ := to_signed(1, 32);
+                        \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0.return_51\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_88;
+                        -- goto Exit_51;
                         -- 
                         \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThan(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3846,11 +3846,11 @@ begin
         Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State\: \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._States\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_0\;
         Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.left\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.right\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.this_89\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.obj_89\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_89\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_89\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_89\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.this_52\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.obj_52\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_52\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_52\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_52\: signed(15 downto 0) := to_signed(0, 16);
         Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\: boolean := false;
@@ -3861,9 +3861,9 @@ begin
                 \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._Finished\ <= false;
                 \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return\ <= false;
                 \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_0\;
-                \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_89\ := to_signed(0, 32);
-                \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_89\ := to_signed(0, 16);
-                \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_89\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_52\ := to_signed(0, 32);
+                \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_52\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_52\ := to_signed(0, 16);
                 \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := false;
@@ -3894,43 +3894,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit16E2 this_89;
+                        -- Lombiq.Arithmetics.Posit16E2 this_52;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_89 = left;
+                        -- this_52 = left;
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.this_89\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.left\;
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.this_52\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 obj_89;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_89 = right;
-                        -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.obj_89\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_89;
+                        -- Posit16E2 obj_52;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- short num_89;
+                        -- obj_52 = right;
+                        -- 
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.obj_52\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_52;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num_89 = (short)this_89.PositBits;
-                        -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_89\ := signed(\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.this_89\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- short num2_89;
+                        -- short num_52;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_89 = (short)obj_89.PositBits;
+                        -- num_52 = (short)this_52.PositBits;
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_89\ := signed(\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.obj_89\.\PositBits\);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_52\ := signed(\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.this_52\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_89) < (int)(num2_89)) {
-                        -- 	return_89 = -1;
-                        -- 	goto Exit_89;
+                        -- short num2_52;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num2_52 = (short)obj_52.PositBits;
+                        -- 
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_52\ := signed(\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.obj_52\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(num_52) < (int)(num2_52)) {
+                        -- 	return_52 = -1;
+                        -- 	goto Exit_52;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_89\), 32) < SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_89\), 32);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_52\), 32) < SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_52\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_5\ and ends in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_6\.
@@ -3944,23 +3944,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_3\ => 
-                        -- State for the label Exit_89.
+                        -- State for the label Exit_52.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_89 < 0;
+                        -- return return_52 < 0;
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_89\ < to_signed(0, 32);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_52\ < to_signed(0, 32);
                         \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return\ <= \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.2\;
                         \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_89) > (int)(num2_89)) {
-                        -- 	return_89 = 1;
-                        -- 	goto Exit_89;
+                        -- if ((int)(num_52) > (int)(num2_52)) {
+                        -- 	return_52 = 1;
+                        -- 	goto Exit_52;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_89\), 32) > SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_89\), 32);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num_52\), 32) > SmartResize((\Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.num2_52\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_8\ and ends in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_9\.
@@ -3977,16 +3977,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_89 = -1;
-                        -- 	goto Exit_89;
+                        -- 	return_52 = -1;
+                        -- 	goto Exit_52;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_89 = -1;
+                        -- return_52 = -1;
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_89\ := to_signed(-1, 32);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_52\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_89;
+                        -- goto Exit_52;
                         -- 
                         \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3999,11 +3999,11 @@ begin
                     when \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_89 = 0;
+                        -- return_52 = 0;
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_89\ := to_signed(0, 32);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_52\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_89:
+                        -- Exit_52:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_3\;
@@ -4012,16 +4012,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_89 = 1;
-                        -- 	goto Exit_89;
+                        -- 	return_52 = 1;
+                        -- 	goto Exit_52;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_89 = 1;
+                        -- return_52 = 1;
                         -- 
-                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_89\ := to_signed(1, 32);
+                        \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0.return_52\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_89;
+                        -- goto Exit_52;
                         -- 
                         \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThan(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4108,11 +4108,11 @@ begin
         Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State\: \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._States\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_0\;
         Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.left\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.right\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.this_90\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.obj_90\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_90\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_90\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_90\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.this_53\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.obj_53\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_53\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_53\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_53\: signed(15 downto 0) := to_signed(0, 16);
         Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\: boolean := false;
@@ -4123,9 +4123,9 @@ begin
                 \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._Finished\ <= false;
                 \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return\ <= false;
                 \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_0\;
-                \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_90\ := to_signed(0, 32);
-                \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_90\ := to_signed(0, 16);
-                \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_90\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_53\ := to_signed(0, 32);
+                \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_53\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_53\ := to_signed(0, 16);
                 \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := false;
@@ -4156,43 +4156,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit16E2 this_90;
+                        -- Lombiq.Arithmetics.Posit16E2 this_53;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_90 = left;
+                        -- this_53 = left;
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.this_90\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.left\;
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.this_53\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 obj_90;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_90 = right;
-                        -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.obj_90\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_90;
+                        -- Posit16E2 obj_53;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- short num_90;
+                        -- obj_53 = right;
+                        -- 
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.obj_53\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_53;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num_90 = (short)this_90.PositBits;
-                        -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_90\ := signed(\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.this_90\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- short num2_90;
+                        -- short num_53;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_90 = (short)obj_90.PositBits;
+                        -- num_53 = (short)this_53.PositBits;
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_90\ := signed(\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.obj_90\.\PositBits\);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_53\ := signed(\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.this_53\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_90) < (int)(num2_90)) {
-                        -- 	return_90 = -1;
-                        -- 	goto Exit_90;
+                        -- short num2_53;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num2_53 = (short)obj_53.PositBits;
+                        -- 
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_53\ := signed(\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.obj_53\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(num_53) < (int)(num2_53)) {
+                        -- 	return_53 = -1;
+                        -- 	goto Exit_53;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_90\), 32) < SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_90\), 32);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_53\), 32) < SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_53\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_5\ and ends in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_6\.
@@ -4206,23 +4206,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_3\ => 
-                        -- State for the label Exit_90.
+                        -- State for the label Exit_53.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_90 <= 0;
+                        -- return return_53 <= 0;
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_90\ <= to_signed(0, 32);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_53\ <= to_signed(0, 32);
                         \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return\ <= \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\;
                         \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.53625
                     when \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_90) > (int)(num2_90)) {
-                        -- 	return_90 = 1;
-                        -- 	goto Exit_90;
+                        -- if ((int)(num_53) > (int)(num2_53)) {
+                        -- 	return_53 = 1;
+                        -- 	goto Exit_53;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_90\), 32) > SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_90\), 32);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num_53\), 32) > SmartResize((\Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.num2_53\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_8\ and ends in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_9\.
@@ -4239,16 +4239,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_90 = -1;
-                        -- 	goto Exit_90;
+                        -- 	return_53 = -1;
+                        -- 	goto Exit_53;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_90 = -1;
+                        -- return_53 = -1;
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_90\ := to_signed(-1, 32);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_53\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_90;
+                        -- goto Exit_53;
                         -- 
                         \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4261,11 +4261,11 @@ begin
                     when \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_90 = 0;
+                        -- return_53 = 0;
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_90\ := to_signed(0, 32);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_53\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_90:
+                        -- Exit_53:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_3\;
@@ -4274,16 +4274,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_90 = 1;
-                        -- 	goto Exit_90;
+                        -- 	return_53 = 1;
+                        -- 	goto Exit_53;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_90 = 1;
+                        -- return_53 = 1;
                         -- 
-                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_90\ := to_signed(1, 32);
+                        \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0.return_53\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_90;
+                        -- goto Exit_53;
                         -- 
                         \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_LessThanOrEqual(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4305,11 +4305,11 @@ begin
         Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State\: \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._States\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_0\;
         Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.left\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.right\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.this_91\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.obj_91\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_91\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_91\: signed(15 downto 0) := to_signed(0, 16);
-        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_91\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.this_54\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.obj_54\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_54\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_54\: signed(15 downto 0) := to_signed(0, 16);
+        Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_54\: signed(15 downto 0) := to_signed(0, 16);
         Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\: boolean := false;
@@ -4320,9 +4320,9 @@ begin
                 \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._Finished\ <= false;
                 \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return\ <= false;
                 \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_0\;
-                \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_91\ := to_signed(0, 32);
-                \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_91\ := to_signed(0, 16);
-                \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_91\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_54\ := to_signed(0, 32);
+                \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_54\ := to_signed(0, 16);
+                \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_54\ := to_signed(0, 16);
                 \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := false;
@@ -4353,43 +4353,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit16E2 this_91;
+                        -- Lombiq.Arithmetics.Posit16E2 this_54;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_91 = left;
+                        -- this_54 = left;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.this_91\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.left\;
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.this_54\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 obj_91;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_91 = right;
-                        -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.obj_91\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_91;
+                        -- Posit16E2 obj_54;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- short num_91;
+                        -- obj_54 = right;
+                        -- 
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.obj_54\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_54;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num_91 = (short)this_91.PositBits;
-                        -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_91\ := signed(\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.this_91\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- short num2_91;
+                        -- short num_54;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_91 = (short)obj_91.PositBits;
+                        -- num_54 = (short)this_54.PositBits;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_91\ := signed(\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.obj_91\.\PositBits\);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_54\ := signed(\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.this_54\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_91) < (int)(num2_91)) {
-                        -- 	return_91 = -1;
-                        -- 	goto Exit_91;
+                        -- short num2_54;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num2_54 = (short)obj_54.PositBits;
+                        -- 
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_54\ := signed(\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.obj_54\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(num_54) < (int)(num2_54)) {
+                        -- 	return_54 = -1;
+                        -- 	goto Exit_54;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_91\), 32) < SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_91\), 32);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_54\), 32) < SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_54\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_5\ and ends in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_6\.
@@ -4403,23 +4403,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_3\ => 
-                        -- State for the label Exit_91.
+                        -- State for the label Exit_54.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_91 >= 0;
+                        -- return return_54 >= 0;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_91\ >= to_signed(0, 32);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_54\ >= to_signed(0, 32);
                         \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return\ <= \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.2\;
                         \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(num_91) > (int)(num2_91)) {
-                        -- 	return_91 = 1;
-                        -- 	goto Exit_91;
+                        -- if ((int)(num_54) > (int)(num2_54)) {
+                        -- 	return_54 = 1;
+                        -- 	goto Exit_54;
                         -- }
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_91\), 32) > SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_91\), 32);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num_54\), 32) > SmartResize((\Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.num2_54\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_8\ and ends in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_9\.
@@ -4436,16 +4436,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_91 = -1;
-                        -- 	goto Exit_91;
+                        -- 	return_54 = -1;
+                        -- 	goto Exit_54;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_91 = -1;
+                        -- return_54 = -1;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_91\ := to_signed(-1, 32);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_54\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_91;
+                        -- goto Exit_54;
                         -- 
                         \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4458,11 +4458,11 @@ begin
                     when \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_91 = 0;
+                        -- return_54 = 0;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_91\ := to_signed(0, 32);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_54\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_91:
+                        -- Exit_54:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit16E2::CompareTo(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_3\;
@@ -4471,16 +4471,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_91 = 1;
-                        -- 	goto Exit_91;
+                        -- 	return_54 = 1;
+                        -- 	goto Exit_54;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_91 = 1;
+                        -- return_54 = 1;
                         -- 
-                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_91\ := to_signed(1, 32);
+                        \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0.return_54\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_91;
+                        -- goto Exit_54;
                         -- 
                         \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State\ := \Boolean Posit16E2::op_GreaterThanOrEqual(Posit16E2,Posit16E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4503,7 +4503,7 @@ begin
         Variable \Posit32::.ctor(UInt32,Boolean).0.this\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::.ctor(UInt32,Boolean).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit32::.ctor(UInt32,Boolean).0.conditional37\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(UInt32,Boolean).0.conditional30\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -4512,7 +4512,7 @@ begin
                 \Posit32::.ctor(UInt32,Boolean).0._State\ := \Posit32::.ctor(UInt32,Boolean).0._State_0\;
                 \Posit32::.ctor(UInt32,Boolean).0.bits\ := to_unsigned(0, 32);
                 \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\ := false;
-                \Posit32::.ctor(UInt32,Boolean).0.conditional37\ := to_unsigned(0, 32);
+                \Posit32::.ctor(UInt32,Boolean).0.conditional30\ := to_unsigned(0, 32);
             else 
                 case \Posit32::.ctor(UInt32,Boolean).0._State\ is 
                     when \Posit32::.ctor(UInt32,Boolean).0._State_0\ => 
@@ -4539,16 +4539,16 @@ begin
                         \Posit32::.ctor(UInt32,Boolean).0.bits\ := \Posit32::.ctor(UInt32,Boolean).0.bits.parameter.In\;
                         \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\ := \Posit32::.ctor(UInt32,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional37;
+                        -- uint conditional30;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional37 = bits;
+                        -- conditional30 = bits;
                         -- 
-                        \Posit32::.ctor(UInt32,Boolean).0.conditional37\ := \Posit32::.ctor(UInt32,Boolean).0.bits\;
+                        \Posit32::.ctor(UInt32,Boolean).0.conditional30\ := \Posit32::.ctor(UInt32,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional37);
+                        -- @this.PositBits = (conditional30);
                         -- 
-                        \Posit32::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32::.ctor(UInt32,Boolean).0.conditional37\);
+                        \Posit32::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32::.ctor(UInt32,Boolean).0.conditional30\);
                         \Posit32::.ctor(UInt32,Boolean).0._State\ := \Posit32::.ctor(UInt32,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -4613,11 +4613,11 @@ begin
         Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State\: \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._States\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_0\;
         Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.this_101\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.obj_101\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_101\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_101\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_101\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.this_56\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.obj_56\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_56\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_56\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.2\: boolean := false;
@@ -4628,9 +4628,9 @@ begin
                 \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._Finished\ <= false;
                 \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return\ <= false;
                 \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_0\;
-                \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_101\ := to_signed(0, 32);
-                \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_101\ := to_signed(0, 32);
-                \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_101\ := to_signed(0, 32);
+                \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_56\ := to_signed(0, 32);
+                \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_56\ := to_signed(0, 32);
+                \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_56\ := to_signed(0, 32);
                 \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.2\ := false;
@@ -4661,43 +4661,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32 this_101;
+                        -- Lombiq.Arithmetics.Posit32 this_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_101 = left;
+                        -- this_56 = left;
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.this_101\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.left\;
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.this_56\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 obj_101;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_101 = right;
-                        -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.obj_101\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_101;
+                        -- Posit32 obj_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_101;
+                        -- obj_56 = right;
+                        -- 
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.obj_56\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_101 = (int)this_101.PositBits;
-                        -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_101\ := signed(\Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.this_101\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_101;
+                        -- int positBits_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_101 = (int)obj_101.PositBits;
+                        -- positBits_56 = (int)this_56.PositBits;
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_101\ := signed(\Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.obj_101\.\PositBits\);
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_56\ := signed(\Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.this_56\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_101 < positBits2_101) {
-                        -- 	return_101 = -1;
-                        -- 	goto Exit_101;
+                        -- int positBits2_56;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_56 = (int)obj_56.PositBits;
+                        -- 
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_56\ := signed(\Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.obj_56\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_56 < positBits2_56) {
+                        -- 	return_56 = -1;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_101\ < \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_101\;
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_56\ < \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_56\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_5\ and ends in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_6\.
@@ -4711,23 +4711,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_3\ => 
-                        -- State for the label Exit_101.
+                        -- State for the label Exit_56.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_101 > 0;
+                        -- return return_56 > 0;
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_101\ > to_signed(0, 32);
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_56\ > to_signed(0, 32);
                         \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return\ <= \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.2\;
                         \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.50535
                     when \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_101 > positBits2_101) {
-                        -- 	return_101 = 1;
-                        -- 	goto Exit_101;
+                        -- if (positBits_56 > positBits2_56) {
+                        -- 	return_56 = 1;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_101\ > \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_101\;
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits_56\ > \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.positBits2_56\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_8\ and ends in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_9\.
@@ -4744,16 +4744,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_101 = -1;
-                        -- 	goto Exit_101;
+                        -- 	return_56 = -1;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_101 = -1;
+                        -- return_56 = -1;
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_101\ := to_signed(-1, 32);
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_56\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_101;
+                        -- goto Exit_56;
                         -- 
                         \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4766,11 +4766,11 @@ begin
                     when \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_101 = 0;
+                        -- return_56 = 0;
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_101\ := to_signed(0, 32);
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_56\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_101:
+                        -- Exit_56:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_3\;
@@ -4779,16 +4779,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_101 = 1;
-                        -- 	goto Exit_101;
+                        -- 	return_56 = 1;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_101 = 1;
+                        -- return_56 = 1;
                         -- 
-                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_101\ := to_signed(1, 32);
+                        \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0.return_56\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_101;
+                        -- goto Exit_56;
                         -- 
                         \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThan(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4810,11 +4810,11 @@ begin
         Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State\: \Boolean Posit32::op_LessThan(Posit32,Posit32).0._States\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_0\;
         Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.this_102\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.obj_102\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_102\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_102\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_102\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.this_57\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.obj_57\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_57\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_57\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.2\: boolean := false;
@@ -4825,9 +4825,9 @@ begin
                 \Boolean Posit32::op_LessThan(Posit32,Posit32).0._Finished\ <= false;
                 \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return\ <= false;
                 \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_0\;
-                \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_102\ := to_signed(0, 32);
-                \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_102\ := to_signed(0, 32);
-                \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_102\ := to_signed(0, 32);
+                \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_57\ := to_signed(0, 32);
+                \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_57\ := to_signed(0, 32);
+                \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_57\ := to_signed(0, 32);
                 \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.2\ := false;
@@ -4858,43 +4858,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32 this_102;
+                        -- Lombiq.Arithmetics.Posit32 this_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_102 = left;
+                        -- this_57 = left;
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.this_102\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.left\;
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.this_57\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 obj_102;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_102 = right;
-                        -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.obj_102\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_102;
+                        -- Posit32 obj_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_102;
+                        -- obj_57 = right;
+                        -- 
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.obj_57\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_102 = (int)this_102.PositBits;
-                        -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_102\ := signed(\Boolean Posit32::op_LessThan(Posit32,Posit32).0.this_102\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_102;
+                        -- int positBits_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_102 = (int)obj_102.PositBits;
+                        -- positBits_57 = (int)this_57.PositBits;
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_102\ := signed(\Boolean Posit32::op_LessThan(Posit32,Posit32).0.obj_102\.\PositBits\);
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_57\ := signed(\Boolean Posit32::op_LessThan(Posit32,Posit32).0.this_57\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_102 < positBits2_102) {
-                        -- 	return_102 = -1;
-                        -- 	goto Exit_102;
+                        -- int positBits2_57;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_57 = (int)obj_57.PositBits;
+                        -- 
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_57\ := signed(\Boolean Posit32::op_LessThan(Posit32,Posit32).0.obj_57\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_57 < positBits2_57) {
+                        -- 	return_57 = -1;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_102\ < \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_102\;
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_57\ < \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_57\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_5\ and ends in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_6\.
@@ -4908,23 +4908,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_3\ => 
-                        -- State for the label Exit_102.
+                        -- State for the label Exit_57.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_102 < 0;
+                        -- return return_57 < 0;
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_102\ < to_signed(0, 32);
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_57\ < to_signed(0, 32);
                         \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return\ <= \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.2\;
                         \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_102 > positBits2_102) {
-                        -- 	return_102 = 1;
-                        -- 	goto Exit_102;
+                        -- if (positBits_57 > positBits2_57) {
+                        -- 	return_57 = 1;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_102\ > \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_102\;
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits_57\ > \Boolean Posit32::op_LessThan(Posit32,Posit32).0.positBits2_57\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_8\ and ends in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_9\.
@@ -4941,16 +4941,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_102 = -1;
-                        -- 	goto Exit_102;
+                        -- 	return_57 = -1;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_102 = -1;
+                        -- return_57 = -1;
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_102\ := to_signed(-1, 32);
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_57\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_102;
+                        -- goto Exit_57;
                         -- 
                         \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4963,11 +4963,11 @@ begin
                     when \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_102 = 0;
+                        -- return_57 = 0;
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_102\ := to_signed(0, 32);
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_57\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_102:
+                        -- Exit_57:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_3\;
@@ -4976,16 +4976,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_102 = 1;
-                        -- 	goto Exit_102;
+                        -- 	return_57 = 1;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_102 = 1;
+                        -- return_57 = 1;
                         -- 
-                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_102\ := to_signed(1, 32);
+                        \Boolean Posit32::op_LessThan(Posit32,Posit32).0.return_57\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_102;
+                        -- goto Exit_57;
                         -- 
                         \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThan(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5072,11 +5072,11 @@ begin
         Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State\: \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._States\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_0\;
         Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.this_103\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.obj_103\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_103\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_103\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_103\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.this_58\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.obj_58\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_58\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_58\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\: boolean := false;
@@ -5087,9 +5087,9 @@ begin
                 \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._Finished\ <= false;
                 \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return\ <= false;
                 \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_0\;
-                \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_103\ := to_signed(0, 32);
-                \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_103\ := to_signed(0, 32);
-                \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_103\ := to_signed(0, 32);
+                \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_58\ := to_signed(0, 32);
+                \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_58\ := to_signed(0, 32);
+                \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_58\ := to_signed(0, 32);
                 \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\ := false;
@@ -5120,43 +5120,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32 this_103;
+                        -- Lombiq.Arithmetics.Posit32 this_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_103 = left;
+                        -- this_58 = left;
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.this_103\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.left\;
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.this_58\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 obj_103;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_103 = right;
-                        -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.obj_103\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_103;
+                        -- Posit32 obj_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_103;
+                        -- obj_58 = right;
+                        -- 
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.obj_58\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_103 = (int)this_103.PositBits;
-                        -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_103\ := signed(\Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.this_103\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_103;
+                        -- int positBits_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_103 = (int)obj_103.PositBits;
+                        -- positBits_58 = (int)this_58.PositBits;
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_103\ := signed(\Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.obj_103\.\PositBits\);
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_58\ := signed(\Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.this_58\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_103 < positBits2_103) {
-                        -- 	return_103 = -1;
-                        -- 	goto Exit_103;
+                        -- int positBits2_58;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_58 = (int)obj_58.PositBits;
+                        -- 
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_58\ := signed(\Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.obj_58\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_58 < positBits2_58) {
+                        -- 	return_58 = -1;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_103\ < \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_103\;
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_58\ < \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_58\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_5\ and ends in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_6\.
@@ -5170,23 +5170,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_3\ => 
-                        -- State for the label Exit_103.
+                        -- State for the label Exit_58.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_103 <= 0;
+                        -- return return_58 <= 0;
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_103\ <= to_signed(0, 32);
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_58\ <= to_signed(0, 32);
                         \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return\ <= \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\;
                         \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.53625
                     when \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_103 > positBits2_103) {
-                        -- 	return_103 = 1;
-                        -- 	goto Exit_103;
+                        -- if (positBits_58 > positBits2_58) {
+                        -- 	return_58 = 1;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_103\ > \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_103\;
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits_58\ > \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.positBits2_58\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_8\ and ends in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_9\.
@@ -5203,16 +5203,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_103 = -1;
-                        -- 	goto Exit_103;
+                        -- 	return_58 = -1;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_103 = -1;
+                        -- return_58 = -1;
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_103\ := to_signed(-1, 32);
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_58\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_103;
+                        -- goto Exit_58;
                         -- 
                         \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5225,11 +5225,11 @@ begin
                     when \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_103 = 0;
+                        -- return_58 = 0;
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_103\ := to_signed(0, 32);
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_58\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_103:
+                        -- Exit_58:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_3\;
@@ -5238,16 +5238,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_103 = 1;
-                        -- 	goto Exit_103;
+                        -- 	return_58 = 1;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_103 = 1;
+                        -- return_58 = 1;
                         -- 
-                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_103\ := to_signed(1, 32);
+                        \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0.return_58\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_103;
+                        -- goto Exit_58;
                         -- 
                         \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_LessThanOrEqual(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5269,11 +5269,11 @@ begin
         Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State\: \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._States\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_0\;
         Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.left\: \Lombiq.Arithmetics.Posit32\;
         Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.right\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.this_104\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.obj_104\: \Lombiq.Arithmetics.Posit32\;
-        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_104\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_104\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_104\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.this_59\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.obj_59\: \Lombiq.Arithmetics.Posit32\;
+        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_59\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_59\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_59\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\: boolean := false;
@@ -5284,9 +5284,9 @@ begin
                 \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._Finished\ <= false;
                 \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return\ <= false;
                 \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_0\;
-                \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_104\ := to_signed(0, 32);
-                \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_104\ := to_signed(0, 32);
-                \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_104\ := to_signed(0, 32);
+                \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_59\ := to_signed(0, 32);
+                \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_59\ := to_signed(0, 32);
+                \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_59\ := to_signed(0, 32);
                 \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\ := false;
@@ -5317,43 +5317,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32 this_104;
+                        -- Lombiq.Arithmetics.Posit32 this_59;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_104 = left;
+                        -- this_59 = left;
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.this_104\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.left\;
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.this_59\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 obj_104;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_104 = right;
-                        -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.obj_104\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_104;
+                        -- Posit32 obj_59;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_104;
+                        -- obj_59 = right;
+                        -- 
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.obj_59\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_59;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_104 = (int)this_104.PositBits;
-                        -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_104\ := signed(\Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.this_104\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_104;
+                        -- int positBits_59;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_104 = (int)obj_104.PositBits;
+                        -- positBits_59 = (int)this_59.PositBits;
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_104\ := signed(\Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.obj_104\.\PositBits\);
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_59\ := signed(\Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.this_59\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_104 < positBits2_104) {
-                        -- 	return_104 = -1;
-                        -- 	goto Exit_104;
+                        -- int positBits2_59;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_59 = (int)obj_59.PositBits;
+                        -- 
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_59\ := signed(\Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.obj_59\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_59 < positBits2_59) {
+                        -- 	return_59 = -1;
+                        -- 	goto Exit_59;
                         -- }
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_104\ < \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_104\;
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.0\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_59\ < \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_59\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_5\ and ends in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_6\.
@@ -5367,23 +5367,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_3\ => 
-                        -- State for the label Exit_104.
+                        -- State for the label Exit_59.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_104 >= 0;
+                        -- return return_59 >= 0;
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_104\ >= to_signed(0, 32);
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_59\ >= to_signed(0, 32);
                         \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return\ <= \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.2\;
                         \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_104 > positBits2_104) {
-                        -- 	return_104 = 1;
-                        -- 	goto Exit_104;
+                        -- if (positBits_59 > positBits2_59) {
+                        -- 	return_59 = 1;
+                        -- 	goto Exit_59;
                         -- }
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_104\ > \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_104\;
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.binaryOperationResult.1\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits_59\ > \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.positBits2_59\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_8\ and ends in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_9\.
@@ -5400,16 +5400,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_104 = -1;
-                        -- 	goto Exit_104;
+                        -- 	return_59 = -1;
+                        -- 	goto Exit_59;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_104 = -1;
+                        -- return_59 = -1;
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_104\ := to_signed(-1, 32);
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_59\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_104;
+                        -- goto Exit_59;
                         -- 
                         \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5422,11 +5422,11 @@ begin
                     when \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_104 = 0;
+                        -- return_59 = 0;
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_104\ := to_signed(0, 32);
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_59\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_104:
+                        -- Exit_59:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32::CompareTo(Lombiq.Arithmetics.Posit32).
                         -- 
                         \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_3\;
@@ -5435,16 +5435,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_104 = 1;
-                        -- 	goto Exit_104;
+                        -- 	return_59 = 1;
+                        -- 	goto Exit_59;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_104 = 1;
+                        -- return_59 = 1;
                         -- 
-                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_104\ := to_signed(1, 32);
+                        \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0.return_59\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_104;
+                        -- goto Exit_59;
                         -- 
                         \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State\ := \Boolean Posit32::op_GreaterThanOrEqual(Posit32,Posit32).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5467,7 +5467,7 @@ begin
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.this\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit32E2::.ctor(UInt32,Boolean).0.conditional47\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2::.ctor(UInt32,Boolean).0.conditional35\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -5476,7 +5476,7 @@ begin
                 \Posit32E2::.ctor(UInt32,Boolean).0._State\ := \Posit32E2::.ctor(UInt32,Boolean).0._State_0\;
                 \Posit32E2::.ctor(UInt32,Boolean).0.bits\ := to_unsigned(0, 32);
                 \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\ := false;
-                \Posit32E2::.ctor(UInt32,Boolean).0.conditional47\ := to_unsigned(0, 32);
+                \Posit32E2::.ctor(UInt32,Boolean).0.conditional35\ := to_unsigned(0, 32);
             else 
                 case \Posit32E2::.ctor(UInt32,Boolean).0._State\ is 
                     when \Posit32E2::.ctor(UInt32,Boolean).0._State_0\ => 
@@ -5503,16 +5503,16 @@ begin
                         \Posit32E2::.ctor(UInt32,Boolean).0.bits\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits.parameter.In\;
                         \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\ := \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional47;
+                        -- uint conditional35;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional47 = bits;
+                        -- conditional35 = bits;
                         -- 
-                        \Posit32E2::.ctor(UInt32,Boolean).0.conditional47\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits\;
+                        \Posit32E2::.ctor(UInt32,Boolean).0.conditional35\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional47);
+                        -- @this.PositBits = (conditional35);
                         -- 
-                        \Posit32E2::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32E2::.ctor(UInt32,Boolean).0.conditional47\);
+                        \Posit32E2::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32E2::.ctor(UInt32,Boolean).0.conditional35\);
                         \Posit32E2::.ctor(UInt32,Boolean).0._State\ := \Posit32E2::.ctor(UInt32,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -5577,11 +5577,11 @@ begin
         Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State\: \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._States\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_0\;
         Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.left\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.right\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.this_114\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.obj_114\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_114\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_114\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_114\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.this_63\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.obj_63\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_63\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_63\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_63\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\: boolean := false;
@@ -5592,9 +5592,9 @@ begin
                 \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._Finished\ <= false;
                 \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return\ <= false;
                 \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_0\;
-                \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_114\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_114\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_114\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_63\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_63\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_63\ := to_signed(0, 32);
                 \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := false;
@@ -5625,43 +5625,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32E2 this_114;
+                        -- Lombiq.Arithmetics.Posit32E2 this_63;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_114 = left;
+                        -- this_63 = left;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.this_114\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.left\;
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.this_63\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 obj_114;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_114 = right;
-                        -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.obj_114\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_114;
+                        -- Posit32E2 obj_63;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_114;
+                        -- obj_63 = right;
+                        -- 
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.obj_63\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_63;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_114 = (int)this_114.PositBits;
-                        -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_114\ := signed(\Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.this_114\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_114;
+                        -- int positBits_63;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_114 = (int)obj_114.PositBits;
+                        -- positBits_63 = (int)this_63.PositBits;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_114\ := signed(\Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.obj_114\.\PositBits\);
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_63\ := signed(\Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.this_63\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_114 < positBits2_114) {
-                        -- 	return_114 = -1;
-                        -- 	goto Exit_114;
+                        -- int positBits2_63;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_63 = (int)obj_63.PositBits;
+                        -- 
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_63\ := signed(\Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.obj_63\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_63 < positBits2_63) {
+                        -- 	return_63 = -1;
+                        -- 	goto Exit_63;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_114\ < \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_114\;
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_63\ < \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_63\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_5\ and ends in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_6\.
@@ -5675,23 +5675,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_3\ => 
-                        -- State for the label Exit_114.
+                        -- State for the label Exit_63.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_114 > 0;
+                        -- return return_63 > 0;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_114\ > to_signed(0, 32);
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_63\ > to_signed(0, 32);
                         \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return\ <= \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\;
                         \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.50535
                     when \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_114 > positBits2_114) {
-                        -- 	return_114 = 1;
-                        -- 	goto Exit_114;
+                        -- if (positBits_63 > positBits2_63) {
+                        -- 	return_63 = 1;
+                        -- 	goto Exit_63;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_114\ > \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_114\;
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits_63\ > \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.positBits2_63\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_8\ and ends in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_9\.
@@ -5708,16 +5708,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_114 = -1;
-                        -- 	goto Exit_114;
+                        -- 	return_63 = -1;
+                        -- 	goto Exit_63;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_114 = -1;
+                        -- return_63 = -1;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_114\ := to_signed(-1, 32);
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_63\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_114;
+                        -- goto Exit_63;
                         -- 
                         \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5730,11 +5730,11 @@ begin
                     when \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_114 = 0;
+                        -- return_63 = 0;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_114\ := to_signed(0, 32);
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_63\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_114:
+                        -- Exit_63:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_3\;
@@ -5743,16 +5743,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_114 = 1;
-                        -- 	goto Exit_114;
+                        -- 	return_63 = 1;
+                        -- 	goto Exit_63;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_114 = 1;
+                        -- return_63 = 1;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_114\ := to_signed(1, 32);
+                        \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0.return_63\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_114;
+                        -- goto Exit_63;
                         -- 
                         \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThan(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5774,11 +5774,11 @@ begin
         Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State\: \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._States\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_0\;
         Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.left\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.right\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.this_115\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.obj_115\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_115\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_115\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_115\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.this_64\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.obj_64\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_64\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_64\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_64\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\: boolean := false;
@@ -5789,9 +5789,9 @@ begin
                 \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._Finished\ <= false;
                 \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return\ <= false;
                 \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_0\;
-                \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_115\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_115\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_115\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_64\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_64\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_64\ := to_signed(0, 32);
                 \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := false;
@@ -5822,43 +5822,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32E2 this_115;
+                        -- Lombiq.Arithmetics.Posit32E2 this_64;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_115 = left;
+                        -- this_64 = left;
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.this_115\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.left\;
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.this_64\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 obj_115;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_115 = right;
-                        -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.obj_115\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_115;
+                        -- Posit32E2 obj_64;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_115;
+                        -- obj_64 = right;
+                        -- 
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.obj_64\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_64;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_115 = (int)this_115.PositBits;
-                        -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_115\ := signed(\Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.this_115\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_115;
+                        -- int positBits_64;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_115 = (int)obj_115.PositBits;
+                        -- positBits_64 = (int)this_64.PositBits;
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_115\ := signed(\Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.obj_115\.\PositBits\);
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_64\ := signed(\Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.this_64\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_115 < positBits2_115) {
-                        -- 	return_115 = -1;
-                        -- 	goto Exit_115;
+                        -- int positBits2_64;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_64 = (int)obj_64.PositBits;
+                        -- 
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_64\ := signed(\Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.obj_64\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_64 < positBits2_64) {
+                        -- 	return_64 = -1;
+                        -- 	goto Exit_64;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_115\ < \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_115\;
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_64\ < \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_64\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_5\ and ends in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_6\.
@@ -5872,23 +5872,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_3\ => 
-                        -- State for the label Exit_115.
+                        -- State for the label Exit_64.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_115 < 0;
+                        -- return return_64 < 0;
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_115\ < to_signed(0, 32);
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_64\ < to_signed(0, 32);
                         \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return\ <= \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.2\;
                         \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_115 > positBits2_115) {
-                        -- 	return_115 = 1;
-                        -- 	goto Exit_115;
+                        -- if (positBits_64 > positBits2_64) {
+                        -- 	return_64 = 1;
+                        -- 	goto Exit_64;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_115\ > \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_115\;
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits_64\ > \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.positBits2_64\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_8\ and ends in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_9\.
@@ -5905,16 +5905,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_115 = -1;
-                        -- 	goto Exit_115;
+                        -- 	return_64 = -1;
+                        -- 	goto Exit_64;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_115 = -1;
+                        -- return_64 = -1;
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_115\ := to_signed(-1, 32);
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_64\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_115;
+                        -- goto Exit_64;
                         -- 
                         \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -5927,11 +5927,11 @@ begin
                     when \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_115 = 0;
+                        -- return_64 = 0;
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_115\ := to_signed(0, 32);
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_64\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_115:
+                        -- Exit_64:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_3\;
@@ -5940,16 +5940,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_115 = 1;
-                        -- 	goto Exit_115;
+                        -- 	return_64 = 1;
+                        -- 	goto Exit_64;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_115 = 1;
+                        -- return_64 = 1;
                         -- 
-                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_115\ := to_signed(1, 32);
+                        \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0.return_64\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_115;
+                        -- goto Exit_64;
                         -- 
                         \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThan(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6036,11 +6036,11 @@ begin
         Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State\: \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._States\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_0\;
         Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.left\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.right\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.this_116\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.obj_116\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_116\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_116\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_116\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.this_65\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.obj_65\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_65\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_65\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_65\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\: boolean := false;
@@ -6051,9 +6051,9 @@ begin
                 \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._Finished\ <= false;
                 \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return\ <= false;
                 \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_0\;
-                \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_116\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_116\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_116\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_65\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_65\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_65\ := to_signed(0, 32);
                 \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := false;
@@ -6084,43 +6084,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32E2 this_116;
+                        -- Lombiq.Arithmetics.Posit32E2 this_65;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_116 = left;
+                        -- this_65 = left;
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.this_116\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.left\;
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.this_65\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 obj_116;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_116 = right;
-                        -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.obj_116\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_116;
+                        -- Posit32E2 obj_65;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_116;
+                        -- obj_65 = right;
+                        -- 
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.obj_65\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_65;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_116 = (int)this_116.PositBits;
-                        -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_116\ := signed(\Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.this_116\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_116;
+                        -- int positBits_65;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_116 = (int)obj_116.PositBits;
+                        -- positBits_65 = (int)this_65.PositBits;
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_116\ := signed(\Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.obj_116\.\PositBits\);
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_65\ := signed(\Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.this_65\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_116 < positBits2_116) {
-                        -- 	return_116 = -1;
-                        -- 	goto Exit_116;
+                        -- int positBits2_65;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_65 = (int)obj_65.PositBits;
+                        -- 
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_65\ := signed(\Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.obj_65\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_65 < positBits2_65) {
+                        -- 	return_65 = -1;
+                        -- 	goto Exit_65;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_116\ < \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_116\;
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_65\ < \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_65\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_5\ and ends in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_6\.
@@ -6134,23 +6134,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_3\ => 
-                        -- State for the label Exit_116.
+                        -- State for the label Exit_65.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_116 <= 0;
+                        -- return return_65 <= 0;
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_116\ <= to_signed(0, 32);
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_65\ <= to_signed(0, 32);
                         \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return\ <= \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\;
                         \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.53625
                     when \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_116 > positBits2_116) {
-                        -- 	return_116 = 1;
-                        -- 	goto Exit_116;
+                        -- if (positBits_65 > positBits2_65) {
+                        -- 	return_65 = 1;
+                        -- 	goto Exit_65;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_116\ > \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_116\;
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits_65\ > \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.positBits2_65\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_8\ and ends in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_9\.
@@ -6167,16 +6167,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_116 = -1;
-                        -- 	goto Exit_116;
+                        -- 	return_65 = -1;
+                        -- 	goto Exit_65;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_116 = -1;
+                        -- return_65 = -1;
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_116\ := to_signed(-1, 32);
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_65\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_116;
+                        -- goto Exit_65;
                         -- 
                         \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6189,11 +6189,11 @@ begin
                     when \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_116 = 0;
+                        -- return_65 = 0;
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_116\ := to_signed(0, 32);
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_65\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_116:
+                        -- Exit_65:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_3\;
@@ -6202,16 +6202,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_116 = 1;
-                        -- 	goto Exit_116;
+                        -- 	return_65 = 1;
+                        -- 	goto Exit_65;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_116 = 1;
+                        -- return_65 = 1;
                         -- 
-                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_116\ := to_signed(1, 32);
+                        \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0.return_65\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_116;
+                        -- goto Exit_65;
                         -- 
                         \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_LessThanOrEqual(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6233,11 +6233,11 @@ begin
         Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State\: \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._States\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_0\;
         Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.left\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.right\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.this_117\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.obj_117\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_117\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_117\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_117\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.this_66\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.obj_66\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_66\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_66\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_66\: signed(31 downto 0) := to_signed(0, 32);
         Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\: boolean := false;
@@ -6248,9 +6248,9 @@ begin
                 \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._Finished\ <= false;
                 \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return\ <= false;
                 \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_0\;
-                \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_117\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_117\ := to_signed(0, 32);
-                \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_117\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_66\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_66\ := to_signed(0, 32);
+                \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_66\ := to_signed(0, 32);
                 \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := false;
@@ -6281,43 +6281,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit32E2 this_117;
+                        -- Lombiq.Arithmetics.Posit32E2 this_66;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_117 = left;
+                        -- this_66 = left;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.this_117\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.left\;
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.this_66\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 obj_117;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_117 = right;
-                        -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.obj_117\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_117;
+                        -- Posit32E2 obj_66;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int positBits_117;
+                        -- obj_66 = right;
+                        -- 
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.obj_66\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_66;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_117 = (int)this_117.PositBits;
-                        -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_117\ := signed(\Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.this_117\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int positBits2_117;
+                        -- int positBits_66;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits2_117 = (int)obj_117.PositBits;
+                        -- positBits_66 = (int)this_66.PositBits;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_117\ := signed(\Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.obj_117\.\PositBits\);
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_66\ := signed(\Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.this_66\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_117 < positBits2_117) {
-                        -- 	return_117 = -1;
-                        -- 	goto Exit_117;
+                        -- int positBits2_66;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- positBits2_66 = (int)obj_66.PositBits;
+                        -- 
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_66\ := signed(\Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.obj_66\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (positBits_66 < positBits2_66) {
+                        -- 	return_66 = -1;
+                        -- 	goto Exit_66;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_117\ < \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_117\;
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.0\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_66\ < \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_66\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_5\ and ends in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_6\.
@@ -6331,23 +6331,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_3\ => 
-                        -- State for the label Exit_117.
+                        -- State for the label Exit_66.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_117 >= 0;
+                        -- return return_66 >= 0;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_117\ >= to_signed(0, 32);
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_66\ >= to_signed(0, 32);
                         \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return\ <= \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.2\;
                         \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if (positBits_117 > positBits2_117) {
-                        -- 	return_117 = 1;
-                        -- 	goto Exit_117;
+                        -- if (positBits_66 > positBits2_66) {
+                        -- 	return_66 = 1;
+                        -- 	goto Exit_66;
                         -- }
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_117\ > \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_117\;
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.binaryOperationResult.1\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits_66\ > \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.positBits2_66\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_8\ and ends in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_9\.
@@ -6364,16 +6364,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_117 = -1;
-                        -- 	goto Exit_117;
+                        -- 	return_66 = -1;
+                        -- 	goto Exit_66;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_117 = -1;
+                        -- return_66 = -1;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_117\ := to_signed(-1, 32);
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_66\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_117;
+                        -- goto Exit_66;
                         -- 
                         \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6386,11 +6386,11 @@ begin
                     when \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_117 = 0;
+                        -- return_66 = 0;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_117\ := to_signed(0, 32);
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_66\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_117:
+                        -- Exit_66:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit32E2::CompareTo(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_3\;
@@ -6399,16 +6399,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_117 = 1;
-                        -- 	goto Exit_117;
+                        -- 	return_66 = 1;
+                        -- 	goto Exit_66;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_117 = 1;
+                        -- return_66 = 1;
                         -- 
-                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_117\ := to_signed(1, 32);
+                        \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0.return_66\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_117;
+                        -- goto Exit_66;
                         -- 
                         \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State\ := \Boolean Posit32E2::op_GreaterThanOrEqual(Posit32E2,Posit32E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6431,7 +6431,7 @@ begin
         Variable \Posit8E2::.ctor(Byte,Boolean).0.this\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Posit8E2::.ctor(Byte,Boolean).0.bits\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit8E2::.ctor(Byte,Boolean).0.conditional58\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2::.ctor(Byte,Boolean).0.conditional40\: unsigned(7 downto 0) := to_unsigned(0, 8);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -6440,7 +6440,7 @@ begin
                 \Posit8E2::.ctor(Byte,Boolean).0._State\ := \Posit8E2::.ctor(Byte,Boolean).0._State_0\;
                 \Posit8E2::.ctor(Byte,Boolean).0.bits\ := to_unsigned(0, 8);
                 \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\ := false;
-                \Posit8E2::.ctor(Byte,Boolean).0.conditional58\ := to_unsigned(0, 8);
+                \Posit8E2::.ctor(Byte,Boolean).0.conditional40\ := to_unsigned(0, 8);
             else 
                 case \Posit8E2::.ctor(Byte,Boolean).0._State\ is 
                     when \Posit8E2::.ctor(Byte,Boolean).0._State_0\ => 
@@ -6467,16 +6467,16 @@ begin
                         \Posit8E2::.ctor(Byte,Boolean).0.bits\ := \Posit8E2::.ctor(Byte,Boolean).0.bits.parameter.In\;
                         \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\ := \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte conditional58;
+                        -- byte conditional40;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional58 = bits;
+                        -- conditional40 = bits;
                         -- 
-                        \Posit8E2::.ctor(Byte,Boolean).0.conditional58\ := \Posit8E2::.ctor(Byte,Boolean).0.bits\;
+                        \Posit8E2::.ctor(Byte,Boolean).0.conditional40\ := \Posit8E2::.ctor(Byte,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional58);
+                        -- @this.PositBits = (conditional40);
                         -- 
-                        \Posit8E2::.ctor(Byte,Boolean).0.this\.\PositBits\ := (\Posit8E2::.ctor(Byte,Boolean).0.conditional58\);
+                        \Posit8E2::.ctor(Byte,Boolean).0.this\.\PositBits\ := (\Posit8E2::.ctor(Byte,Boolean).0.conditional40\);
                         \Posit8E2::.ctor(Byte,Boolean).0._State\ := \Posit8E2::.ctor(Byte,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -6541,11 +6541,11 @@ begin
         Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State\: \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._States\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_0\;
         Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.left\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.right\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.this_128\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.obj_128\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_128\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_128\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_128\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.this_69\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.obj_69\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_69\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_69\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_69\: signed(7 downto 0) := to_signed(0, 8);
         Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\: boolean := false;
@@ -6556,9 +6556,9 @@ begin
                 \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._Finished\ <= false;
                 \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return\ <= false;
                 \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_0\;
-                \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_128\ := to_signed(0, 32);
-                \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_128\ := to_signed(0, 8);
-                \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_128\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_69\ := to_signed(0, 32);
+                \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_69\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_69\ := to_signed(0, 8);
                 \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := false;
@@ -6589,43 +6589,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit8E2 this_128;
+                        -- Lombiq.Arithmetics.Posit8E2 this_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_128 = left;
+                        -- this_69 = left;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.this_128\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.left\;
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.this_69\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 obj_128;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_128 = right;
-                        -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.obj_128\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_128;
+                        -- Posit8E2 obj_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- sbyte b_128;
+                        -- obj_69 = right;
+                        -- 
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.obj_69\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b_128 = (sbyte)this_128.PositBits;
-                        -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_128\ := signed(\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.this_128\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- sbyte b2_128;
+                        -- sbyte b_69;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b2_128 = (sbyte)obj_128.PositBits;
+                        -- b_69 = (sbyte)this_69.PositBits;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_128\ := signed(\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.obj_128\.\PositBits\);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_69\ := signed(\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.this_69\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_128) < (int)(b2_128)) {
-                        -- 	return_128 = -1;
-                        -- 	goto Exit_128;
+                        -- sbyte b2_69;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- b2_69 = (sbyte)obj_69.PositBits;
+                        -- 
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_69\ := signed(\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.obj_69\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(b_69) < (int)(b2_69)) {
+                        -- 	return_69 = -1;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_128\), 32) < SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_128\), 32);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_69\), 32) < SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_69\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_5\ and ends in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_6\.
@@ -6639,23 +6639,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_3\ => 
-                        -- State for the label Exit_128.
+                        -- State for the label Exit_69.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_128 > 0;
+                        -- return return_69 > 0;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_128\ > to_signed(0, 32);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_69\ > to_signed(0, 32);
                         \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return\ <= \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\;
                         \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.50535
                     when \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_128) > (int)(b2_128)) {
-                        -- 	return_128 = 1;
-                        -- 	goto Exit_128;
+                        -- if ((int)(b_69) > (int)(b2_69)) {
+                        -- 	return_69 = 1;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_128\), 32) > SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_128\), 32);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b_69\), 32) > SmartResize((\Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.b2_69\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_8\ and ends in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_9\.
@@ -6672,16 +6672,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_128 = -1;
-                        -- 	goto Exit_128;
+                        -- 	return_69 = -1;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_128 = -1;
+                        -- return_69 = -1;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_128\ := to_signed(-1, 32);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_69\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_128;
+                        -- goto Exit_69;
                         -- 
                         \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6694,11 +6694,11 @@ begin
                     when \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_128 = 0;
+                        -- return_69 = 0;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_128\ := to_signed(0, 32);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_69\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_128:
+                        -- Exit_69:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_3\;
@@ -6707,16 +6707,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_128 = 1;
-                        -- 	goto Exit_128;
+                        -- 	return_69 = 1;
+                        -- 	goto Exit_69;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_128 = 1;
+                        -- return_69 = 1;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_128\ := to_signed(1, 32);
+                        \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0.return_69\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_128;
+                        -- goto Exit_69;
                         -- 
                         \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThan(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6738,11 +6738,11 @@ begin
         Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State\: \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._States\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_0\;
         Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.left\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.right\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.this_129\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.obj_129\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_129\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_129\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_129\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.this_70\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.obj_70\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_70\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_70\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_70\: signed(7 downto 0) := to_signed(0, 8);
         Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\: boolean := false;
@@ -6753,9 +6753,9 @@ begin
                 \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._Finished\ <= false;
                 \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return\ <= false;
                 \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_0\;
-                \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_129\ := to_signed(0, 32);
-                \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_129\ := to_signed(0, 8);
-                \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_129\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_70\ := to_signed(0, 32);
+                \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_70\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_70\ := to_signed(0, 8);
                 \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := false;
@@ -6786,43 +6786,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit8E2 this_129;
+                        -- Lombiq.Arithmetics.Posit8E2 this_70;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_129 = left;
+                        -- this_70 = left;
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.this_129\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.left\;
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.this_70\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 obj_129;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_129 = right;
-                        -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.obj_129\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_129;
+                        -- Posit8E2 obj_70;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- sbyte b_129;
+                        -- obj_70 = right;
+                        -- 
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.obj_70\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_70;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b_129 = (sbyte)this_129.PositBits;
-                        -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_129\ := signed(\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.this_129\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- sbyte b2_129;
+                        -- sbyte b_70;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b2_129 = (sbyte)obj_129.PositBits;
+                        -- b_70 = (sbyte)this_70.PositBits;
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_129\ := signed(\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.obj_129\.\PositBits\);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_70\ := signed(\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.this_70\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_129) < (int)(b2_129)) {
-                        -- 	return_129 = -1;
-                        -- 	goto Exit_129;
+                        -- sbyte b2_70;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- b2_70 = (sbyte)obj_70.PositBits;
+                        -- 
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_70\ := signed(\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.obj_70\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(b_70) < (int)(b2_70)) {
+                        -- 	return_70 = -1;
+                        -- 	goto Exit_70;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_129\), 32) < SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_129\), 32);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_70\), 32) < SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_70\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_5\ and ends in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_6\.
@@ -6836,23 +6836,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_3\ => 
-                        -- State for the label Exit_129.
+                        -- State for the label Exit_70.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_129 < 0;
+                        -- return return_70 < 0;
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_129\ < to_signed(0, 32);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_70\ < to_signed(0, 32);
                         \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return\ <= \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.2\;
                         \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_129) > (int)(b2_129)) {
-                        -- 	return_129 = 1;
-                        -- 	goto Exit_129;
+                        -- if ((int)(b_70) > (int)(b2_70)) {
+                        -- 	return_70 = 1;
+                        -- 	goto Exit_70;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_129\), 32) > SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_129\), 32);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b_70\), 32) > SmartResize((\Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.b2_70\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_8\ and ends in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_9\.
@@ -6869,16 +6869,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_129 = -1;
-                        -- 	goto Exit_129;
+                        -- 	return_70 = -1;
+                        -- 	goto Exit_70;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_129 = -1;
+                        -- return_70 = -1;
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_129\ := to_signed(-1, 32);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_70\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_129;
+                        -- goto Exit_70;
                         -- 
                         \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -6891,11 +6891,11 @@ begin
                     when \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_129 = 0;
+                        -- return_70 = 0;
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_129\ := to_signed(0, 32);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_70\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_129:
+                        -- Exit_70:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_3\;
@@ -6904,16 +6904,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_129 = 1;
-                        -- 	goto Exit_129;
+                        -- 	return_70 = 1;
+                        -- 	goto Exit_70;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_129 = 1;
+                        -- return_70 = 1;
                         -- 
-                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_129\ := to_signed(1, 32);
+                        \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0.return_70\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_129;
+                        -- goto Exit_70;
                         -- 
                         \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThan(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -7000,11 +7000,11 @@ begin
         Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State\: \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._States\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_0\;
         Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.left\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.right\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.this_130\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.obj_130\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_130\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_130\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_130\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.this_71\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.obj_71\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_71\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_71\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_71\: signed(7 downto 0) := to_signed(0, 8);
         Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\: boolean := false;
@@ -7015,9 +7015,9 @@ begin
                 \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._Finished\ <= false;
                 \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return\ <= false;
                 \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_0\;
-                \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_130\ := to_signed(0, 32);
-                \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_130\ := to_signed(0, 8);
-                \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_130\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_71\ := to_signed(0, 32);
+                \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_71\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_71\ := to_signed(0, 8);
                 \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := false;
@@ -7048,43 +7048,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit8E2 this_130;
+                        -- Lombiq.Arithmetics.Posit8E2 this_71;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_130 = left;
+                        -- this_71 = left;
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.this_130\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.left\;
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.this_71\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 obj_130;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_130 = right;
-                        -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.obj_130\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_130;
+                        -- Posit8E2 obj_71;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- sbyte b_130;
+                        -- obj_71 = right;
+                        -- 
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.obj_71\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_71;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b_130 = (sbyte)this_130.PositBits;
-                        -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_130\ := signed(\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.this_130\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- sbyte b2_130;
+                        -- sbyte b_71;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b2_130 = (sbyte)obj_130.PositBits;
+                        -- b_71 = (sbyte)this_71.PositBits;
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_130\ := signed(\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.obj_130\.\PositBits\);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_71\ := signed(\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.this_71\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_130) < (int)(b2_130)) {
-                        -- 	return_130 = -1;
-                        -- 	goto Exit_130;
+                        -- sbyte b2_71;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- b2_71 = (sbyte)obj_71.PositBits;
+                        -- 
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_71\ := signed(\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.obj_71\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(b_71) < (int)(b2_71)) {
+                        -- 	return_71 = -1;
+                        -- 	goto Exit_71;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_130\), 32) < SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_130\), 32);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_71\), 32) < SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_71\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_5\ and ends in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_6\.
@@ -7098,23 +7098,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_3\ => 
-                        -- State for the label Exit_130.
+                        -- State for the label Exit_71.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_130 <= 0;
+                        -- return return_71 <= 0;
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_130\ <= to_signed(0, 32);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_71\ <= to_signed(0, 32);
                         \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return\ <= \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\;
                         \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.53625
                     when \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_130) > (int)(b2_130)) {
-                        -- 	return_130 = 1;
-                        -- 	goto Exit_130;
+                        -- if ((int)(b_71) > (int)(b2_71)) {
+                        -- 	return_71 = 1;
+                        -- 	goto Exit_71;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_130\), 32) > SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_130\), 32);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b_71\), 32) > SmartResize((\Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.b2_71\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_8\ and ends in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_9\.
@@ -7131,16 +7131,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_130 = -1;
-                        -- 	goto Exit_130;
+                        -- 	return_71 = -1;
+                        -- 	goto Exit_71;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_130 = -1;
+                        -- return_71 = -1;
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_130\ := to_signed(-1, 32);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_71\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_130;
+                        -- goto Exit_71;
                         -- 
                         \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -7153,11 +7153,11 @@ begin
                     when \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_130 = 0;
+                        -- return_71 = 0;
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_130\ := to_signed(0, 32);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_71\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_130:
+                        -- Exit_71:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_3\;
@@ -7166,16 +7166,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_130 = 1;
-                        -- 	goto Exit_130;
+                        -- 	return_71 = 1;
+                        -- 	goto Exit_71;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_130 = 1;
+                        -- return_71 = 1;
                         -- 
-                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_130\ := to_signed(1, 32);
+                        \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0.return_71\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_130;
+                        -- goto Exit_71;
                         -- 
                         \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_LessThanOrEqual(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -7197,11 +7197,11 @@ begin
         Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State\: \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._States\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_0\;
         Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.left\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.right\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.this_131\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.obj_131\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_131\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_131\: signed(7 downto 0) := to_signed(0, 8);
-        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_131\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.this_72\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.obj_72\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_72\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_72\: signed(7 downto 0) := to_signed(0, 8);
+        Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_72\: signed(7 downto 0) := to_signed(0, 8);
         Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\: boolean := false;
         Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\: boolean := false;
         Variable \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\: boolean := false;
@@ -7212,9 +7212,9 @@ begin
                 \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._Finished\ <= false;
                 \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return\ <= false;
                 \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_0\;
-                \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_131\ := to_signed(0, 32);
-                \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_131\ := to_signed(0, 8);
-                \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_131\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_72\ := to_signed(0, 32);
+                \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_72\ := to_signed(0, 8);
+                \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_72\ := to_signed(0, 8);
                 \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := false;
                 \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := false;
                 \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := false;
@@ -7245,43 +7245,43 @@ begin
                         -- // Starting inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Lombiq.Arithmetics.Posit8E2 this_131;
+                        -- Lombiq.Arithmetics.Posit8E2 this_72;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- this_131 = left;
+                        -- this_72 = left;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.this_131\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.left\;
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.this_72\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.left\;
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 obj_131;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- obj_131 = right;
-                        -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.obj_131\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.right\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- int return_131;
+                        -- Posit8E2 obj_72;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- sbyte b_131;
+                        -- obj_72 = right;
+                        -- 
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.obj_72\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.right\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- int return_72;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b_131 = (sbyte)this_131.PositBits;
-                        -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_131\ := signed(\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.this_131\.\PositBits\);
-                        -- The following section was transformed from the .NET statement below:
-                        -- sbyte b2_131;
+                        -- sbyte b_72;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- b2_131 = (sbyte)obj_131.PositBits;
+                        -- b_72 = (sbyte)this_72.PositBits;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_131\ := signed(\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.obj_131\.\PositBits\);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_72\ := signed(\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.this_72\.\PositBits\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_131) < (int)(b2_131)) {
-                        -- 	return_131 = -1;
-                        -- 	goto Exit_131;
+                        -- sbyte b2_72;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- b2_72 = (sbyte)obj_72.PositBits;
+                        -- 
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_72\ := signed(\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.obj_72\.\PositBits\);
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((int)(b_72) < (int)(b2_72)) {
+                        -- 	return_72 = -1;
+                        -- 	goto Exit_72;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_131\), 32) < SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_131\), 32);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.0\ := SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_72\), 32) < SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_72\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_5\ and ends in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_6\.
@@ -7295,23 +7295,23 @@ begin
                         end if;
                         -- Clock cycles needed to complete this state (approximation): 0.46515
                     when \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_3\ => 
-                        -- State for the label Exit_131.
+                        -- State for the label Exit_72.
                         -- The following section was transformed from the .NET statement below:
-                        -- return return_131 >= 0;
+                        -- return return_72 >= 0;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_131\ >= to_signed(0, 32);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_72\ >= to_signed(0, 32);
                         \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return\ <= \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.2\;
                         \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_4\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(b_131) > (int)(b2_131)) {
-                        -- 	return_131 = 1;
-                        -- 	goto Exit_131;
+                        -- if ((int)(b_72) > (int)(b2_72)) {
+                        -- 	return_72 = 1;
+                        -- 	goto Exit_72;
                         -- }
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_131\), 32) > SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_131\), 32);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.binaryOperationResult.1\ := SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b_72\), 32) > SmartResize((\Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.b2_72\), 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_8\ and ends in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_9\.
@@ -7328,16 +7328,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_2\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_131 = -1;
-                        -- 	goto Exit_131;
+                        -- 	return_72 = -1;
+                        -- 	goto Exit_72;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_131 = -1;
+                        -- return_72 = -1;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_131\ := to_signed(-1, 32);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_72\ := to_signed(-1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_131;
+                        -- goto Exit_72;
                         -- 
                         \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -7350,11 +7350,11 @@ begin
                     when \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_7\ => 
                         -- State after the if-else which was started in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
-                        -- return_131 = 0;
+                        -- return_72 = 0;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_131\ := to_signed(0, 32);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_72\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- Exit_131:
+                        -- Exit_72:
                         -- // Ending inlined block of the method System.Int32 Lombiq.Arithmetics.Posit8E2::CompareTo(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_3\;
@@ -7363,16 +7363,16 @@ begin
                         -- True branch of the if-else started in state \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_4\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_131 = 1;
-                        -- 	goto Exit_131;
+                        -- 	return_72 = 1;
+                        -- 	goto Exit_72;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_131 = 1;
+                        -- return_72 = 1;
                         -- 
-                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_131\ := to_signed(1, 32);
+                        \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0.return_72\ := to_signed(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_131;
+                        -- goto Exit_72;
                         -- 
                         \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State\ := \Boolean Posit8E2::op_GreaterThanOrEqual(Posit8E2,Posit8E2).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0

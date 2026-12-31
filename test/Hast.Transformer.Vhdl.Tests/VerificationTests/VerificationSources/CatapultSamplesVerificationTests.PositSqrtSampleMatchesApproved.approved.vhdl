@@ -590,91 +590,91 @@ begin
     -- System.Void Hast.Samples.SampleAssembly.PositSqrtCalculator::SqrtPosit8(Hast.Transformer.SimpleMemory.SimpleMemory).0 state machine start
     \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._StateMachine\: process (\Clock\) 
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\: \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._States\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_0\;
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object64\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object39\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_84\: \Lombiq.Arithmetics.Posit8E2\;
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_84\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_55\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_55\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.1\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object82_84\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object53_55\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.2\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_84\: boolean := false;
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_55\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.4\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional59_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional34_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.5\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.9\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_84\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional60_84\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_55\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional35_55\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.12\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.14\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.15\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.16\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_84\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_55\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.20\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_84\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_55\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.21\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.22\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.23\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.24\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.25\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.26\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.27\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.28\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.29\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.30\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.31\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.33\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional61_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional36_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.35\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.37\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.38\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_84\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional62_84\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_55\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional37_55\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.39\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.40\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.42\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.43\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.44\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.45\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.46\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.47\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.48\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.49\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.50\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional63_84\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional38_55\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.51\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.52\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.53\: boolean := false;
@@ -686,7 +686,7 @@ begin
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.59\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.60\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.61\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object83_84\: \Lombiq.Arithmetics.Posit8E2\;
+        Variable \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object54_55\: \Lombiq.Arithmetics.Posit8E2\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -704,83 +704,83 @@ begin
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.0\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.1\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.2\ := false;
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_84\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_55\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_84\ := false;
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_55\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.4\ := false;
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_84\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional59_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_55\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional34_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.0\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.5\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.6\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.7\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.9\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_84\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional60_84\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_55\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional35_55\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.10\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.11\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.12\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.13\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.14\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.15\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_84\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_55\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.17\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.18\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.20\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_84\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_55\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.21\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.22\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.23\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.24\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.25\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.26\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.27\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.28\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.29\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.30\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.31\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.32\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.33\ := false;
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.34\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_84\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional61_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_55\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional36_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.35\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.36\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.37\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.2\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.38\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_84\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional62_84\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_55\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional37_55\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.39\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.40\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.42\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.43\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.44\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.45\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.46\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.47\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.48\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.49\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.50\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional63_84\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional38_55\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.51\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.52\ := false;
                 \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.53\ := false;
@@ -813,15 +813,15 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_2\ => 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 object64;
+                        -- Posit8E2 object39;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object64 = new Posit8E2 ((byte)memory.ReadUInt32 (0), true);
+                        -- object39 = new Posit8E2 ((byte)memory.ReadUInt32 (0), true);
                         -- // Starting inlined block of the method Lombiq.Arithmetics.Posit8E2 Lombiq.Arithmetics.Posit8E2::Sqrt(Lombiq.Arithmetics.Posit8E2).
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object64\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object64\.\PositBits\ := to_unsigned(0, 8);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object39\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object39\.\PositBits\ := to_unsigned(0, 8);
                         -- Invoking the target's constructor.
                         -- Begin SimpleMemory read.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(0, 32);
@@ -829,14 +829,14 @@ begin
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_4\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_3\ => 
-                        -- State for the label Exit_84.
+                        -- State for the label Exit_55.
                         -- The following section was transformed from the .NET statement below:
-                        -- memory.WriteUInt32 (1, return_84.PositBits);
+                        -- memory.WriteUInt32 (1, return_55.PositBits);
                         -- 
                         -- Begin SimpleMemory write.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_84\.\PositBits\, 32));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_55\.\PositBits\, 32));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_48\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_4\ => 
@@ -846,7 +846,7 @@ begin
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.SimpleMemory.ReadEnable\ <= false;
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.dataIn.0\ := \DataIn\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object64\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object39\;
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= SmartResize(ConvertStdLogicVectorToUInt32(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.dataIn.0\), 8);
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= true;
@@ -857,26 +857,26 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object64\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object39\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit8E2 number_84;
+                            -- Posit8E2 number_55;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- number_84 = object64;
+                            -- number_55 = object39;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object64\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object39\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit8E2 return_84;
+                            -- Posit8E2 return_55;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if ((long)(((uint)(number_84.PositBits) & 0x80u)) != 0L) {
-                            -- 	Posit8E2 object82_84;
-                            -- 	object82_84 = new Posit8E2 (128, true);
-                            -- 	return_84 = object82_84;
-                            -- 	goto Exit_84;
+                            -- if ((long)(((uint)(number_55.PositBits) & 0x80u)) != 0L) {
+                            -- 	Posit8E2 object53_55;
+                            -- 	object53_55 = new Posit8E2 (128, true);
+                            -- 	return_55 = object53_55;
+                            -- 	goto Exit_55;
                             -- }
                             -- 
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_84\.\PositBits\), 32) and to_unsigned(128, 32), 64));
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_55\.\PositBits\), 32) and to_unsigned(128, 32), 64));
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.1\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.0\)), 64)) /= to_signed(0, 64);
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -894,12 +894,12 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_6\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(number_84.PositBits) == 0) {
-                        -- 	return_84 = number_84;
-                        -- 	goto Exit_84;
+                        -- if ((int)(number_55.PositBits) == 0) {
+                        -- 	return_55 = number_55;
+                        -- 	goto Exit_55;
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_84\.\PositBits\), 32)) = to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_55\.\PositBits\), 32)) = to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_11\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_12\.
@@ -916,24 +916,24 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	Posit8E2 object82_84;
-                        -- 	object82_84 = new Posit8E2 (128, true);
-                        -- 	return_84 = object82_84;
-                        -- 	goto Exit_84;
+                        -- 	Posit8E2 object53_55;
+                        -- 	object53_55 = new Posit8E2 (128, true);
+                        -- 	return_55 = object53_55;
+                        -- 	goto Exit_55;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 object82_84;
+                        -- Posit8E2 object53_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object82_84 = new Posit8E2 (128, true);
+                        -- object53_55 = new Posit8E2 (128, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object82_84\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object82_84\.\PositBits\ := to_unsigned(0, 8);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object53_55\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object53_55\.\PositBits\ := to_unsigned(0, 8);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object82_84\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object53_55\;
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= SmartResize(unsigned(to_signed(128, 32)), 8);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= true;
@@ -943,13 +943,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object82_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object53_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_84 = object82_84;
+                            -- return_55 = object53_55;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object82_84\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object53_55\;
                             -- The following section was transformed from the .NET statement below:
-                            -- goto Exit_84;
+                            -- goto Exit_55;
                             -- 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_3\;
                         end if;
@@ -963,40 +963,40 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_10\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint positBits_84;
+                        -- uint positBits_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_84 = number_84.PositBits;
+                        -- positBits_55 = number_55.PositBits;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_84\ := SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_84\.\PositBits\, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_55\ := SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_55\.\PositBits\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num_84;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num_84 = positBits_84 << 25;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.3\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_84\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag_84;
+                        -- uint num_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_84 = num_84 >= 2147483648u;
+                        -- num_55 = positBits_55 << 25;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.3\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.positBits_55\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.3\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag_55;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag_55 = num_55 >= 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\ >= "10000000000000000000000000000000";
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.4\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\ >= "10000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.4\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num2_84;
+                        -- uint num2_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional59_84;
+                        -- uint conditional34_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_84) {
-                        -- 	conditional59_84 = (~num_84);
+                        -- if (flag_55) {
+                        -- 	conditional34_55 = (~num_55);
                         -- } else {
-                        -- 	conditional59_84 = num_84;
+                        -- 	conditional34_55 = num_55;
                         -- }
                         -- 
 
@@ -1005,7 +1005,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_15\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_15\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\.
 
-                        if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_84\) then 
+                        if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_55\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_14\;
                         else 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_15\;
@@ -1015,16 +1015,16 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_84 = number_84;
-                        -- 	goto Exit_84;
+                        -- 	return_55 = number_55;
+                        -- 	goto Exit_55;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_84 = number_84;
+                        -- return_55 = number_55;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_84\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.number_55\;
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_84;
+                        -- goto Exit_55;
                         -- 
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -1037,20 +1037,20 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_84 = (conditional59_84);
+                        -- num2_55 = (conditional34_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional59_84\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional34_55\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num3_84;
+                        -- int num3_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_84 = 0;
+                        -- num3_55 = 0;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num2_84 < 2147483648u) {
-                        -- 	num2_84 = num2_84 << 1;
-                        -- 	num3_84 = num3_84 + 1;
+                        -- while (num2_55 < 2147483648u) {
+                        -- 	num2_55 = num2_55 << 1;
+                        -- 	num3_55 = num3_55 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -1060,14 +1060,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional59_84 = (~num_84);
+                        -- 	conditional34_55 = (~num_55);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional59_84 = (~num_84);
+                        -- conditional34_55 = (~num_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional59_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.0\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional34_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_14\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\;
@@ -1077,13 +1077,13 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional59_84 = num_84;
+                        -- 	conditional34_55 = num_55;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional59_84 = num_84;
+                        -- conditional34_55 = num_55;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional59_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional34_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\;
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_15\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\;
@@ -1093,21 +1093,21 @@ begin
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\.
                         -- The while loop's condition:
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_84\ < "10000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_55\ < "10000000000000000000000000000000";
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.5\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num2_84 = num2_84 << 1;
-                            -- 	num3_84 = num3_84 + 1;
+                            -- 	num2_55 = num2_55 << 1;
+                            -- 	num3_55 = num3_55 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num2_84 = num2_84 << 1;
+                            -- num2_55 = num2_55 << 1;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.6\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_84\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.6\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.6\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_55\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num2_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.6\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num3_84 = num3_84 + 1;
+                            -- num3_55 = num3_55 + 1;
                             -- 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_18\;
                         else 
@@ -1117,25 +1117,25 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_17\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num4_84;
+                        -- uint num4_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_84 = num_84 << num3_84 + 1;
+                        -- num4_55 = num_55 << num3_55 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.9\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_84\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.8\, 5))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.9\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.9\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num_55\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.8\, 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num5_84;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional60_84;
+                        -- int num5_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_84) {
-                        -- 	conditional60_84 = (num3_84 - 1);
+                        -- int conditional35_55;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag_55) {
+                        -- 	conditional35_55 = (num3_55 - 1);
                         -- } else {
-                        -- 	conditional60_84 = (-num3_84);
+                        -- 	conditional35_55 = (-num3_55);
                         -- }
                         -- 
 
@@ -1144,7 +1144,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_21\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_21\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_19\.
 
-                        if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_84\) then 
+                        if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.flag_55\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_20\;
                         else 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_21\;
@@ -1152,8 +1152,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.837
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_18\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.7\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.7\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_13\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_18\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_16\;
@@ -1162,17 +1162,17 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_19\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_84 = ((conditional60_84) << 2) + (int)(num4_84 >> 30);
+                        -- num5_55 = ((conditional35_55) << 2) + (int)(num4_55 >> 30);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional60_84\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.12\ := signed(shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_84\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional35_55\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.12\ := signed(shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_55\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.13\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.11\) + (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.12\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.13\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num6_84;
+                        -- uint num6_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_84 = 0x40u | (num4_84 << 2 >> 26);
+                        -- num6_55 = 0x40u | (num4_55 << 2 >> 26);
                         -- 
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_22\;
                         -- Clock cycles needed to complete this state (approximation): 0.8601
@@ -1180,14 +1180,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional60_84 = (num3_84 - 1);
+                        -- 	conditional35_55 = (num3_55 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional60_84 = (num3_84 - 1);
+                        -- conditional35_55 = (num3_55 - 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\ - to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional60_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.10\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\ - to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional35_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.10\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_17\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_20\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_19\;
@@ -1197,14 +1197,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional60_84 = (-num3_84);
+                        -- 	conditional35_55 = (-num3_55);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional60_84 = (-num3_84);
+                        -- conditional35_55 = (-num3_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_84\;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional60_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.1\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num3_55\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional35_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_17\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_21\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_19\;
@@ -1212,65 +1212,65 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_22\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.14\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_84\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.14\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num4_55\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.15\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.14\, to_integer(unsigned(SmartResize(to_signed(26, 32), 5) and "11111")));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(64, 32) or (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.15\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.16\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.16\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7_84;
+                        -- int num7_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_84 = num5_84 >> 1;
+                        -- num7_55 = num5_55 >> 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_84\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.17\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_55\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.17\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num8_84;
+                        -- uint num8_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_84 = num6_84 << 24 + (num5_84 & 1);
+                        -- num8_55 = num6_55 << 24 + (num5_55 & 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_84\ and to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num5_55\ and to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.98475
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.19\ := to_signed(24, 32) + (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.18\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.20\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_84\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.19\, 5))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.20\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.20\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num6_55\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.19\, 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.20\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num9_84;
+                        -- uint num9_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_84 = 0u;
+                        -- num9_55 = 0u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num10_84;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num10_84 = 0u;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\ := to_unsigned(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num11_84;
+                        -- uint num10_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_84 = 0;
+                        -- num10_55 = 0u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_84\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num11_84 < 5) {
-                        -- 	num10_84 = (num10_84 << 2) | (num8_84 >> 30);
-                        -- 	num8_84 = num8_84 << 2;
-                        -- 	num9_84 = num9_84 << 1;
-                        -- 	uint num12_84;
-                        -- 	num12_84 = (uint)((long)((num9_84 << 1)) + 1L);
-                        -- 	if (num10_84 >= num12_84) {
-                        -- 		num10_84 = num10_84 - num12_84;
-                        -- 		num9_84 = (uint)((long)(num9_84) + 1L);
+                        -- int num11_55;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num11_55 = 0;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_55\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num11_55 < 5) {
+                        -- 	num10_55 = (num10_55 << 2) | (num8_55 >> 30);
+                        -- 	num8_55 = num8_55 << 2;
+                        -- 	num9_55 = num9_55 << 1;
+                        -- 	uint num12_55;
+                        -- 	num12_55 = (uint)((long)((num9_55 << 1)) + 1L);
+                        -- 	if (num10_55 >= num12_55) {
+                        -- 		num10_55 = num10_55 - num12_55;
+                        -- 		num9_55 = (uint)((long)(num9_55) + 1L);
                         -- 	}
-                        -- 	num11_84 = num11_84 + 1;
+                        -- 	num11_55 = num11_55 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -1279,27 +1279,27 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_24\ => 
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_23\.
                         -- The while loop's condition:
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_84\ < to_signed(5, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_55\ < to_signed(5, 32);
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.21\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num10_84 = (num10_84 << 2) | (num8_84 >> 30);
-                            -- 	num8_84 = num8_84 << 2;
-                            -- 	num9_84 = num9_84 << 1;
-                            -- 	uint num12_84;
-                            -- 	num12_84 = (uint)((long)((num9_84 << 1)) + 1L);
-                            -- 	if (num10_84 >= num12_84) {
-                            -- 		num10_84 = num10_84 - num12_84;
-                            -- 		num9_84 = (uint)((long)(num9_84) + 1L);
+                            -- 	num10_55 = (num10_55 << 2) | (num8_55 >> 30);
+                            -- 	num8_55 = num8_55 << 2;
+                            -- 	num9_55 = num9_55 << 1;
+                            -- 	uint num12_55;
+                            -- 	num12_55 = (uint)((long)((num9_55 << 1)) + 1L);
+                            -- 	if (num10_55 >= num12_55) {
+                            -- 		num10_55 = num10_55 - num12_55;
+                            -- 		num9_55 = (uint)((long)(num9_55) + 1L);
                             -- 	}
-                            -- 	num11_84 = num11_84 + 1;
+                            -- 	num11_55 = num11_55 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num10_84 = (num10_84 << 2) | (num8_84 >> 30);
+                            -- num10_55 = (num10_55 << 2) | (num8_55 >> 30);
                             -- 
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.22\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.23\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_84\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111")));
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.22\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.23\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_55\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111")));
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_26\;
                         else 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_25\;
@@ -1308,43 +1308,43 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_25\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num13_84;
+                        -- uint num13_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num7_84 >= 24) {
-                        -- 	num13_84 = 127u;
+                        -- if (num7_55 >= 24) {
+                        -- 	num13_55 = 127u;
                         -- } else {
-                        -- 	int num14_84;
-                        -- 	num14_84 = num7_84 >> 2;
-                        -- 	uint num15_84;
-                        -- 	uint conditional61_84;
-                        -- 	if ((num14_84 >= 0)) {
-                        -- 		conditional61_84 = (~(4294967295u >> num14_84 + 1));
+                        -- 	int num14_55;
+                        -- 	num14_55 = num7_55 >> 2;
+                        -- 	uint num15_55;
+                        -- 	uint conditional36_55;
+                        -- 	if ((num14_55 >= 0)) {
+                        -- 		conditional36_55 = (~(4294967295u >> num14_55 + 1));
                         -- 	} else {
-                        -- 		conditional61_84 = (2147483648u >> -num14_84);
+                        -- 		conditional36_55 = (2147483648u >> -num14_55);
                         -- 	}
-                        -- 	num15_84 = (conditional61_84);
-                        -- 	int num16_84;
-                        -- 	int conditional62_84;
-                        -- 	if ((num14_84 >= 0)) {
-                        -- 		conditional62_84 = (num14_84 + 2);
+                        -- 	num15_55 = (conditional36_55);
+                        -- 	int num16_55;
+                        -- 	int conditional37_55;
+                        -- 	if ((num14_55 >= 0)) {
+                        -- 		conditional37_55 = (num14_55 + 2);
                         -- 	} else {
-                        -- 		conditional62_84 = (1 - num14_84);
+                        -- 		conditional37_55 = (1 - num14_55);
                         -- 	}
-                        -- 	num16_84 = (conditional62_84);
-                        -- 	uint num17_84;
-                        -- 	num17_84 = (uint)((num7_84 & 3) << 30) | (((long)((num9_84 << 27)) & 2147483647L) >> 1);
-                        -- 	uint num18_84;
-                        -- 	num18_84 = num15_84 | (num17_84 >> num16_84);
-                        -- 	num13_84 = num18_84 >> 25;
-                        -- 	uint conditional63_84;
-                        -- 	conditional63_84 = 1u;
-                        -- 	if ((long)((num18_84 & 0x1000000u)) != 0L && ((long)(num10_84) != 0L || (long)((num18_84 & 0xFFFFFFu)) != 0L || (long)((num13_84 & (conditional63_84))) != 0L)) {
-                        -- 		num13_84 = (uint)((long)(num13_84) + 1L);
+                        -- 	num16_55 = (conditional37_55);
+                        -- 	uint num17_55;
+                        -- 	num17_55 = (uint)((num7_55 & 3) << 30) | (((long)((num9_55 << 27)) & 2147483647L) >> 1);
+                        -- 	uint num18_55;
+                        -- 	num18_55 = num15_55 | (num17_55 >> num16_55);
+                        -- 	num13_55 = num18_55 >> 25;
+                        -- 	uint conditional38_55;
+                        -- 	conditional38_55 = 1u;
+                        -- 	if ((long)((num18_55 & 0x1000000u)) != 0L && ((long)(num10_55) != 0L || (long)((num18_55 & 0xFFFFFFu)) != 0L || (long)((num13_55 & (conditional38_55))) != 0L)) {
+                        -- 		num13_55 = (uint)((long)(num13_55) + 1L);
                         -- 	}
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_84\ >= to_signed(24, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_55\ >= to_signed(24, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_31\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_31\.
@@ -1360,37 +1360,37 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.24\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.22\) or (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.23\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.24\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_84 = num8_84 << 2;
+                        -- num8_55 = num8_55 << 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.25\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_84\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.25\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.25\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_55\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num8_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_84 = num9_84 << 1;
+                        -- num9_55 = num9_55 << 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.26\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.26\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.26\ := shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num12_84;
+                        -- uint num12_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_84 = (uint)((long)((num9_84 << 1)) + 1L);
+                        -- num12_55 = (uint)((long)((num9_55 << 1)) + 1L);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.27\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5)))), 64));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.27\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5)))), 64));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.57915
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_27\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.28\ := SmartResize(unsigned(signed(SmartResize(((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.27\)), 64)) + to_signed(1, 64)), 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.28\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.28\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num10_84 >= num12_84) {
-                        -- 	num10_84 = num10_84 - num12_84;
-                        -- 	num9_84 = (uint)((long)(num9_84) + 1L);
+                        -- if (num10_55 >= num12_55) {
+                        -- 	num10_55 = num10_55 - num12_55;
+                        -- 	num9_55 = (uint)((long)(num9_55) + 1L);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\ >= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_84\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\ >= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_55\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_29\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_29\.
@@ -1406,10 +1406,10 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_28\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_84 = num11_84 + 1;
+                        -- num11_55 = num11_55 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_84\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.32\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_55\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num11_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.32\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_23\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_28\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_24\;
@@ -1419,20 +1419,20 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num10_84 = num10_84 - num12_84;
-                        -- 	num9_84 = (uint)((long)(num9_84) + 1L);
+                        -- 	num10_55 = num10_55 - num12_55;
+                        -- 	num9_55 = (uint)((long)(num9_55) + 1L);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_84 = num10_84 - num12_84;
+                        -- num10_55 = num10_55 - num12_55;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\ - \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_84\;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.30\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\ - \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num12_55\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_84 = (uint)((long)(num9_84) + 1L);
+                        -- num9_55 = (uint)((long)(num9_55) + 1L);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.31\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\), 64)) + to_signed(1, 64)), 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.31\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.31\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\), 64)) + to_signed(1, 64)), 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.31\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_27\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_29\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_28\;
@@ -1441,18 +1441,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_30\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit8E2 object83_84;
+                        -- Posit8E2 object54_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object83_84 = new Posit8E2 ((byte)num13_84, true);
+                        -- object54_55 = new Posit8E2 ((byte)num13_55, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object83_84\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object83_84\.\PositBits\ := to_unsigned(0, 8);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object54_55\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object54_55\.\PositBits\ := to_unsigned(0, 8);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object83_84\;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\, 8);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object54_55\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\, 8);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_47\;
@@ -1461,13 +1461,13 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num13_84 = 127u;
+                        -- 	num13_55 = 127u;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_84 = 127u;
+                        -- num13_55 = 127u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\ := to_unsigned(127, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\ := to_unsigned(127, 32);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_25\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_31\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_30\;
@@ -1477,58 +1477,58 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num14_84;
-                        -- 	num14_84 = num7_84 >> 2;
-                        -- 	uint num15_84;
-                        -- 	uint conditional61_84;
-                        -- 	if ((num14_84 >= 0)) {
-                        -- 		conditional61_84 = (~(4294967295u >> num14_84 + 1));
+                        -- 	int num14_55;
+                        -- 	num14_55 = num7_55 >> 2;
+                        -- 	uint num15_55;
+                        -- 	uint conditional36_55;
+                        -- 	if ((num14_55 >= 0)) {
+                        -- 		conditional36_55 = (~(4294967295u >> num14_55 + 1));
                         -- 	} else {
-                        -- 		conditional61_84 = (2147483648u >> -num14_84);
+                        -- 		conditional36_55 = (2147483648u >> -num14_55);
                         -- 	}
-                        -- 	num15_84 = (conditional61_84);
-                        -- 	int num16_84;
-                        -- 	int conditional62_84;
-                        -- 	if ((num14_84 >= 0)) {
-                        -- 		conditional62_84 = (num14_84 + 2);
+                        -- 	num15_55 = (conditional36_55);
+                        -- 	int num16_55;
+                        -- 	int conditional37_55;
+                        -- 	if ((num14_55 >= 0)) {
+                        -- 		conditional37_55 = (num14_55 + 2);
                         -- 	} else {
-                        -- 		conditional62_84 = (1 - num14_84);
+                        -- 		conditional37_55 = (1 - num14_55);
                         -- 	}
-                        -- 	num16_84 = (conditional62_84);
-                        -- 	uint num17_84;
-                        -- 	num17_84 = (uint)((num7_84 & 3) << 30) | (((long)((num9_84 << 27)) & 2147483647L) >> 1);
-                        -- 	uint num18_84;
-                        -- 	num18_84 = num15_84 | (num17_84 >> num16_84);
-                        -- 	num13_84 = num18_84 >> 25;
-                        -- 	uint conditional63_84;
-                        -- 	conditional63_84 = 1u;
-                        -- 	if ((long)((num18_84 & 0x1000000u)) != 0L && ((long)(num10_84) != 0L || (long)((num18_84 & 0xFFFFFFu)) != 0L || (long)((num13_84 & (conditional63_84))) != 0L)) {
-                        -- 		num13_84 = (uint)((long)(num13_84) + 1L);
+                        -- 	num16_55 = (conditional37_55);
+                        -- 	uint num17_55;
+                        -- 	num17_55 = (uint)((num7_55 & 3) << 30) | (((long)((num9_55 << 27)) & 2147483647L) >> 1);
+                        -- 	uint num18_55;
+                        -- 	num18_55 = num15_55 | (num17_55 >> num16_55);
+                        -- 	num13_55 = num18_55 >> 25;
+                        -- 	uint conditional38_55;
+                        -- 	conditional38_55 = 1u;
+                        -- 	if ((long)((num18_55 & 0x1000000u)) != 0L && ((long)(num10_55) != 0L || (long)((num18_55 & 0xFFFFFFu)) != 0L || (long)((num13_55 & (conditional38_55))) != 0L)) {
+                        -- 		num13_55 = (uint)((long)(num13_55) + 1L);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num14_84;
+                        -- int num14_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_84 = num7_84 >> 2;
+                        -- num14_55 = num7_55 >> 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_84\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.34\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_55\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.34\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num15_84;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional61_84;
+                        -- uint num15_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num14_84 >= 0)) {
-                        -- 	conditional61_84 = (~(4294967295u >> num14_84 + 1));
+                        -- uint conditional36_55;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num14_55 >= 0)) {
+                        -- 	conditional36_55 = (~(4294967295u >> num14_55 + 1));
                         -- } else {
-                        -- 	conditional61_84 = (2147483648u >> -num14_84);
+                        -- 	conditional36_55 = (2147483648u >> -num14_55);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_34\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_35\.
@@ -1544,23 +1544,23 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_84 = (conditional61_84);
+                        -- num15_55 = (conditional36_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional61_84\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional36_55\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num16_84;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional62_84;
+                        -- int num16_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num14_84 >= 0)) {
-                        -- 	conditional62_84 = (num14_84 + 2);
+                        -- int conditional37_55;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num14_55 >= 0)) {
+                        -- 	conditional37_55 = (num14_55 + 2);
                         -- } else {
-                        -- 	conditional62_84 = (1 - num14_84);
+                        -- 	conditional37_55 = (1 - num14_55);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_38\ and ends in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_38\.
@@ -1577,21 +1577,21 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional61_84 = (~(4294967295u >> num14_84 + 1));
+                        -- 	conditional36_55 = (~(4294967295u >> num14_55 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional61_84 = (~(4294967295u >> num14_84 + 1));
+                        -- conditional36_55 = (~(4294967295u >> num14_55 + 1));
                         -- 
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\ + to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_35\;
                         -- Clock cycles needed to complete this state (approximation): 0.51825
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_35\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.37\ := shift_right("11111111111111111111111111111111", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.36\, 5) and "11111")));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.2\ := not((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.37\));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional61_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.2\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional36_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_32\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_35\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\;
@@ -1601,16 +1601,16 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional61_84 = (2147483648u >> -num14_84);
+                        -- 	conditional36_55 = (2147483648u >> -num14_55);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional61_84 = (2147483648u >> -num14_84);
+                        -- conditional36_55 = (2147483648u >> -num14_55);
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\;
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.38\ := shift_right("10000000000000000000000000000000", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.unaryOperationResult.3\, 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional61_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.38\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional36_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.38\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_32\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_36\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\;
@@ -1619,18 +1619,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_37\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_84 = (conditional62_84);
+                        -- num16_55 = (conditional37_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional62_84\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional37_55\);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num17_84;
+                        -- uint num17_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_84 = (uint)((num7_84 & 3) << 30) | (((long)((num9_84 << 27)) & 2147483647L) >> 1);
+                        -- num17_55 = (uint)((num7_55 & 3) << 30) | (((long)((num9_55 << 27)) & 2147483647L) >> 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.42\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_84\ and to_signed(3, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.42\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num7_55\ and to_signed(3, 32);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.43\ := unsigned(shift_left((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.42\), to_integer(unsigned(SmartResize(to_signed(30, 32), 5)))));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.44\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_84\, to_integer(unsigned(SmartResize(to_signed(27, 32), 5)))), 64));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.44\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num9_55\, to_integer(unsigned(SmartResize(to_signed(27, 32), 5)))), 64));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.45\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.44\)), 64)) and to_signed(2147483647, 64);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.46\ := SmartResize(unsigned(shift_right((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.45\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111")))), 32);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_40\;
@@ -1639,14 +1639,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional62_84 = (num14_84 + 2);
+                        -- 	conditional37_55 = (num14_55 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional62_84 = (num14_84 + 2);
+                        -- conditional37_55 = (num14_55 + 2);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\ + to_signed(2, 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional62_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.40\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\ + to_signed(2, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional37_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.40\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_38\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_37\;
@@ -1656,14 +1656,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional62_84 = (1 - num14_84);
+                        -- 	conditional37_55 = (1 - num14_55);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional62_84 = (1 - num14_84);
+                        -- conditional37_55 = (1 - num14_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_84\;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional62_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.41\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num14_55\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional37_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.41\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_33\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_39\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_37\;
@@ -1672,52 +1672,52 @@ begin
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_40\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.47\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.43\) or (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.46\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.47\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.47\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num18_84;
+                        -- uint num18_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_84 = num15_84 | (num17_84 >> num16_84);
+                        -- num18_55 = num15_55 | (num17_55 >> num16_55);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.48\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_84\, to_integer(unsigned(SmartResize(unsigned(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_84\), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_84\ or (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.48\);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.49\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.48\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num17_55\, to_integer(unsigned(SmartResize(unsigned(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num16_55\), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num15_55\ or (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.48\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.49\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_84 = num18_84 >> 25;
+                        -- num13_55 = num18_55 >> 25;
                         -- 
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_41\;
                         -- Clock cycles needed to complete this state (approximation): 0.89445
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_41\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.50\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_84\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.50\;
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.50\ := shift_right(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_55\, to_integer(unsigned(SmartResize(to_signed(25, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.50\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional63_84;
+                        -- uint conditional38_55;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional63_84 = 1u;
+                        -- conditional38_55 = 1u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional63_84\ := to_unsigned(1, 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional38_55\ := to_unsigned(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)((num18_84 & 0x1000000u)) != 0L && ((long)(num10_84) != 0L || (long)((num18_84 & 0xFFFFFFu)) != 0L || (long)((num13_84 & (conditional63_84))) != 0L)) {
-                        -- 	num13_84 = (uint)((long)(num13_84) + 1L);
+                        -- if ((long)((num18_55 & 0x1000000u)) != 0L && ((long)(num10_55) != 0L || (long)((num18_55 & 0xFFFFFFu)) != 0L || (long)((num13_55 & (conditional38_55))) != 0L)) {
+                        -- 	num13_55 = (uint)((long)(num13_55) + 1L);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.51\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_84\ and to_unsigned(16777216, 32), 64));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.51\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_55\ and to_unsigned(16777216, 32), 64));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.52\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.51\)), 64)) /= to_signed(0, 64);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_42\;
                         -- Clock cycles needed to complete this state (approximation): 0.8649
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_42\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.53\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_84\), 64)) /= to_signed(0, 64);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.54\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_84\ and to_unsigned(16777215, 32), 64));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.53\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num10_55\), 64)) /= to_signed(0, 64);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.54\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num18_55\ and to_unsigned(16777215, 32), 64));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_43\;
                         -- Clock cycles needed to complete this state (approximation): 0.5658
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_43\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.55\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.54\)), 64)) /= to_signed(0, 64);
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.56\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.53\ or \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.55\;
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.57\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\ and (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional63_84\), 64));
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.57\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\ and (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.conditional38_55\), 64));
                         \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_44\;
                         -- Clock cycles needed to complete this state (approximation): 0.6852
                     when \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_44\ => 
@@ -1748,14 +1748,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num13_84 = (uint)((long)(num13_84) + 1L);
+                        -- 	num13_55 = (uint)((long)(num13_55) + 1L);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_84 = (uint)((long)(num13_84) + 1L);
+                        -- num13_55 = (uint)((long)(num13_55) + 1L);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.61\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\), 64)) + to_signed(1, 64)), 32);
-                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_84\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.61\);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.61\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\), 64)) + to_signed(1, 64)), 32);
+                        \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.num13_55\ := (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.binaryOperationResult.61\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_44\.
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_46\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_45\;
@@ -1765,13 +1765,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit8E2::.ctor(System.Byte,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object83_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object54_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.Posit8E2::.ctor(Byte,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_84 = object83_84;
+                            -- return_55 = object54_55;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_84\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object83_84\;
+                            \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.return_55\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0.object54_55\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Exit_84:
+                            -- Exit_55:
                             -- // Ending inlined block of the method Lombiq.Arithmetics.Posit8E2 Lombiq.Arithmetics.Posit8E2::Sqrt(Lombiq.Arithmetics.Posit8E2).
                             -- 
                             \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit8(SimpleMemory).0._State_3\;
@@ -1795,91 +1795,91 @@ begin
     -- System.Void Hast.Samples.SampleAssembly.PositSqrtCalculator::SqrtPosit16(Hast.Transformer.SimpleMemory.SimpleMemory).0 state machine start
     \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._StateMachine\: process (\Clock\) 
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\: \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._States\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_0\;
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object65\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object40\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_85\: \Lombiq.Arithmetics.Posit16E2\;
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_85\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_56\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_56\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.1\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object71_85\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object44_56\: \Lombiq.Arithmetics.Posit16E2\;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.2\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.3\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_85\: boolean := false;
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_56\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.4\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional13_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional6_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.0\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.5\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.6\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.9\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_85\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional14_85\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_56\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional7_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.12\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.14\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.15\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.16\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_85\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.20\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_85\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.21\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.22\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.23\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.24\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.25\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.26\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.27\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.28\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.29\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.30\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.31\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.33\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional15_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional8_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.35\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.37\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.2\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.38\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_85\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional16_85\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_56\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional9_56\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.39\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.40\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.42\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.43\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.44\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.45\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.46\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.47\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.48\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.49\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.50\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional17_85\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional10_56\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.51\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.52\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.53\: boolean := false;
@@ -1891,7 +1891,7 @@ begin
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.59\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.60\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.61\: unsigned(31 downto 0) := to_unsigned(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object72_85\: \Lombiq.Arithmetics.Posit16E2\;
+        Variable \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object45_56\: \Lombiq.Arithmetics.Posit16E2\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -1909,83 +1909,83 @@ begin
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.0\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.1\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.2\ := false;
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_85\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_56\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.3\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_85\ := false;
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_56\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.4\ := false;
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_85\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional13_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_56\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional6_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.0\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.5\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.6\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.7\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.9\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_85\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional14_85\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_56\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional7_56\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.10\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.11\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.12\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.13\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.14\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.15\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_85\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_56\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.17\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.18\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.20\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_85\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_56\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.21\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.22\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.23\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.24\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.25\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.26\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.27\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.28\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.29\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.30\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.31\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.32\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.33\ := false;
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.34\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_85\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional15_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_56\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional8_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.35\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.36\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.37\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.2\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.38\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_85\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional16_85\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_56\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional9_56\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.39\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.40\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.42\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.43\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.44\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.45\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.46\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.47\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.48\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.49\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.50\ := to_unsigned(0, 32);
-                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional17_85\ := to_unsigned(0, 32);
+                \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional10_56\ := to_unsigned(0, 32);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.51\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.52\ := false;
                 \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.53\ := false;
@@ -2018,15 +2018,15 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_2\ => 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 object65;
+                        -- Posit16E2 object40;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object65 = new Posit16E2 ((ushort)memory.ReadUInt32 (0), true);
+                        -- object40 = new Posit16E2 ((ushort)memory.ReadUInt32 (0), true);
                         -- // Starting inlined block of the method Lombiq.Arithmetics.Posit16E2 Lombiq.Arithmetics.Posit16E2::Sqrt(Lombiq.Arithmetics.Posit16E2).
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object65\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object65\.\PositBits\ := to_unsigned(0, 16);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object40\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object40\.\PositBits\ := to_unsigned(0, 16);
                         -- Invoking the target's constructor.
                         -- Begin SimpleMemory read.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(0, 32);
@@ -2034,14 +2034,14 @@ begin
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_4\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_3\ => 
-                        -- State for the label Exit_85.
+                        -- State for the label Exit_56.
                         -- The following section was transformed from the .NET statement below:
-                        -- memory.WriteUInt32 (1, return_85.PositBits);
+                        -- memory.WriteUInt32 (1, return_56.PositBits);
                         -- 
                         -- Begin SimpleMemory write.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_85\.\PositBits\, 32));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_56\.\PositBits\, 32));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_48\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_4\ => 
@@ -2051,7 +2051,7 @@ begin
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.SimpleMemory.ReadEnable\ <= false;
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.dataIn.0\ := \DataIn\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object65\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object40\;
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).bits.parameter.Out.0\ <= SmartResize(ConvertStdLogicVectorToUInt32(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.dataIn.0\), 16);
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= true;
@@ -2062,26 +2062,26 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object65\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object40\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit16E2 number_85;
+                            -- Posit16E2 number_56;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- number_85 = object65;
+                            -- number_56 = object40;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object65\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object40\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit16E2 return_85;
+                            -- Posit16E2 return_56;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if ((long)(((uint)(number_85.PositBits) & 0x8000u)) != 0L) {
-                            -- 	Posit16E2 object71_85;
-                            -- 	object71_85 = new Posit16E2 (32768, true);
-                            -- 	return_85 = object71_85;
-                            -- 	goto Exit_85;
+                            -- if ((long)(((uint)(number_56.PositBits) & 0x8000u)) != 0L) {
+                            -- 	Posit16E2 object44_56;
+                            -- 	object44_56 = new Posit16E2 (32768, true);
+                            -- 	return_56 = object44_56;
+                            -- 	goto Exit_56;
                             -- }
                             -- 
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_85\.\PositBits\), 32) and to_unsigned(32768, 32), 64));
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_56\.\PositBits\), 32) and to_unsigned(32768, 32), 64));
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.1\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.0\)), 64)) /= to_signed(0, 64);
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -2099,12 +2099,12 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_6\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((int)(number_85.PositBits) == 0) {
-                        -- 	return_85 = number_85;
-                        -- 	goto Exit_85;
+                        -- if ((int)(number_56.PositBits) == 0) {
+                        -- 	return_56 = number_56;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_85\.\PositBits\), 32)) = to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_56\.\PositBits\), 32)) = to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_11\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_12\.
@@ -2121,24 +2121,24 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	Posit16E2 object71_85;
-                        -- 	object71_85 = new Posit16E2 (32768, true);
-                        -- 	return_85 = object71_85;
-                        -- 	goto Exit_85;
+                        -- 	Posit16E2 object44_56;
+                        -- 	object44_56 = new Posit16E2 (32768, true);
+                        -- 	return_56 = object44_56;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 object71_85;
+                        -- Posit16E2 object44_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object71_85 = new Posit16E2 (32768, true);
+                        -- object44_56 = new Posit16E2 (32768, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object71_85\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object71_85\.\PositBits\ := to_unsigned(0, 16);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object44_56\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object44_56\.\PositBits\ := to_unsigned(0, 16);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object71_85\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object44_56\;
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).bits.parameter.Out.0\ <= SmartResize(unsigned(to_signed(32768, 32)), 16);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= true;
@@ -2148,13 +2148,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object71_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object44_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_85 = object71_85;
+                            -- return_56 = object44_56;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object71_85\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object44_56\;
                             -- The following section was transformed from the .NET statement below:
-                            -- goto Exit_85;
+                            -- goto Exit_56;
                             -- 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_3\;
                         end if;
@@ -2168,40 +2168,40 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_10\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint positBits_85;
+                        -- uint positBits_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- positBits_85 = number_85.PositBits;
+                        -- positBits_56 = number_56.PositBits;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_85\ := SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_85\.\PositBits\, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_56\ := SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_56\.\PositBits\, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num_85;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num_85 = positBits_85 << 17;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.3\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_85\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag_85;
+                        -- uint num_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_85 = num_85 >= 2147483648u;
+                        -- num_56 = positBits_56 << 17;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.3\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.positBits_56\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.3\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag_56;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag_56 = num_56 >= 2147483648u;
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\ >= "10000000000000000000000000000000";
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.4\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\ >= "10000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.4\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num2_85;
+                        -- uint num2_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional13_85;
+                        -- uint conditional6_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_85) {
-                        -- 	conditional13_85 = (~num_85);
+                        -- if (flag_56) {
+                        -- 	conditional6_56 = (~num_56);
                         -- } else {
-                        -- 	conditional13_85 = num_85;
+                        -- 	conditional6_56 = num_56;
                         -- }
                         -- 
 
@@ -2210,7 +2210,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_15\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_15\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\.
 
-                        if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_85\) then 
+                        if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_56\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_14\;
                         else 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_15\;
@@ -2220,16 +2220,16 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_85 = number_85;
-                        -- 	goto Exit_85;
+                        -- 	return_56 = number_56;
+                        -- 	goto Exit_56;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_85 = number_85;
+                        -- return_56 = number_56;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_85\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.number_56\;
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_85;
+                        -- goto Exit_56;
                         -- 
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -2242,20 +2242,20 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num2_85 = (conditional13_85);
+                        -- num2_56 = (conditional6_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional13_85\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional6_56\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num3_85;
+                        -- int num3_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_85 = 0;
+                        -- num3_56 = 0;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num2_85 < 2147483648u) {
-                        -- 	num2_85 = num2_85 << 1;
-                        -- 	num3_85 = num3_85 + 1;
+                        -- while (num2_56 < 2147483648u) {
+                        -- 	num2_56 = num2_56 << 1;
+                        -- 	num3_56 = num3_56 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -2265,14 +2265,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_85 = (~num_85);
+                        -- 	conditional6_56 = (~num_56);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_85 = (~num_85);
+                        -- conditional6_56 = (~num_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional13_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.0\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional6_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_14\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\;
@@ -2282,13 +2282,13 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional13_85 = num_85;
+                        -- 	conditional6_56 = num_56;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional13_85 = num_85;
+                        -- conditional6_56 = num_56;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional13_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional6_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\;
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_15\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\;
@@ -2298,21 +2298,21 @@ begin
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\.
                         -- The while loop's condition:
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_85\ < "10000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_56\ < "10000000000000000000000000000000";
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.5\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num2_85 = num2_85 << 1;
-                            -- 	num3_85 = num3_85 + 1;
+                            -- 	num2_56 = num2_56 << 1;
+                            -- 	num3_56 = num3_56 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num2_85 = num2_85 << 1;
+                            -- num2_56 = num2_56 << 1;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.6\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_85\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.6\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.6\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_56\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num2_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.6\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num3_85 = num3_85 + 1;
+                            -- num3_56 = num3_56 + 1;
                             -- 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_18\;
                         else 
@@ -2322,25 +2322,25 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_17\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num4_85;
+                        -- uint num4_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_85 = num_85 << num3_85 + 1;
+                        -- num4_56 = num_56 << num3_56 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.9\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_85\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.8\, 5))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.9\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.9\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num_56\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.8\, 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num5_85;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional14_85;
+                        -- int num5_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_85) {
-                        -- 	conditional14_85 = (num3_85 - 1);
+                        -- int conditional7_56;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if (flag_56) {
+                        -- 	conditional7_56 = (num3_56 - 1);
                         -- } else {
-                        -- 	conditional14_85 = (-num3_85);
+                        -- 	conditional7_56 = (-num3_56);
                         -- }
                         -- 
 
@@ -2349,7 +2349,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_21\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_21\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_19\.
 
-                        if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_85\) then 
+                        if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.flag_56\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_20\;
                         else 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_21\;
@@ -2357,8 +2357,8 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.837
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_18\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.7\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.7\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_13\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_18\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_16\;
@@ -2367,17 +2367,17 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_19\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_85 = ((conditional14_85) << 2) + (int)(num4_85 >> 30);
+                        -- num5_56 = ((conditional7_56) << 2) + (int)(num4_56 >> 30);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional14_85\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.12\ := signed(shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_85\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional7_56\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.12\ := signed(shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_56\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111"))));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.13\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.11\) + (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.12\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.13\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num6_85;
+                        -- uint num6_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_85 = 0x4000u | (num4_85 << 2 >> 18);
+                        -- num6_56 = 0x4000u | (num4_56 << 2 >> 18);
                         -- 
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_22\;
                         -- Clock cycles needed to complete this state (approximation): 0.8601
@@ -2385,14 +2385,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14_85 = (num3_85 - 1);
+                        -- 	conditional7_56 = (num3_56 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_85 = (num3_85 - 1);
+                        -- conditional7_56 = (num3_56 - 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\ - to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional14_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.10\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\ - to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional7_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.10\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_17\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_20\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_19\;
@@ -2402,14 +2402,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_17\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional14_85 = (-num3_85);
+                        -- 	conditional7_56 = (-num3_56);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional14_85 = (-num3_85);
+                        -- conditional7_56 = (-num3_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_85\;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional14_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.1\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num3_56\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional7_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_17\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_21\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_19\;
@@ -2417,65 +2417,65 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_22\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.14\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_85\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.14\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num4_56\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.15\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.14\, to_integer(unsigned(SmartResize(to_signed(18, 32), 5) and "11111")));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(16384, 32) or (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.15\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.16\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.16\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num7_85;
+                        -- int num7_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_85 = num5_85 >> 1;
+                        -- num7_56 = num5_56 >> 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_85\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.17\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_56\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.17\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num8_85;
+                        -- uint num8_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_85 = num6_85 << 16 + (num5_85 & 1);
+                        -- num8_56 = num6_56 << 16 + (num5_56 & 1);
                         -- 
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.88695
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_85\ and to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num5_56\ and to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.19\ := to_signed(16, 32) + (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.18\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.20\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_85\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.19\, 5))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.20\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.20\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num6_56\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.19\, 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.20\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num9_85;
+                        -- uint num9_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_85 = 0u;
+                        -- num9_56 = 0u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num10_85;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num10_85 = 0u;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\ := to_unsigned(0, 32);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num11_85;
+                        -- uint num10_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_85 = 0;
+                        -- num10_56 = 0u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_85\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\ := to_unsigned(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num11_85 < 13) {
-                        -- 	num10_85 = (num10_85 << 2) | (num8_85 >> 30);
-                        -- 	num8_85 = num8_85 << 2;
-                        -- 	num9_85 = num9_85 << 1;
-                        -- 	uint num12_85;
-                        -- 	num12_85 = (uint)((long)((num9_85 << 1)) + 1L);
-                        -- 	if (num10_85 >= num12_85) {
-                        -- 		num10_85 = num10_85 - num12_85;
-                        -- 		num9_85 = (uint)((long)(num9_85) + 1L);
+                        -- int num11_56;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num11_56 = 0;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_56\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num11_56 < 13) {
+                        -- 	num10_56 = (num10_56 << 2) | (num8_56 >> 30);
+                        -- 	num8_56 = num8_56 << 2;
+                        -- 	num9_56 = num9_56 << 1;
+                        -- 	uint num12_56;
+                        -- 	num12_56 = (uint)((long)((num9_56 << 1)) + 1L);
+                        -- 	if (num10_56 >= num12_56) {
+                        -- 		num10_56 = num10_56 - num12_56;
+                        -- 		num9_56 = (uint)((long)(num9_56) + 1L);
                         -- 	}
-                        -- 	num11_85 = num11_85 + 1;
+                        -- 	num11_56 = num11_56 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -2484,27 +2484,27 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_24\ => 
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_23\.
                         -- The while loop's condition:
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_85\ < to_signed(13, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_56\ < to_signed(13, 32);
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.21\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num10_85 = (num10_85 << 2) | (num8_85 >> 30);
-                            -- 	num8_85 = num8_85 << 2;
-                            -- 	num9_85 = num9_85 << 1;
-                            -- 	uint num12_85;
-                            -- 	num12_85 = (uint)((long)((num9_85 << 1)) + 1L);
-                            -- 	if (num10_85 >= num12_85) {
-                            -- 		num10_85 = num10_85 - num12_85;
-                            -- 		num9_85 = (uint)((long)(num9_85) + 1L);
+                            -- 	num10_56 = (num10_56 << 2) | (num8_56 >> 30);
+                            -- 	num8_56 = num8_56 << 2;
+                            -- 	num9_56 = num9_56 << 1;
+                            -- 	uint num12_56;
+                            -- 	num12_56 = (uint)((long)((num9_56 << 1)) + 1L);
+                            -- 	if (num10_56 >= num12_56) {
+                            -- 		num10_56 = num10_56 - num12_56;
+                            -- 		num9_56 = (uint)((long)(num9_56) + 1L);
                             -- 	}
-                            -- 	num11_85 = num11_85 + 1;
+                            -- 	num11_56 = num11_56 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num10_85 = (num10_85 << 2) | (num8_85 >> 30);
+                            -- num10_56 = (num10_56 << 2) | (num8_56 >> 30);
                             -- 
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.22\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.23\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_85\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111")));
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.22\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.23\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_56\, to_integer(unsigned(SmartResize(to_signed(30, 32), 5) and "11111")));
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_26\;
                         else 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_25\;
@@ -2513,43 +2513,43 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_25\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_23\.
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num13_85;
+                        -- uint num13_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num7_85 >= 56) {
-                        -- 	num13_85 = 32767u;
+                        -- if (num7_56 >= 56) {
+                        -- 	num13_56 = 32767u;
                         -- } else {
-                        -- 	int num14_85;
-                        -- 	num14_85 = num7_85 >> 2;
-                        -- 	uint num15_85;
-                        -- 	uint conditional15_85;
-                        -- 	if ((num14_85 >= 0)) {
-                        -- 		conditional15_85 = (~(4294967295u >> num14_85 + 1));
+                        -- 	int num14_56;
+                        -- 	num14_56 = num7_56 >> 2;
+                        -- 	uint num15_56;
+                        -- 	uint conditional8_56;
+                        -- 	if ((num14_56 >= 0)) {
+                        -- 		conditional8_56 = (~(4294967295u >> num14_56 + 1));
                         -- 	} else {
-                        -- 		conditional15_85 = (2147483648u >> -num14_85);
+                        -- 		conditional8_56 = (2147483648u >> -num14_56);
                         -- 	}
-                        -- 	num15_85 = (conditional15_85);
-                        -- 	int num16_85;
-                        -- 	int conditional16_85;
-                        -- 	if ((num14_85 >= 0)) {
-                        -- 		conditional16_85 = (num14_85 + 2);
+                        -- 	num15_56 = (conditional8_56);
+                        -- 	int num16_56;
+                        -- 	int conditional9_56;
+                        -- 	if ((num14_56 >= 0)) {
+                        -- 		conditional9_56 = (num14_56 + 2);
                         -- 	} else {
-                        -- 		conditional16_85 = (1 - num14_85);
+                        -- 		conditional9_56 = (1 - num14_56);
                         -- 	}
-                        -- 	num16_85 = (conditional16_85);
-                        -- 	uint num17_85;
-                        -- 	num17_85 = (uint)((num7_85 & 3) << 30) | (((long)((num9_85 << 19)) & 2147483647L) >> 1);
-                        -- 	uint num18_85;
-                        -- 	num18_85 = num15_85 | (num17_85 >> num16_85);
-                        -- 	num13_85 = num18_85 >> 17;
-                        -- 	uint conditional17_85;
-                        -- 	conditional17_85 = 1u;
-                        -- 	if ((long)((num18_85 & 0x10000u)) != 0L && ((long)(num10_85) != 0L || (long)((num18_85 & 0xFFFFu)) != 0L || (long)((num13_85 & (conditional17_85))) != 0L)) {
-                        -- 		num13_85 = (uint)((long)(num13_85) + 1L);
+                        -- 	num16_56 = (conditional9_56);
+                        -- 	uint num17_56;
+                        -- 	num17_56 = (uint)((num7_56 & 3) << 30) | (((long)((num9_56 << 19)) & 2147483647L) >> 1);
+                        -- 	uint num18_56;
+                        -- 	num18_56 = num15_56 | (num17_56 >> num16_56);
+                        -- 	num13_56 = num18_56 >> 17;
+                        -- 	uint conditional10_56;
+                        -- 	conditional10_56 = 1u;
+                        -- 	if ((long)((num18_56 & 0x10000u)) != 0L && ((long)(num10_56) != 0L || (long)((num18_56 & 0xFFFFu)) != 0L || (long)((num13_56 & (conditional10_56))) != 0L)) {
+                        -- 		num13_56 = (uint)((long)(num13_56) + 1L);
                         -- 	}
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_85\ >= to_signed(56, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_56\ >= to_signed(56, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_31\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_31\.
@@ -2565,37 +2565,37 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.24\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.22\) or (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.23\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.24\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_85 = num8_85 << 2;
+                        -- num8_56 = num8_56 << 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.25\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_85\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.25\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.25\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_56\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num8_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_85 = num9_85 << 1;
+                        -- num9_56 = num9_56 << 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.26\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.26\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.26\ := shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num12_85;
+                        -- uint num12_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_85 = (uint)((long)((num9_85 << 1)) + 1L);
+                        -- num12_56 = (uint)((long)((num9_56 << 1)) + 1L);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.27\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5)))), 64));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.27\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5)))), 64));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_27\;
                         -- Clock cycles needed to complete this state (approximation): 0.57915
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_27\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.28\ := SmartResize(unsigned(signed(SmartResize(((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.27\)), 64)) + to_signed(1, 64)), 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.28\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.28\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num10_85 >= num12_85) {
-                        -- 	num10_85 = num10_85 - num12_85;
-                        -- 	num9_85 = (uint)((long)(num9_85) + 1L);
+                        -- if (num10_56 >= num12_56) {
+                        -- 	num10_56 = num10_56 - num12_56;
+                        -- 	num9_56 = (uint)((long)(num9_56) + 1L);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\ >= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_85\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\ >= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_56\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_29\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_29\.
@@ -2611,10 +2611,10 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_28\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_85 = num11_85 + 1;
+                        -- num11_56 = num11_56 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_85\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.32\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_56\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num11_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.32\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_23\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_28\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_24\;
@@ -2624,20 +2624,20 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_27\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num10_85 = num10_85 - num12_85;
-                        -- 	num9_85 = (uint)((long)(num9_85) + 1L);
+                        -- 	num10_56 = num10_56 - num12_56;
+                        -- 	num9_56 = (uint)((long)(num9_56) + 1L);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_85 = num10_85 - num12_85;
+                        -- num10_56 = num10_56 - num12_56;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\ - \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_85\;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.30\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\ - \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num12_56\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_85 = (uint)((long)(num9_85) + 1L);
+                        -- num9_56 = (uint)((long)(num9_56) + 1L);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.31\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\), 64)) + to_signed(1, 64)), 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.31\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.31\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\), 64)) + to_signed(1, 64)), 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.31\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_27\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_29\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_28\;
@@ -2646,18 +2646,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_30\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit16E2 object72_85;
+                        -- Posit16E2 object45_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object72_85 = new Posit16E2 ((ushort)num13_85, true);
+                        -- object45_56 = new Posit16E2 ((ushort)num13_56, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object72_85\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object72_85\.\PositBits\ := to_unsigned(0, 16);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object45_56\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object45_56\.\PositBits\ := to_unsigned(0, 16);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object72_85\;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\, 16);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object45_56\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\, 16);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_47\;
@@ -2666,13 +2666,13 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num13_85 = 32767u;
+                        -- 	num13_56 = 32767u;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_85 = 32767u;
+                        -- num13_56 = 32767u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\ := to_unsigned(32767, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\ := to_unsigned(32767, 32);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_25\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_31\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_30\;
@@ -2682,58 +2682,58 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_25\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num14_85;
-                        -- 	num14_85 = num7_85 >> 2;
-                        -- 	uint num15_85;
-                        -- 	uint conditional15_85;
-                        -- 	if ((num14_85 >= 0)) {
-                        -- 		conditional15_85 = (~(4294967295u >> num14_85 + 1));
+                        -- 	int num14_56;
+                        -- 	num14_56 = num7_56 >> 2;
+                        -- 	uint num15_56;
+                        -- 	uint conditional8_56;
+                        -- 	if ((num14_56 >= 0)) {
+                        -- 		conditional8_56 = (~(4294967295u >> num14_56 + 1));
                         -- 	} else {
-                        -- 		conditional15_85 = (2147483648u >> -num14_85);
+                        -- 		conditional8_56 = (2147483648u >> -num14_56);
                         -- 	}
-                        -- 	num15_85 = (conditional15_85);
-                        -- 	int num16_85;
-                        -- 	int conditional16_85;
-                        -- 	if ((num14_85 >= 0)) {
-                        -- 		conditional16_85 = (num14_85 + 2);
+                        -- 	num15_56 = (conditional8_56);
+                        -- 	int num16_56;
+                        -- 	int conditional9_56;
+                        -- 	if ((num14_56 >= 0)) {
+                        -- 		conditional9_56 = (num14_56 + 2);
                         -- 	} else {
-                        -- 		conditional16_85 = (1 - num14_85);
+                        -- 		conditional9_56 = (1 - num14_56);
                         -- 	}
-                        -- 	num16_85 = (conditional16_85);
-                        -- 	uint num17_85;
-                        -- 	num17_85 = (uint)((num7_85 & 3) << 30) | (((long)((num9_85 << 19)) & 2147483647L) >> 1);
-                        -- 	uint num18_85;
-                        -- 	num18_85 = num15_85 | (num17_85 >> num16_85);
-                        -- 	num13_85 = num18_85 >> 17;
-                        -- 	uint conditional17_85;
-                        -- 	conditional17_85 = 1u;
-                        -- 	if ((long)((num18_85 & 0x10000u)) != 0L && ((long)(num10_85) != 0L || (long)((num18_85 & 0xFFFFu)) != 0L || (long)((num13_85 & (conditional17_85))) != 0L)) {
-                        -- 		num13_85 = (uint)((long)(num13_85) + 1L);
+                        -- 	num16_56 = (conditional9_56);
+                        -- 	uint num17_56;
+                        -- 	num17_56 = (uint)((num7_56 & 3) << 30) | (((long)((num9_56 << 19)) & 2147483647L) >> 1);
+                        -- 	uint num18_56;
+                        -- 	num18_56 = num15_56 | (num17_56 >> num16_56);
+                        -- 	num13_56 = num18_56 >> 17;
+                        -- 	uint conditional10_56;
+                        -- 	conditional10_56 = 1u;
+                        -- 	if ((long)((num18_56 & 0x10000u)) != 0L && ((long)(num10_56) != 0L || (long)((num18_56 & 0xFFFFu)) != 0L || (long)((num13_56 & (conditional10_56))) != 0L)) {
+                        -- 		num13_56 = (uint)((long)(num13_56) + 1L);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num14_85;
+                        -- int num14_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_85 = num7_85 >> 2;
+                        -- num14_56 = num7_56 >> 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_85\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.34\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_56\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.34\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num15_85;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- uint conditional15_85;
+                        -- uint num15_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num14_85 >= 0)) {
-                        -- 	conditional15_85 = (~(4294967295u >> num14_85 + 1));
+                        -- uint conditional8_56;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num14_56 >= 0)) {
+                        -- 	conditional8_56 = (~(4294967295u >> num14_56 + 1));
                         -- } else {
-                        -- 	conditional15_85 = (2147483648u >> -num14_85);
+                        -- 	conditional8_56 = (2147483648u >> -num14_56);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_34\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_35\.
@@ -2749,23 +2749,23 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_85 = (conditional15_85);
+                        -- num15_56 = (conditional8_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional15_85\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional8_56\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num16_85;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional16_85;
+                        -- int num16_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num14_85 >= 0)) {
-                        -- 	conditional16_85 = (num14_85 + 2);
+                        -- int conditional9_56;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num14_56 >= 0)) {
+                        -- 	conditional9_56 = (num14_56 + 2);
                         -- } else {
-                        -- 	conditional16_85 = (1 - num14_85);
+                        -- 	conditional9_56 = (1 - num14_56);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_38\ and ends in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_38\.
@@ -2782,21 +2782,21 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15_85 = (~(4294967295u >> num14_85 + 1));
+                        -- 	conditional8_56 = (~(4294967295u >> num14_56 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15_85 = (~(4294967295u >> num14_85 + 1));
+                        -- conditional8_56 = (~(4294967295u >> num14_56 + 1));
                         -- 
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\ + to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_35\;
                         -- Clock cycles needed to complete this state (approximation): 0.51825
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_35\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.37\ := shift_right("11111111111111111111111111111111", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.36\, 5) and "11111")));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.2\ := not((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.37\));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional15_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.2\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional8_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_32\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_35\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\;
@@ -2806,16 +2806,16 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_32\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional15_85 = (2147483648u >> -num14_85);
+                        -- 	conditional8_56 = (2147483648u >> -num14_56);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional15_85 = (2147483648u >> -num14_85);
+                        -- conditional8_56 = (2147483648u >> -num14_56);
                         -- 
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\;
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.38\ := shift_right("10000000000000000000000000000000", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.unaryOperationResult.3\, 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional15_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.38\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional8_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.38\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_32\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_36\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\;
@@ -2824,18 +2824,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_37\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_85 = (conditional16_85);
+                        -- num16_56 = (conditional9_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional16_85\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional9_56\);
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num17_85;
+                        -- uint num17_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_85 = (uint)((num7_85 & 3) << 30) | (((long)((num9_85 << 19)) & 2147483647L) >> 1);
+                        -- num17_56 = (uint)((num7_56 & 3) << 30) | (((long)((num9_56 << 19)) & 2147483647L) >> 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.42\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_85\ and to_signed(3, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.42\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num7_56\ and to_signed(3, 32);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.43\ := unsigned(shift_left((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.42\), to_integer(unsigned(SmartResize(to_signed(30, 32), 5)))));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.44\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_85\, to_integer(unsigned(SmartResize(to_signed(19, 32), 5)))), 64));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.44\ := signed(SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num9_56\, to_integer(unsigned(SmartResize(to_signed(19, 32), 5)))), 64));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.45\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.44\)), 64)) and to_signed(2147483647, 64);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.46\ := SmartResize(unsigned(shift_right((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.45\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111")))), 32);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_40\;
@@ -2844,14 +2844,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16_85 = (num14_85 + 2);
+                        -- 	conditional9_56 = (num14_56 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16_85 = (num14_85 + 2);
+                        -- conditional9_56 = (num14_56 + 2);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\ + to_signed(2, 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional16_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.40\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\ + to_signed(2, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional9_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.40\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_38\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_37\;
@@ -2861,14 +2861,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional16_85 = (1 - num14_85);
+                        -- 	conditional9_56 = (1 - num14_56);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional16_85 = (1 - num14_85);
+                        -- conditional9_56 = (1 - num14_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_85\;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional16_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.41\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num14_56\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional9_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.41\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_33\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_39\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_37\;
@@ -2877,52 +2877,52 @@ begin
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_40\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.47\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.43\) or (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.46\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.47\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.47\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint num18_85;
+                        -- uint num18_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_85 = num15_85 | (num17_85 >> num16_85);
+                        -- num18_56 = num15_56 | (num17_56 >> num16_56);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.48\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_85\, to_integer(unsigned(SmartResize(unsigned(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_85\), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_85\ or (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.48\);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.49\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.48\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num17_56\, to_integer(unsigned(SmartResize(unsigned(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num16_56\), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num15_56\ or (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.48\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.49\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_85 = num18_85 >> 17;
+                        -- num13_56 = num18_56 >> 17;
                         -- 
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_41\;
                         -- Clock cycles needed to complete this state (approximation): 0.89445
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_41\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.50\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_85\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.50\;
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.50\ := shift_right(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_56\, to_integer(unsigned(SmartResize(to_signed(17, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.50\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional17_85;
+                        -- uint conditional10_56;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional17_85 = 1u;
+                        -- conditional10_56 = 1u;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional17_85\ := to_unsigned(1, 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional10_56\ := to_unsigned(1, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)((num18_85 & 0x10000u)) != 0L && ((long)(num10_85) != 0L || (long)((num18_85 & 0xFFFFu)) != 0L || (long)((num13_85 & (conditional17_85))) != 0L)) {
-                        -- 	num13_85 = (uint)((long)(num13_85) + 1L);
+                        -- if ((long)((num18_56 & 0x10000u)) != 0L && ((long)(num10_56) != 0L || (long)((num18_56 & 0xFFFFu)) != 0L || (long)((num13_56 & (conditional10_56))) != 0L)) {
+                        -- 	num13_56 = (uint)((long)(num13_56) + 1L);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.51\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_85\ and to_unsigned(65536, 32), 64));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.51\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_56\ and to_unsigned(65536, 32), 64));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.52\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.51\)), 64)) /= to_signed(0, 64);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_42\;
                         -- Clock cycles needed to complete this state (approximation): 0.89925
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_42\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.53\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_85\), 64)) /= to_signed(0, 64);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.54\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_85\ and to_unsigned(65535, 32), 64));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.53\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num10_56\), 64)) /= to_signed(0, 64);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.54\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num18_56\ and to_unsigned(65535, 32), 64));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_43\;
                         -- Clock cycles needed to complete this state (approximation): 0.5658
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_43\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.55\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.54\)), 64)) /= to_signed(0, 64);
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.53\ or \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.55\;
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.57\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\ and (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional17_85\), 64));
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.57\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\ and (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.conditional10_56\), 64));
                         \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_44\;
                         -- Clock cycles needed to complete this state (approximation): 0.6852
                     when \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_44\ => 
@@ -2953,14 +2953,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_44\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num13_85 = (uint)((long)(num13_85) + 1L);
+                        -- 	num13_56 = (uint)((long)(num13_56) + 1L);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_85 = (uint)((long)(num13_85) + 1L);
+                        -- num13_56 = (uint)((long)(num13_56) + 1L);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.61\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\), 64)) + to_signed(1, 64)), 32);
-                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_85\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.61\);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.61\ := SmartResize(unsigned(signed(SmartResize((\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\), 64)) + to_signed(1, 64)), 32);
+                        \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.num13_56\ := (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.binaryOperationResult.61\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_44\.
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_46\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_45\;
@@ -2970,13 +2970,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit16E2::.ctor(System.UInt16,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object72_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object45_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.Posit16E2::.ctor(UInt16,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_85 = object72_85;
+                            -- return_56 = object45_56;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_85\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object72_85\;
+                            \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.return_56\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0.object45_56\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Exit_85:
+                            -- Exit_56:
                             -- // Ending inlined block of the method Lombiq.Arithmetics.Posit16E2 Lombiq.Arithmetics.Posit16E2::Sqrt(Lombiq.Arithmetics.Posit16E2).
                             -- 
                             \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit16(SimpleMemory).0._State_3\;
@@ -3000,87 +3000,87 @@ begin
     -- System.Void Hast.Samples.SampleAssembly.PositSqrtCalculator::SqrtPosit32E2(Hast.Transformer.SimpleMemory.SimpleMemory).0 state machine start
     \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._StateMachine\: process (\Clock\) 
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\: \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._States\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_0\;
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object66\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object41\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_86\: \Lombiq.Arithmetics.Posit32E2\;
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_86\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_57\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_57\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.1\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object77_86\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object50_57\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.2\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.3\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_86\: boolean := false;
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_57\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.4\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional43_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional25_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.5\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.6\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_86\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional44_86\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_57\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional26_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.12\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.14\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.15\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.16\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_86\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.20\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_86\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.21\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.22\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.23\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.25\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.26\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.27\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.28\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.29\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.33\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional45_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional27_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.35\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.38\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_86\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional46_86\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_57\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional28_57\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.39\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.40\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.42\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.43\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.44\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.45\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.46\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.47\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_86\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_57\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.48\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.49\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.50\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -3095,7 +3095,7 @@ begin
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.59\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.60\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.61\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object78_86\: \Lombiq.Arithmetics.Posit32E2\;
+        Variable \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object51_57\: \Lombiq.Arithmetics.Posit32E2\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -3113,79 +3113,79 @@ begin
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.0\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.1\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.2\ := false;
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_86\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_57\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.3\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_86\ := false;
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_57\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.4\ := false;
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_86\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional43_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_57\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional25_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.0\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.5\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.6\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.7\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.9\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_86\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional44_86\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_57\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional26_57\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.10\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.11\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.12\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.13\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.14\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.15\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_86\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_57\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.17\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.18\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.20\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_86\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_57\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.21\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.22\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.23\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.24\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.25\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.26\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.27\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.28\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.29\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.30\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.31\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.32\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.33\ := false;
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.34\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_86\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional45_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_57\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional27_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.35\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.36\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.37\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.2\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.38\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_86\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional46_86\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_57\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional28_57\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.39\ := false;
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.40\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.42\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.43\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.44\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.45\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.46\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.47\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_86\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_57\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.48\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.49\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.50\ := to_unsigned(0, 64);
@@ -3221,15 +3221,15 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_2\ => 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 object66;
+                        -- Posit32E2 object41;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object66 = new Posit32E2 (memory.ReadUInt32 (0), true);
+                        -- object41 = new Posit32E2 (memory.ReadUInt32 (0), true);
                         -- // Starting inlined block of the method Lombiq.Arithmetics.Posit32E2 Lombiq.Arithmetics.Posit32E2::Sqrt(Lombiq.Arithmetics.Posit32E2).
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object66\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object66\.\PositBits\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object41\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object41\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Begin SimpleMemory read.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(0, 32);
@@ -3237,14 +3237,14 @@ begin
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_4\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_3\ => 
-                        -- State for the label Exit_86.
+                        -- State for the label Exit_57.
                         -- The following section was transformed from the .NET statement below:
-                        -- memory.WriteUInt32 (1, return_86.PositBits);
+                        -- memory.WriteUInt32 (1, return_57.PositBits);
                         -- 
                         -- Begin SimpleMemory write.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_86\.\PositBits\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_57\.\PositBits\);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_55\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_4\ => 
@@ -3254,7 +3254,7 @@ begin
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.SimpleMemory.ReadEnable\ <= false;
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.dataIn.0\ := \DataIn\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object66\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object41\;
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= ConvertStdLogicVectorToUInt32(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.dataIn.0\);
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -3265,27 +3265,27 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object66\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object41\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32E2 number_86;
+                            -- Posit32E2 number_57;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- number_86 = object66;
+                            -- number_57 = object41;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object66\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object41\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32E2 return_86;
+                            -- Posit32E2 return_57;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if ((long)((number_86.PositBits & 0x80000000u)) != 0L) {
-                            -- 	Posit32E2 object77_86;
-                            -- 	object77_86 = new Posit32E2 (2147483648u, true);
-                            -- 	return_86 = object77_86;
-                            -- 	goto Exit_86;
+                            -- if ((long)((number_57.PositBits & 0x80000000u)) != 0L) {
+                            -- 	Posit32E2 object50_57;
+                            -- 	object50_57 = new Posit32E2 (2147483648u, true);
+                            -- 	return_57 = object50_57;
+                            -- 	goto Exit_57;
                             -- }
                             -- 
                             -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_86\.\PositBits\ and "10000000000000000000000000000000", 64));
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_57\.\PositBits\ and "10000000000000000000000000000000", 64));
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.1\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.0\)), 64)) /= to_signed(0, 64);
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -3303,12 +3303,12 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_6\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)(number_86.PositBits) == 0L) {
-                        -- 	return_86 = number_86;
-                        -- 	goto Exit_86;
+                        -- if ((long)(number_57.PositBits) == 0L) {
+                        -- 	return_57 = number_57;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_86\.\PositBits\), 64)) = to_signed(0, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_57\.\PositBits\), 64)) = to_signed(0, 64);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_11\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_12\.
@@ -3325,25 +3325,25 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	Posit32E2 object77_86;
-                        -- 	object77_86 = new Posit32E2 (2147483648u, true);
-                        -- 	return_86 = object77_86;
-                        -- 	goto Exit_86;
+                        -- 	Posit32E2 object50_57;
+                        -- 	object50_57 = new Posit32E2 (2147483648u, true);
+                        -- 	return_57 = object50_57;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 object77_86;
+                        -- Posit32E2 object50_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object77_86 = new Posit32E2 (2147483648u, true);
+                        -- object50_57 = new Posit32E2 (2147483648u, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object77_86\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object77_86\.\PositBits\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object50_57\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object50_57\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object77_86\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object50_57\;
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= "10000000000000000000000000000000";
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -3353,13 +3353,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object77_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object50_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_86 = object77_86;
+                            -- return_57 = object50_57;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object77_86\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object50_57\;
                             -- The following section was transformed from the .NET statement below:
-                            -- goto Exit_86;
+                            -- goto Exit_57;
                             -- 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_3\;
                         end if;
@@ -3373,40 +3373,40 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_10\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num_86;
+                        -- ulong num_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num_86 = number_86.PositBits;
+                        -- num_57 = number_57.PositBits;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_86\ := SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_86\.\PositBits\, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_57\ := SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_57\.\PositBits\, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num2_86;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2_86 = num_86 << 33;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.3\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_86\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag_86;
+                        -- ulong num2_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_86 = num2_86 >= 9223372036854775808uL;
+                        -- num2_57 = num_57 << 33;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.3\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num_57\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.3\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag_57;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag_57 = num2_57 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.4\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.4\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_86;
+                        -- ulong num3_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional43_86;
+                        -- ulong conditional25_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_86) {
-                        -- 	conditional43_86 = (~num2_86);
+                        -- if (flag_57) {
+                        -- 	conditional25_57 = (~num2_57);
                         -- } else {
-                        -- 	conditional43_86 = num2_86;
+                        -- 	conditional25_57 = num2_57;
                         -- }
                         -- 
 
@@ -3415,7 +3415,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_15\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_15\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\.
 
-                        if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_86\) then 
+                        if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_57\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_14\;
                         else 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_15\;
@@ -3425,16 +3425,16 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_86 = number_86;
-                        -- 	goto Exit_86;
+                        -- 	return_57 = number_57;
+                        -- 	goto Exit_57;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_86 = number_86;
+                        -- return_57 = number_57;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_86\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.number_57\;
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_86;
+                        -- goto Exit_57;
                         -- 
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -3447,20 +3447,20 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_86 = (conditional43_86);
+                        -- num3_57 = (conditional25_57);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional43_86\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional25_57\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num4_86;
+                        -- int num4_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_86 = 0;
+                        -- num4_57 = 0;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num3_86 < 9223372036854775808uL) {
-                        -- 	num3_86 = num3_86 << 1;
-                        -- 	num4_86 = num4_86 + 1;
+                        -- while (num3_57 < 9223372036854775808uL) {
+                        -- 	num3_57 = num3_57 << 1;
+                        -- 	num4_57 = num4_57 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -3470,14 +3470,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional43_86 = (~num2_86);
+                        -- 	conditional25_57 = (~num2_57);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional43_86 = (~num2_86);
+                        -- conditional25_57 = (~num2_57);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional43_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.0\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional25_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_14\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\;
@@ -3487,13 +3487,13 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional43_86 = num2_86;
+                        -- 	conditional25_57 = num2_57;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional43_86 = num2_86;
+                        -- conditional25_57 = num2_57;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional43_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional25_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\;
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_15\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\;
@@ -3503,21 +3503,21 @@ begin
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_86\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_57\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.5\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num3_86 = num3_86 << 1;
-                            -- 	num4_86 = num4_86 + 1;
+                            -- 	num3_57 = num3_57 << 1;
+                            -- 	num4_57 = num4_57 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num3_86 = num3_86 << 1;
+                            -- num3_57 = num3_57 << 1;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.6\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_86\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.6\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.6\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_57\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num3_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.6\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_86 = num4_86 + 1;
+                            -- num4_57 = num4_57 + 1;
                             -- 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_18\;
                         else 
@@ -3527,18 +3527,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_17\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num5_86;
+                        -- ulong num5_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_86 = num2_86 << num4_86 + 1;
+                        -- num5_57 = num2_57 << num4_57 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\ + to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\;
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_18\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.7\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.7\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_13\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_18\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_16\;
@@ -3546,19 +3546,19 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.9\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_86\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.8\, 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.9\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.9\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num2_57\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.8\, 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num6_86;
+                        -- int num6_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional44_86;
+                        -- int conditional26_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_86) {
-                        -- 	conditional44_86 = (num4_86 - 1);
+                        -- if (flag_57) {
+                        -- 	conditional26_57 = (num4_57 - 1);
                         -- } else {
-                        -- 	conditional44_86 = (-num4_86);
+                        -- 	conditional26_57 = (-num4_57);
                         -- }
                         -- 
 
@@ -3567,7 +3567,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_22\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_22\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_20\.
 
-                        if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_86\) then 
+                        if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.flag_57\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_21\;
                         else 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_22\;
@@ -3576,24 +3576,24 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_20\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_86 = ((conditional44_86) << 2) + (int)(num5_86 >> 62);
+                        -- num6_57 = ((conditional26_57) << 2) + (int)(num5_57 >> 62);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional44_86\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.12\ := signed(SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_86\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional26_57\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.12\ := signed(SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_57\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_21\ => 
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional44_86 = (num4_86 - 1);
+                        -- 	conditional26_57 = (num4_57 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional44_86 = (num4_86 - 1);
+                        -- conditional26_57 = (num4_57 - 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\ - to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional44_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.10\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\ - to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional26_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.10\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_21\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_20\;
@@ -3603,14 +3603,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional44_86 = (-num4_86);
+                        -- 	conditional26_57 = (-num4_57);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional44_86 = (-num4_86);
+                        -- conditional26_57 = (-num4_57);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_86\;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional44_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.1\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num4_57\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional26_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_19\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_22\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_20\;
@@ -3619,36 +3619,36 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.13\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.11\) + (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.12\);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.13\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num7_86;
+                        -- ulong num7_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_86 = (ulong)(1073741824uL | (num5_86 << 2 >> 34));
+                        -- num7_57 = (ulong)(1073741824uL | (num5_57 << 2 >> 34));
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.14\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_86\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.14\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num5_57\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.15\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.14\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_24\;
                         -- Clock cycles needed to complete this state (approximation): 0.984
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_24\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(1073741824, 64) or (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.15\);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.16\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.16\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num8_86;
+                        -- int num8_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_86 = num6_86 >> 1;
+                        -- num8_57 = num6_57 >> 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_86\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.17\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_57\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.17\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num9_86;
+                        -- ulong num9_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_86 = num7_86 << 32 + (num6_86 & 1);
+                        -- num9_57 = num7_57 << 32 + (num6_57 & 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_86\ and to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num6_57\ and to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_25\;
                         -- Clock cycles needed to complete this state (approximation): 0.6405
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_25\ => 
@@ -3658,41 +3658,41 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.20\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_86\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.19\, 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.20\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.20\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num7_57\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.19\, 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.20\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num10_86;
+                        -- ulong num10_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_86 = 0uL;
+                        -- num10_57 = 0uL;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\ := to_unsigned(0, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\ := to_unsigned(0, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num11_86;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num11_86 = 0uL;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ := to_unsigned(0, 64);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num12_86;
+                        -- ulong num11_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_86 = 0;
+                        -- num11_57 = 0uL;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_86\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ := to_unsigned(0, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num12_86 < 29) {
-                        -- 	num11_86 = (num11_86 << 2) | (num9_86 >> 62);
-                        -- 	num9_86 = num9_86 << 2;
-                        -- 	num10_86 = num10_86 << 1;
-                        -- 	ulong num13_86;
-                        -- 	num13_86 = (ulong)((num10_86 << 1) + 1uL);
-                        -- 	if (num11_86 >= num13_86) {
-                        -- 		num11_86 = num11_86 - num13_86;
-                        -- 		num10_86 = (ulong)(num10_86 + 1uL);
+                        -- int num12_57;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num12_57 = 0;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_57\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num12_57 < 29) {
+                        -- 	num11_57 = (num11_57 << 2) | (num9_57 >> 62);
+                        -- 	num9_57 = num9_57 << 2;
+                        -- 	num10_57 = num10_57 << 1;
+                        -- 	ulong num13_57;
+                        -- 	num13_57 = (ulong)((num10_57 << 1) + 1uL);
+                        -- 	if (num11_57 >= num13_57) {
+                        -- 		num11_57 = num11_57 - num13_57;
+                        -- 		num10_57 = (ulong)(num10_57 + 1uL);
                         -- 	}
-                        -- 	num12_86 = num12_86 + 1;
+                        -- 	num12_57 = num12_57 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -3701,26 +3701,26 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_27\ => 
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_26\.
                         -- The while loop's condition:
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_86\ < to_signed(29, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_57\ < to_signed(29, 32);
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.21\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num11_86 = (num11_86 << 2) | (num9_86 >> 62);
-                            -- 	num9_86 = num9_86 << 2;
-                            -- 	num10_86 = num10_86 << 1;
-                            -- 	ulong num13_86;
-                            -- 	num13_86 = (ulong)((num10_86 << 1) + 1uL);
-                            -- 	if (num11_86 >= num13_86) {
-                            -- 		num11_86 = num11_86 - num13_86;
-                            -- 		num10_86 = (ulong)(num10_86 + 1uL);
+                            -- 	num11_57 = (num11_57 << 2) | (num9_57 >> 62);
+                            -- 	num9_57 = num9_57 << 2;
+                            -- 	num10_57 = num10_57 << 1;
+                            -- 	ulong num13_57;
+                            -- 	num13_57 = (ulong)((num10_57 << 1) + 1uL);
+                            -- 	if (num11_57 >= num13_57) {
+                            -- 		num11_57 = num11_57 - num13_57;
+                            -- 		num10_57 = (ulong)(num10_57 + 1uL);
                             -- 	}
-                            -- 	num12_86 = num12_86 + 1;
+                            -- 	num12_57 = num12_57 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num11_86 = (num11_86 << 2) | (num9_86 >> 62);
+                            -- num11_57 = (num11_57 << 2) | (num9_57 >> 62);
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.22\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.22\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_29\;
                         else 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_28\;
@@ -3729,41 +3729,41 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_28\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num14_86;
+                        -- ulong num14_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num8_86 >= 120) {
-                        -- 	num14_86 = 2147483647uL;
+                        -- if (num8_57 >= 120) {
+                        -- 	num14_57 = 2147483647uL;
                         -- } else {
-                        -- 	int num15_86;
-                        -- 	num15_86 = num8_86 >> 2;
-                        -- 	ulong num16_86;
-                        -- 	ulong conditional45_86;
-                        -- 	if ((num15_86 >= 0)) {
-                        -- 		conditional45_86 = (~(18446744073709551615uL >> num15_86 + 1));
+                        -- 	int num15_57;
+                        -- 	num15_57 = num8_57 >> 2;
+                        -- 	ulong num16_57;
+                        -- 	ulong conditional27_57;
+                        -- 	if ((num15_57 >= 0)) {
+                        -- 		conditional27_57 = (~(18446744073709551615uL >> num15_57 + 1));
                         -- 	} else {
-                        -- 		conditional45_86 = (9223372036854775808uL >> -num15_86);
+                        -- 		conditional27_57 = (9223372036854775808uL >> -num15_57);
                         -- 	}
-                        -- 	num16_86 = (conditional45_86);
-                        -- 	int num17_86;
-                        -- 	int conditional46_86;
-                        -- 	if ((num15_86 >= 0)) {
-                        -- 		conditional46_86 = (num15_86 + 2);
+                        -- 	num16_57 = (conditional27_57);
+                        -- 	int num17_57;
+                        -- 	int conditional28_57;
+                        -- 	if ((num15_57 >= 0)) {
+                        -- 		conditional28_57 = (num15_57 + 2);
                         -- 	} else {
-                        -- 		conditional46_86 = (1 - num15_86);
+                        -- 		conditional28_57 = (1 - num15_57);
                         -- 	}
-                        -- 	num17_86 = (conditional46_86);
-                        -- 	ulong num18_86;
-                        -- 	num18_86 = (ulong)((long)(num8_86 & 3) << 62) | (((num10_86 << 35) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num19_86;
-                        -- 	num19_86 = num16_86 | (num18_86 >> num17_86);
-                        -- 	num14_86 = num19_86 >> 33;
-                        -- 	if ((num19_86 & 4294967296uL) != 0uL && (num11_86 != 0uL || (num19_86 & 4294967295uL) != 0uL || (num14_86 & 1uL) != 0uL)) {
-                        -- 		num14_86 = (ulong)(num14_86 + 1uL);
+                        -- 	num17_57 = (conditional28_57);
+                        -- 	ulong num18_57;
+                        -- 	num18_57 = (ulong)((long)(num8_57 & 3) << 62) | (((num10_57 << 35) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num19_57;
+                        -- 	num19_57 = num16_57 | (num18_57 >> num17_57);
+                        -- 	num14_57 = num19_57 >> 33;
+                        -- 	if ((num19_57 & 4294967296uL) != 0uL && (num11_57 != 0uL || (num19_57 & 4294967295uL) != 0uL || (num14_57 & 1uL) != 0uL)) {
+                        -- 		num14_57 = (ulong)(num14_57 + 1uL);
                         -- 	}
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_86\ >= to_signed(120, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_57\ >= to_signed(120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_35\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_35\.
@@ -3778,43 +3778,43 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_29\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.23\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_86\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.23\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_57\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.24\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.22\) or (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.23\);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.24\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_86 = num9_86 << 2;
+                        -- num9_57 = num9_57 << 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.25\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_86\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.25\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.25\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_57\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num9_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_86 = num10_86 << 1;
+                        -- num10_57 = num10_57 << 1;
                         -- 
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_30\;
                         -- Clock cycles needed to complete this state (approximation): 0.9945
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_30\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.26\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.26\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.26\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num13_86;
+                        -- ulong num13_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_86 = (ulong)((num10_86 << 1) + 1uL);
+                        -- num13_57 = (ulong)((num10_57 << 1) + 1uL);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.27\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.27\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.28\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.27\) + to_unsigned(1, 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.28\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.28\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num11_86 >= num13_86) {
-                        -- 	num11_86 = num11_86 - num13_86;
-                        -- 	num10_86 = (ulong)(num10_86 + 1uL);
+                        -- if (num11_57 >= num13_57) {
+                        -- 	num11_57 = num11_57 - num13_57;
+                        -- 	num10_57 = (ulong)(num10_57 + 1uL);
                         -- }
                         -- 
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_31\;
                         -- Clock cycles needed to complete this state (approximation): 0.79635
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_31\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ >= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_86\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ >= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_57\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_33\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_33\.
@@ -3830,10 +3830,10 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_32\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_86 = num12_86 + 1;
+                        -- num12_57 = num12_57 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_86\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.32\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_57\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num12_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.32\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_26\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_32\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_27\;
@@ -3843,20 +3843,20 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num11_86 = num11_86 - num13_86;
-                        -- 	num10_86 = (ulong)(num10_86 + 1uL);
+                        -- 	num11_57 = num11_57 - num13_57;
+                        -- 	num10_57 = (ulong)(num10_57 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_86 = num11_86 - num13_86;
+                        -- num11_57 = num11_57 - num13_57;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ - \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_86\;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.30\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ - \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num13_57\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_86 = (ulong)(num10_86 + 1uL);
+                        -- num10_57 = (ulong)(num10_57 + 1uL);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.31\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\ + to_unsigned(1, 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.31\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.31\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\ + to_unsigned(1, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.31\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_31\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_33\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_32\;
@@ -3865,18 +3865,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_34\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32E2 object78_86;
+                        -- Posit32E2 object51_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object78_86 = new Posit32E2 ((uint)num14_86, true);
+                        -- object51_57 = new Posit32E2 ((uint)num14_57, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object78_86\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object78_86\.\PositBits\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object51_57\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object51_57\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object78_86\;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object51_57\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\, 32);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_54\;
@@ -3885,13 +3885,13 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num14_86 = 2147483647uL;
+                        -- 	num14_57 = 2147483647uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_86 = 2147483647uL;
+                        -- num14_57 = 2147483647uL;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\ := to_unsigned(2147483647, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\ := to_unsigned(2147483647, 64);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_28\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_35\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_34\;
@@ -3901,56 +3901,56 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num15_86;
-                        -- 	num15_86 = num8_86 >> 2;
-                        -- 	ulong num16_86;
-                        -- 	ulong conditional45_86;
-                        -- 	if ((num15_86 >= 0)) {
-                        -- 		conditional45_86 = (~(18446744073709551615uL >> num15_86 + 1));
+                        -- 	int num15_57;
+                        -- 	num15_57 = num8_57 >> 2;
+                        -- 	ulong num16_57;
+                        -- 	ulong conditional27_57;
+                        -- 	if ((num15_57 >= 0)) {
+                        -- 		conditional27_57 = (~(18446744073709551615uL >> num15_57 + 1));
                         -- 	} else {
-                        -- 		conditional45_86 = (9223372036854775808uL >> -num15_86);
+                        -- 		conditional27_57 = (9223372036854775808uL >> -num15_57);
                         -- 	}
-                        -- 	num16_86 = (conditional45_86);
-                        -- 	int num17_86;
-                        -- 	int conditional46_86;
-                        -- 	if ((num15_86 >= 0)) {
-                        -- 		conditional46_86 = (num15_86 + 2);
+                        -- 	num16_57 = (conditional27_57);
+                        -- 	int num17_57;
+                        -- 	int conditional28_57;
+                        -- 	if ((num15_57 >= 0)) {
+                        -- 		conditional28_57 = (num15_57 + 2);
                         -- 	} else {
-                        -- 		conditional46_86 = (1 - num15_86);
+                        -- 		conditional28_57 = (1 - num15_57);
                         -- 	}
-                        -- 	num17_86 = (conditional46_86);
-                        -- 	ulong num18_86;
-                        -- 	num18_86 = (ulong)((long)(num8_86 & 3) << 62) | (((num10_86 << 35) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num19_86;
-                        -- 	num19_86 = num16_86 | (num18_86 >> num17_86);
-                        -- 	num14_86 = num19_86 >> 33;
-                        -- 	if ((num19_86 & 4294967296uL) != 0uL && (num11_86 != 0uL || (num19_86 & 4294967295uL) != 0uL || (num14_86 & 1uL) != 0uL)) {
-                        -- 		num14_86 = (ulong)(num14_86 + 1uL);
+                        -- 	num17_57 = (conditional28_57);
+                        -- 	ulong num18_57;
+                        -- 	num18_57 = (ulong)((long)(num8_57 & 3) << 62) | (((num10_57 << 35) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num19_57;
+                        -- 	num19_57 = num16_57 | (num18_57 >> num17_57);
+                        -- 	num14_57 = num19_57 >> 33;
+                        -- 	if ((num19_57 & 4294967296uL) != 0uL && (num11_57 != 0uL || (num19_57 & 4294967295uL) != 0uL || (num14_57 & 1uL) != 0uL)) {
+                        -- 		num14_57 = (ulong)(num14_57 + 1uL);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num15_86;
+                        -- int num15_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_86 = num8_86 >> 2;
+                        -- num15_57 = num8_57 >> 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_86\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.34\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_57\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.34\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num16_86;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional45_86;
+                        -- ulong num16_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num15_86 >= 0)) {
-                        -- 	conditional45_86 = (~(18446744073709551615uL >> num15_86 + 1));
+                        -- ulong conditional27_57;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num15_57 >= 0)) {
+                        -- 	conditional27_57 = (~(18446744073709551615uL >> num15_57 + 1));
                         -- } else {
-                        -- 	conditional45_86 = (9223372036854775808uL >> -num15_86);
+                        -- 	conditional27_57 = (9223372036854775808uL >> -num15_57);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_38\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_39\.
@@ -3966,23 +3966,23 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_86 = (conditional45_86);
+                        -- num16_57 = (conditional27_57);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional45_86\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional27_57\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num17_86;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional46_86;
+                        -- int num17_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num15_86 >= 0)) {
-                        -- 	conditional46_86 = (num15_86 + 2);
+                        -- int conditional28_57;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num15_57 >= 0)) {
+                        -- 	conditional28_57 = (num15_57 + 2);
                         -- } else {
-                        -- 	conditional46_86 = (1 - num15_86);
+                        -- 	conditional28_57 = (1 - num15_57);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_43\ and ends in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_43\.
@@ -3999,21 +3999,21 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional45_86 = (~(18446744073709551615uL >> num15_86 + 1));
+                        -- 	conditional27_57 = (~(18446744073709551615uL >> num15_57 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional45_86 = (~(18446744073709551615uL >> num15_86 + 1));
+                        -- conditional27_57 = (~(18446744073709551615uL >> num15_57 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\ + to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_39\;
                         -- Clock cycles needed to complete this state (approximation): 0.60015
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_39\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.37\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.36\, 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.2\ := not((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.37\));
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional45_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.2\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional27_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_36\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_39\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\;
@@ -4023,20 +4023,20 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional45_86 = (9223372036854775808uL >> -num15_86);
+                        -- 	conditional27_57 = (9223372036854775808uL >> -num15_57);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional45_86 = (9223372036854775808uL >> -num15_86);
+                        -- conditional27_57 = (9223372036854775808uL >> -num15_57);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\;
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_41\;
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_41\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.38\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.unaryOperationResult.3\, 6) and "111111"))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional45_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.38\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional27_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.38\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_36\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_41\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\;
@@ -4045,18 +4045,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_42\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_86 = (conditional46_86);
+                        -- num17_57 = (conditional28_57);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional46_86\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional28_57\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num18_86;
+                        -- ulong num18_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_86 = (ulong)((long)(num8_86 & 3) << 62) | (((num10_86 << 35) & 9223372036854775807uL) >> 1);
+                        -- num18_57 = (ulong)((long)(num8_57 & 3) << 62) | (((num10_57 << 35) & 9223372036854775807uL) >> 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.42\ := SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_86\ and to_signed(3, 32), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.42\ := SmartResize(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num8_57\ and to_signed(3, 32), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.43\ := SmartResize(unsigned(shift_left((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.42\), to_integer(unsigned(SmartResize(to_signed(62, 32), 6))))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.44\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_86\, to_integer(unsigned(SmartResize(to_signed(35, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.44\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num10_57\, to_integer(unsigned(SmartResize(to_signed(35, 32), 6)))), 64);
                         -- Since the integer literal 9223372036854775807 was out of the VHDL integer range it was substituted with a binary literal (111111111111111111111111111111111111111111111111111111111111111).
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.45\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.44\) and "0111111111111111111111111111111111111111111111111111111111111111";
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_45\;
@@ -4065,14 +4065,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional46_86 = (num15_86 + 2);
+                        -- 	conditional28_57 = (num15_57 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional46_86 = (num15_86 + 2);
+                        -- conditional28_57 = (num15_57 + 2);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\ + to_signed(2, 32);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional46_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.40\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\ + to_signed(2, 32);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional28_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.40\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_43\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_42\;
@@ -4082,14 +4082,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional46_86 = (1 - num15_86);
+                        -- 	conditional28_57 = (1 - num15_57);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional46_86 = (1 - num15_86);
+                        -- conditional28_57 = (1 - num15_57);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_86\;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional46_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.41\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num15_57\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.conditional28_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.41\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_37\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_44\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_42\;
@@ -4099,32 +4099,32 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.46\ := SmartResize(shift_right((\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.45\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.47\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.43\) or (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.46\);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.47\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.47\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num19_86;
+                        -- ulong num19_57;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num19_86 = num16_86 | (num18_86 >> num17_86);
+                        -- num19_57 = num16_57 | (num18_57 >> num17_57);
                         -- 
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_46\;
                         -- Clock cycles needed to complete this state (approximation): 0.6897
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_46\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.48\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_86\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_86\, 64), 6) and "111111"))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.48\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num18_57\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num17_57\, 64), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_47\;
                         -- Clock cycles needed to complete this state (approximation): 0.8055
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_47\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_86\ or (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.48\);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.49\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num16_57\ or (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.48\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.49\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_86 = num19_86 >> 33;
+                        -- num14_57 = num19_57 >> 33;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.50\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_86\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.50\;
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.50\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_57\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.50\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_86 & 4294967296uL) != 0uL && (num11_86 != 0uL || (num19_86 & 4294967295uL) != 0uL || (num14_86 & 1uL) != 0uL)) {
-                        -- 	num14_86 = (ulong)(num14_86 + 1uL);
+                        -- if ((num19_57 & 4294967296uL) != 0uL && (num11_57 != 0uL || (num19_57 & 4294967295uL) != 0uL || (num14_57 & 1uL) != 0uL)) {
+                        -- 	num14_57 = (ulong)(num14_57 + 1uL);
                         -- }
                         -- 
                         -- Since the integer literal 4294967296 was out of the VHDL integer range it was substituted with a binary literal (100000000000000000000000000000000).
@@ -4132,22 +4132,22 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.9195
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_48\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.51\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_86\ and "0000000000000000000000000000000100000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.51\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_57\ and "0000000000000000000000000000000100000000000000000000000000000000";
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.52\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.51\) /= to_unsigned(0, 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_49\;
                         -- Clock cycles needed to complete this state (approximation): 0.6591
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_49\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.53\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_86\ /= to_unsigned(0, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.53\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num11_57\ /= to_unsigned(0, 64);
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.54\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_86\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.54\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num19_57\ and "0000000000000000000000000000000011111111111111111111111111111111";
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_50\;
                         -- Clock cycles needed to complete this state (approximation): 0.6591
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_50\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.55\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.54\) /= to_unsigned(0, 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.56\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.53\ or \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.55\;
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\ and to_unsigned(1, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\ and to_unsigned(1, 64);
                         \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_51\;
                         -- Clock cycles needed to complete this state (approximation): 0.7785
                     when \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_51\ => 
@@ -4178,14 +4178,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num14_86 = (ulong)(num14_86 + 1uL);
+                        -- 	num14_57 = (ulong)(num14_57 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_86 = (ulong)(num14_86 + 1uL);
+                        -- num14_57 = (ulong)(num14_57 + 1uL);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.61\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\ + to_unsigned(1, 64);
-                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_86\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.61\);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.61\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\ + to_unsigned(1, 64);
+                        \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.num14_57\ := (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.binaryOperationResult.61\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_51\.
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_53\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_52\;
@@ -4195,13 +4195,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32E2::.ctor(System.UInt32,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object78_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object51_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.Posit32E2::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_86 = object78_86;
+                            -- return_57 = object51_57;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_86\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object78_86\;
+                            \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.return_57\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0.object51_57\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Exit_86:
+                            -- Exit_57:
                             -- // Ending inlined block of the method Lombiq.Arithmetics.Posit32E2 Lombiq.Arithmetics.Posit32E2::Sqrt(Lombiq.Arithmetics.Posit32E2).
                             -- 
                             \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32E2(SimpleMemory).0._State_3\;
@@ -4225,87 +4225,87 @@ begin
     -- System.Void Hast.Samples.SampleAssembly.PositSqrtCalculator::SqrtPosit32(Hast.Transformer.SimpleMemory.SimpleMemory).0 state machine start
     \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._StateMachine\: process (\Clock\) 
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\: \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._States\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_0\;
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object67\: \Lombiq.Arithmetics.Posit32\;
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object42\: \Lombiq.Arithmetics.Posit32\;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.dataIn.0\: std_logic_vector(31 downto 0) := (others => '0');
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_87\: \Lombiq.Arithmetics.Posit32\;
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_87\: \Lombiq.Arithmetics.Posit32\;
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_58\: \Lombiq.Arithmetics.Posit32\;
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_58\: \Lombiq.Arithmetics.Posit32\;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.0\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.1\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object74_87\: \Lombiq.Arithmetics.Posit32\;
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object47_58\: \Lombiq.Arithmetics.Posit32\;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.2\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.3\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_87\: boolean := false;
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_58\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.4\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional28_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional12_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.0\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.5\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.6\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.7\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.8\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.9\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_87\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional29_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_58\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional13_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.10\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.1\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.11\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.12\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.13\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.14\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.15\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.16\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.17\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.18\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.19\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.20\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.21\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.22\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.23\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.24\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.25\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.26\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.27\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.28\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.29\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.30\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.31\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.32\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.33\: boolean := false;
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.34\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional30_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional14_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.35\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.36\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.37\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.2\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.3\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.38\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_87\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional31_87\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_58\: signed(31 downto 0) := to_signed(0, 32);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional15_58\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.39\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.40\: signed(31 downto 0) := to_signed(0, 32);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.41\: signed(31 downto 0) := to_signed(0, 32);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.42\: signed(63 downto 0) := to_signed(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.43\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.44\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.45\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.46\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.47\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_87\: unsigned(63 downto 0) := to_unsigned(0, 64);
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_58\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.48\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.49\: unsigned(63 downto 0) := to_unsigned(0, 64);
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.50\: unsigned(63 downto 0) := to_unsigned(0, 64);
@@ -4320,7 +4320,7 @@ begin
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.59\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.60\: boolean := false;
         Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.61\: unsigned(63 downto 0) := to_unsigned(0, 64);
-        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object75_87\: \Lombiq.Arithmetics.Posit32\;
+        Variable \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object48_58\: \Lombiq.Arithmetics.Posit32\;
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -4338,79 +4338,79 @@ begin
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.0\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.1\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.2\ := false;
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_87\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_58\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.3\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_87\ := false;
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_58\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.4\ := false;
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_87\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional28_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_58\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional12_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.0\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.5\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.6\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.7\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.8\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.9\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_87\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional29_87\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_58\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional13_58\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.10\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.1\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.11\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.12\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.13\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.14\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.15\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_87\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_58\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.17\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.18\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.19\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.20\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_87\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_58\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.21\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.22\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.23\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.24\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.25\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.26\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.27\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.28\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.29\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.30\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.31\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.32\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.33\ := false;
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.34\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_87\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional30_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_58\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional14_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.35\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.36\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.37\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.2\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.3\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.38\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_87\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional31_87\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_58\ := to_signed(0, 32);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional15_58\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.39\ := false;
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.40\ := to_signed(0, 32);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.41\ := to_signed(0, 32);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.42\ := to_signed(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.43\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.44\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.45\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.46\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.47\ := to_unsigned(0, 64);
-                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_87\ := to_unsigned(0, 64);
+                \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_58\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.48\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.49\ := to_unsigned(0, 64);
                 \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.50\ := to_unsigned(0, 64);
@@ -4446,15 +4446,15 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_2\ => 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object67;
+                        -- Posit32 object42;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object67 = new Posit32 (memory.ReadUInt32 (0), true);
+                        -- object42 = new Posit32 (memory.ReadUInt32 (0), true);
                         -- // Starting inlined block of the method Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object67\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object67\.\PositBits\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object42\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object42\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Begin SimpleMemory read.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(0, 32);
@@ -4462,14 +4462,14 @@ begin
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_4\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_3\ => 
-                        -- State for the label Exit_87.
+                        -- State for the label Exit_58.
                         -- The following section was transformed from the .NET statement below:
-                        -- memory.WriteUInt32 (1, return_87.PositBits);
+                        -- memory.WriteUInt32 (1, return_58.PositBits);
                         -- 
                         -- Begin SimpleMemory write.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.SimpleMemory.CellIndex\ <= to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.SimpleMemory.WriteEnable\ <= true;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_87\.\PositBits\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.SimpleMemory.DataOut\ <= ConvertUInt32ToStdLogicVector(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_58\.\PositBits\);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_55\;
                         -- Clock cycles needed to complete this state (approximation): 0
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_4\ => 
@@ -4479,7 +4479,7 @@ begin
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.SimpleMemory.ReadEnable\ <= false;
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.dataIn.0\ := \DataIn\;
                             -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object67\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object42\;
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= ConvertStdLogicVectorToUInt32(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.dataIn.0\);
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -4490,27 +4490,27 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object67\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object42\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32 number_87;
+                            -- Posit32 number_58;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- number_87 = object67;
+                            -- number_58 = object42;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object67\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object42\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Posit32 return_87;
+                            -- Posit32 return_58;
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- if ((long)((number_87.PositBits & 0x80000000u)) != 0L) {
-                            -- 	Posit32 object74_87;
-                            -- 	object74_87 = new Posit32 (2147483648u, true);
-                            -- 	return_87 = object74_87;
-                            -- 	goto Exit_87;
+                            -- if ((long)((number_58.PositBits & 0x80000000u)) != 0L) {
+                            -- 	Posit32 object47_58;
+                            -- 	object47_58 = new Posit32 (2147483648u, true);
+                            -- 	return_58 = object47_58;
+                            -- 	goto Exit_58;
                             -- }
                             -- 
                             -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_87\.\PositBits\ and "10000000000000000000000000000000", 64));
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.0\ := signed(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_58\.\PositBits\ and "10000000000000000000000000000000", 64));
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.1\ := signed(SmartResize(((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.0\)), 64)) /= to_signed(0, 64);
 
                             -- This if-else was transformed from a .NET if-else. It spans across multiple states:
@@ -4528,12 +4528,12 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_6\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((long)(number_87.PositBits) == 0L) {
-                        -- 	return_87 = number_87;
-                        -- 	goto Exit_87;
+                        -- if ((long)(number_58.PositBits) == 0L) {
+                        -- 	return_58 = number_58;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_87\.\PositBits\), 64)) = to_signed(0, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.2\ := signed(SmartResize((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_58\.\PositBits\), 64)) = to_signed(0, 64);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_11\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_12\.
@@ -4550,25 +4550,25 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_5\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	Posit32 object74_87;
-                        -- 	object74_87 = new Posit32 (2147483648u, true);
-                        -- 	return_87 = object74_87;
-                        -- 	goto Exit_87;
+                        -- 	Posit32 object47_58;
+                        -- 	object47_58 = new Posit32 (2147483648u, true);
+                        -- 	return_58 = object47_58;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object74_87;
+                        -- Posit32 object47_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object74_87 = new Posit32 (2147483648u, true);
+                        -- object47_58 = new Posit32 (2147483648u, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object74_87\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object74_87\.\PositBits\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object47_58\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object47_58\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Since the integer literal 2147483648 was out of the VHDL integer range it was substituted with a binary literal (10000000000000000000000000000000).
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object74_87\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object47_58\;
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= "10000000000000000000000000000000";
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
@@ -4578,13 +4578,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object74_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object47_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_87 = object74_87;
+                            -- return_58 = object47_58;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object74_87\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object47_58\;
                             -- The following section was transformed from the .NET statement below:
-                            -- goto Exit_87;
+                            -- goto Exit_58;
                             -- 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_3\;
                         end if;
@@ -4598,40 +4598,40 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_10\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num_87;
+                        -- ulong num_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num_87 = number_87.PositBits;
+                        -- num_58 = number_58.PositBits;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_87\ := SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_87\.\PositBits\, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_58\ := SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_58\.\PositBits\, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num2_87;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num2_87 = num_87 << 33;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.3\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_87\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.3\;
-                        -- The following section was transformed from the .NET statement below:
-                        -- bool flag_87;
+                        -- ulong num2_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- flag_87 = num2_87 >= 9223372036854775808uL;
+                        -- num2_58 = num_58 << 33;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.3\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num_58\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.3\;
+                        -- The following section was transformed from the .NET statement below:
+                        -- bool flag_58;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- flag_58 = num2_58 >= 9223372036854775808uL;
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\ >= "1000000000000000000000000000000000000000000000000000000000000000";
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.4\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.4\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\ >= "1000000000000000000000000000000000000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.4\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num3_87;
+                        -- ulong num3_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional28_87;
+                        -- ulong conditional12_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_87) {
-                        -- 	conditional28_87 = (~num2_87);
+                        -- if (flag_58) {
+                        -- 	conditional12_58 = (~num2_58);
                         -- } else {
-                        -- 	conditional28_87 = num2_87;
+                        -- 	conditional12_58 = num2_58;
                         -- }
                         -- 
 
@@ -4640,7 +4640,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_15\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_15\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\.
 
-                        if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_87\) then 
+                        if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_58\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_14\;
                         else 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_15\;
@@ -4650,16 +4650,16 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_6\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	return_87 = number_87;
-                        -- 	goto Exit_87;
+                        -- 	return_58 = number_58;
+                        -- 	goto Exit_58;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- return_87 = number_87;
+                        -- return_58 = number_58;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_87\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.number_58\;
                         -- The following section was transformed from the .NET statement below:
-                        -- goto Exit_87;
+                        -- goto Exit_58;
                         -- 
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_3\;
                         -- Clock cycles needed to complete this state (approximation): 0
@@ -4672,20 +4672,20 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num3_87 = (conditional28_87);
+                        -- num3_58 = (conditional12_58);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional28_87\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional12_58\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num4_87;
+                        -- int num4_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num4_87 = 0;
+                        -- num4_58 = 0;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\ := to_signed(0, 32);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num3_87 < 9223372036854775808uL) {
-                        -- 	num3_87 = num3_87 << 1;
-                        -- 	num4_87 = num4_87 + 1;
+                        -- while (num3_58 < 9223372036854775808uL) {
+                        -- 	num3_58 = num3_58 << 1;
+                        -- 	num4_58 = num4_58 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -4695,14 +4695,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional28_87 = (~num2_87);
+                        -- 	conditional12_58 = (~num2_58);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional28_87 = (~num2_87);
+                        -- conditional12_58 = (~num2_58);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional28_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.0\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.0\ := not(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional12_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.0\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_14\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\;
@@ -4712,13 +4712,13 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_10\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional28_87 = num2_87;
+                        -- 	conditional12_58 = num2_58;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional28_87 = num2_87;
+                        -- conditional12_58 = num2_58;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional28_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional12_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\;
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_10\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_15\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\;
@@ -4728,21 +4728,21 @@ begin
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\.
                         -- The while loop's condition:
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_87\ < "1000000000000000000000000000000000000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.5\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_58\ < "1000000000000000000000000000000000000000000000000000000000000000";
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.5\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num3_87 = num3_87 << 1;
-                            -- 	num4_87 = num4_87 + 1;
+                            -- 	num3_58 = num3_58 << 1;
+                            -- 	num4_58 = num4_58 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num3_87 = num3_87 << 1;
+                            -- num3_58 = num3_58 << 1;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.6\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_87\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.6\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.6\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_58\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num3_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.6\;
                             -- The following section was transformed from the .NET statement below:
-                            -- num4_87 = num4_87 + 1;
+                            -- num4_58 = num4_58 + 1;
                             -- 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_18\;
                         else 
@@ -4752,18 +4752,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_17\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num5_87;
+                        -- ulong num5_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num5_87 = num2_87 << num4_87 + 1;
+                        -- num5_58 = num2_58 << num4_58 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.8\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\ + to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\;
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_18\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.7\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.7\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.7\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_13\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_18\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_16\;
@@ -4771,19 +4771,19 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.9\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_87\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.8\, 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.9\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.9\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num2_58\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.8\, 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.9\;
                         -- The following section was transformed from the .NET statement below:
-                        -- int num6_87;
+                        -- int num6_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int conditional29_87;
+                        -- int conditional13_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (flag_87) {
-                        -- 	conditional29_87 = (num4_87 - 1);
+                        -- if (flag_58) {
+                        -- 	conditional13_58 = (num4_58 - 1);
                         -- } else {
-                        -- 	conditional29_87 = (-num4_87);
+                        -- 	conditional13_58 = (-num4_58);
                         -- }
                         -- 
 
@@ -4792,7 +4792,7 @@ begin
                         --     * The false branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_22\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_22\.
                         --     * Execution after either branch will continue in the following state: \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_20\.
 
-                        if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_87\) then 
+                        if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.flag_58\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_21\;
                         else 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_22\;
@@ -4801,24 +4801,24 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_20\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num6_87 = ((conditional29_87) << 2) + (int)(num5_87 >> 62);
+                        -- num6_58 = ((conditional13_58) << 2) + (int)(num5_58 >> 62);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional29_87\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.12\ := signed(SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_87\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.11\ := shift_left((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional13_58\), to_integer(unsigned(SmartResize(to_signed(2, 32), 5))));
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.12\ := signed(SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_58\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 32));
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_23\;
                         -- Clock cycles needed to complete this state (approximation): 0.74775
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_21\ => 
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional29_87 = (num4_87 - 1);
+                        -- 	conditional13_58 = (num4_58 - 1);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional29_87 = (num4_87 - 1);
+                        -- conditional13_58 = (num4_58 - 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\ - to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional29_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.10\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.10\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\ - to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional13_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.10\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_21\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_20\;
@@ -4828,14 +4828,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional29_87 = (-num4_87);
+                        -- 	conditional13_58 = (-num4_58);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional29_87 = (-num4_87);
+                        -- conditional13_58 = (-num4_58);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_87\;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional29_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.1\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.1\ := -\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num4_58\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional13_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.1\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_19\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_22\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_20\;
@@ -4844,36 +4844,36 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_23\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.13\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.11\) + (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.12\);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.13\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.13\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num7_87;
+                        -- ulong num7_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num7_87 = (ulong)(1073741824uL | (num5_87 << 2 >> 34));
+                        -- num7_58 = (ulong)(1073741824uL | (num5_58 << 2 >> 34));
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.14\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.14\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num5_58\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.15\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.14\, to_integer(unsigned(SmartResize(to_signed(34, 32), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_24\;
                         -- Clock cycles needed to complete this state (approximation): 0.984
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_24\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.16\ := to_unsigned(1073741824, 64) or (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.15\);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.16\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.16\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num8_87;
+                        -- int num8_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num8_87 = num6_87 >> 1;
+                        -- num8_58 = num6_58 >> 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_87\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.17\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.17\ := shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_58\, to_integer(unsigned(SmartResize(to_signed(1, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.17\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num9_87;
+                        -- ulong num9_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_87 = num7_87 << 32 + (num6_87 & 1);
+                        -- num9_58 = num7_58 << 32 + (num6_58 & 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_87\ and to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.18\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num6_58\ and to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_25\;
                         -- Clock cycles needed to complete this state (approximation): 0.6405
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_25\ => 
@@ -4883,41 +4883,41 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.3981
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_26\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.20\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_87\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.19\, 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.20\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.20\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num7_58\, to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.19\, 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.20\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num10_87;
+                        -- ulong num10_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_87 = 0uL;
+                        -- num10_58 = 0uL;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\ := to_unsigned(0, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\ := to_unsigned(0, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num11_87;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- num11_87 = 0uL;
-                        -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ := to_unsigned(0, 64);
-                        -- The following section was transformed from the .NET statement below:
-                        -- int num12_87;
+                        -- ulong num11_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_87 = 0;
+                        -- num11_58 = 0uL;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_87\ := to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ := to_unsigned(0, 64);
                         -- The following section was transformed from the .NET statement below:
-                        -- while (num12_87 < 29) {
-                        -- 	num11_87 = (num11_87 << 2) | (num9_87 >> 62);
-                        -- 	num9_87 = num9_87 << 2;
-                        -- 	num10_87 = num10_87 << 1;
-                        -- 	ulong num13_87;
-                        -- 	num13_87 = (ulong)((num10_87 << 1) + 1uL);
-                        -- 	if (num11_87 >= num13_87) {
-                        -- 		num11_87 = num11_87 - num13_87;
-                        -- 		num10_87 = (ulong)(num10_87 + 1uL);
+                        -- int num12_58;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- num12_58 = 0;
+                        -- 
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_58\ := to_signed(0, 32);
+                        -- The following section was transformed from the .NET statement below:
+                        -- while (num12_58 < 29) {
+                        -- 	num11_58 = (num11_58 << 2) | (num9_58 >> 62);
+                        -- 	num9_58 = num9_58 << 2;
+                        -- 	num10_58 = num10_58 << 1;
+                        -- 	ulong num13_58;
+                        -- 	num13_58 = (ulong)((num10_58 << 1) + 1uL);
+                        -- 	if (num11_58 >= num13_58) {
+                        -- 		num11_58 = num11_58 - num13_58;
+                        -- 		num10_58 = (ulong)(num10_58 + 1uL);
                         -- 	}
-                        -- 	num12_87 = num12_87 + 1;
+                        -- 	num12_58 = num12_58 + 1;
                         -- }
                         -- 
                         -- Starting a while loop.
@@ -4926,26 +4926,26 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_27\ => 
                         -- Repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_26\.
                         -- The while loop's condition:
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_87\ < to_signed(29, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.21\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_58\ < to_signed(29, 32);
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.21\) then 
                             -- The following section was transformed from the .NET statement below:
                             -- {
-                            -- 	num11_87 = (num11_87 << 2) | (num9_87 >> 62);
-                            -- 	num9_87 = num9_87 << 2;
-                            -- 	num10_87 = num10_87 << 1;
-                            -- 	ulong num13_87;
-                            -- 	num13_87 = (ulong)((num10_87 << 1) + 1uL);
-                            -- 	if (num11_87 >= num13_87) {
-                            -- 		num11_87 = num11_87 - num13_87;
-                            -- 		num10_87 = (ulong)(num10_87 + 1uL);
+                            -- 	num11_58 = (num11_58 << 2) | (num9_58 >> 62);
+                            -- 	num9_58 = num9_58 << 2;
+                            -- 	num10_58 = num10_58 << 1;
+                            -- 	ulong num13_58;
+                            -- 	num13_58 = (ulong)((num10_58 << 1) + 1uL);
+                            -- 	if (num11_58 >= num13_58) {
+                            -- 		num11_58 = num11_58 - num13_58;
+                            -- 		num10_58 = (ulong)(num10_58 + 1uL);
                             -- 	}
-                            -- 	num12_87 = num12_87 + 1;
+                            -- 	num12_58 = num12_58 + 1;
                             -- }
                             -- 
                             -- The following section was transformed from the .NET statement below:
-                            -- num11_87 = (num11_87 << 2) | (num9_87 >> 62);
+                            -- num11_58 = (num11_58 << 2) | (num9_58 >> 62);
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.22\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.22\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_29\;
                         else 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_28\;
@@ -4954,41 +4954,41 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_28\ => 
                         -- State after the while loop which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_26\.
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num14_87;
+                        -- ulong num14_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num8_87 >= 120) {
-                        -- 	num14_87 = 2147483647uL;
+                        -- if (num8_58 >= 120) {
+                        -- 	num14_58 = 2147483647uL;
                         -- } else {
-                        -- 	int num15_87;
-                        -- 	num15_87 = num8_87 >> 2;
-                        -- 	ulong num16_87;
-                        -- 	ulong conditional30_87;
-                        -- 	if ((num15_87 >= 0)) {
-                        -- 		conditional30_87 = (~(18446744073709551615uL >> num15_87 + 1));
+                        -- 	int num15_58;
+                        -- 	num15_58 = num8_58 >> 2;
+                        -- 	ulong num16_58;
+                        -- 	ulong conditional14_58;
+                        -- 	if ((num15_58 >= 0)) {
+                        -- 		conditional14_58 = (~(18446744073709551615uL >> num15_58 + 1));
                         -- 	} else {
-                        -- 		conditional30_87 = (9223372036854775808uL >> -num15_87);
+                        -- 		conditional14_58 = (9223372036854775808uL >> -num15_58);
                         -- 	}
-                        -- 	num16_87 = (conditional30_87);
-                        -- 	int num17_87;
-                        -- 	int conditional31_87;
-                        -- 	if ((num15_87 >= 0)) {
-                        -- 		conditional31_87 = (num15_87 + 2);
+                        -- 	num16_58 = (conditional14_58);
+                        -- 	int num17_58;
+                        -- 	int conditional15_58;
+                        -- 	if ((num15_58 >= 0)) {
+                        -- 		conditional15_58 = (num15_58 + 2);
                         -- 	} else {
-                        -- 		conditional31_87 = (1 - num15_87);
+                        -- 		conditional15_58 = (1 - num15_58);
                         -- 	}
-                        -- 	num17_87 = (conditional31_87);
-                        -- 	ulong num18_87;
-                        -- 	num18_87 = (ulong)((long)(num8_87 & 3) << 62) | (((num10_87 << 35) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num19_87;
-                        -- 	num19_87 = num16_87 | (num18_87 >> num17_87);
-                        -- 	num14_87 = num19_87 >> 33;
-                        -- 	if ((num19_87 & 4294967296uL) != 0uL && (num11_87 != 0uL || (num19_87 & 4294967295uL) != 0uL || (num14_87 & 1uL) != 0uL)) {
-                        -- 		num14_87 = (ulong)(num14_87 + 1uL);
+                        -- 	num17_58 = (conditional15_58);
+                        -- 	ulong num18_58;
+                        -- 	num18_58 = (ulong)((long)(num8_58 & 3) << 62) | (((num10_58 << 35) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num19_58;
+                        -- 	num19_58 = num16_58 | (num18_58 >> num17_58);
+                        -- 	num14_58 = num19_58 >> 33;
+                        -- 	if ((num19_58 & 4294967296uL) != 0uL && (num11_58 != 0uL || (num19_58 & 4294967295uL) != 0uL || (num14_58 & 1uL) != 0uL)) {
+                        -- 		num14_58 = (ulong)(num14_58 + 1uL);
                         -- 	}
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_87\ >= to_signed(120, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.33\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_58\ >= to_signed(120, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_35\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_35\.
@@ -5003,43 +5003,43 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.4818
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_29\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.23\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_87\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.23\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_58\, to_integer(unsigned(SmartResize(to_signed(62, 32), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.24\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.22\) or (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.23\);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.24\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.24\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num9_87 = num9_87 << 2;
+                        -- num9_58 = num9_58 << 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.25\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.25\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.25\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_58\, to_integer(unsigned(SmartResize(to_signed(2, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num9_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.25\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_87 = num10_87 << 1;
+                        -- num10_58 = num10_58 << 1;
                         -- 
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_30\;
                         -- Clock cycles needed to complete this state (approximation): 0.9945
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_30\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.26\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.26\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.26\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.26\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num13_87;
+                        -- ulong num13_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num13_87 = (ulong)((num10_87 << 1) + 1uL);
+                        -- num13_58 = (ulong)((num10_58 << 1) + 1uL);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.27\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.27\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\, to_integer(unsigned(SmartResize(to_signed(1, 32), 6)))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.28\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.27\) + to_unsigned(1, 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.28\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.28\);
                         -- The following section was transformed from the .NET statement below:
-                        -- if (num11_87 >= num13_87) {
-                        -- 	num11_87 = num11_87 - num13_87;
-                        -- 	num10_87 = (ulong)(num10_87 + 1uL);
+                        -- if (num11_58 >= num13_58) {
+                        -- 	num11_58 = num11_58 - num13_58;
+                        -- 	num10_58 = (ulong)(num10_58 + 1uL);
                         -- }
                         -- 
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_31\;
                         -- Clock cycles needed to complete this state (approximation): 0.79635
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_31\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ >= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_87\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.29\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ >= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_58\;
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_33\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_33\.
@@ -5055,10 +5055,10 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_32\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num12_87 = num12_87 + 1;
+                        -- num12_58 = num12_58 + 1;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_87\ + to_signed(1, 32);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.32\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.32\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_58\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num12_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.32\;
                         -- Returning to the repeated state of the while loop which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_26\ if the loop wasn't exited with a state change.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_32\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_27\;
@@ -5068,20 +5068,20 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_31\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num11_87 = num11_87 - num13_87;
-                        -- 	num10_87 = (ulong)(num10_87 + 1uL);
+                        -- 	num11_58 = num11_58 - num13_58;
+                        -- 	num10_58 = (ulong)(num10_58 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num11_87 = num11_87 - num13_87;
+                        -- num11_58 = num11_58 - num13_58;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ - \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_87\;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.30\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.30\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ - \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num13_58\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.30\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num10_87 = (ulong)(num10_87 + 1uL);
+                        -- num10_58 = (ulong)(num10_58 + 1uL);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.31\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\ + to_unsigned(1, 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.31\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.31\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\ + to_unsigned(1, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.31\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_31\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_33\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_32\;
@@ -5090,18 +5090,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_34\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
-                        -- Posit32 object75_87;
+                        -- Posit32 object48_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- object75_87 = new Posit32 ((uint)num14_87, true);
+                        -- object48_58 = new Posit32 ((uint)num14_58, true);
                         -- 
                         -- Initializing record fields to their defaults.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object75_87\.\IsNull\ := false;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object75_87\.\PositBits\ := to_unsigned(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object48_58\.\IsNull\ := false;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object48_58\.\PositBits\ := to_unsigned(0, 32);
                         -- Invoking the target's constructor.
                         -- Starting state machine invocation for the following method: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object75_87\;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.Out.0\ <= \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object48_58\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).bits.parameter.Out.0\ <= SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\, 32);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).fromBitMask.parameter.Out.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= true;
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_54\;
@@ -5110,13 +5110,13 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num14_87 = 2147483647uL;
+                        -- 	num14_58 = 2147483647uL;
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_87 = 2147483647uL;
+                        -- num14_58 = 2147483647uL;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\ := to_unsigned(2147483647, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\ := to_unsigned(2147483647, 64);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_28\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_35\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_34\;
@@ -5126,56 +5126,56 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_28\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	int num15_87;
-                        -- 	num15_87 = num8_87 >> 2;
-                        -- 	ulong num16_87;
-                        -- 	ulong conditional30_87;
-                        -- 	if ((num15_87 >= 0)) {
-                        -- 		conditional30_87 = (~(18446744073709551615uL >> num15_87 + 1));
+                        -- 	int num15_58;
+                        -- 	num15_58 = num8_58 >> 2;
+                        -- 	ulong num16_58;
+                        -- 	ulong conditional14_58;
+                        -- 	if ((num15_58 >= 0)) {
+                        -- 		conditional14_58 = (~(18446744073709551615uL >> num15_58 + 1));
                         -- 	} else {
-                        -- 		conditional30_87 = (9223372036854775808uL >> -num15_87);
+                        -- 		conditional14_58 = (9223372036854775808uL >> -num15_58);
                         -- 	}
-                        -- 	num16_87 = (conditional30_87);
-                        -- 	int num17_87;
-                        -- 	int conditional31_87;
-                        -- 	if ((num15_87 >= 0)) {
-                        -- 		conditional31_87 = (num15_87 + 2);
+                        -- 	num16_58 = (conditional14_58);
+                        -- 	int num17_58;
+                        -- 	int conditional15_58;
+                        -- 	if ((num15_58 >= 0)) {
+                        -- 		conditional15_58 = (num15_58 + 2);
                         -- 	} else {
-                        -- 		conditional31_87 = (1 - num15_87);
+                        -- 		conditional15_58 = (1 - num15_58);
                         -- 	}
-                        -- 	num17_87 = (conditional31_87);
-                        -- 	ulong num18_87;
-                        -- 	num18_87 = (ulong)((long)(num8_87 & 3) << 62) | (((num10_87 << 35) & 9223372036854775807uL) >> 1);
-                        -- 	ulong num19_87;
-                        -- 	num19_87 = num16_87 | (num18_87 >> num17_87);
-                        -- 	num14_87 = num19_87 >> 33;
-                        -- 	if ((num19_87 & 4294967296uL) != 0uL && (num11_87 != 0uL || (num19_87 & 4294967295uL) != 0uL || (num14_87 & 1uL) != 0uL)) {
-                        -- 		num14_87 = (ulong)(num14_87 + 1uL);
+                        -- 	num17_58 = (conditional15_58);
+                        -- 	ulong num18_58;
+                        -- 	num18_58 = (ulong)((long)(num8_58 & 3) << 62) | (((num10_58 << 35) & 9223372036854775807uL) >> 1);
+                        -- 	ulong num19_58;
+                        -- 	num19_58 = num16_58 | (num18_58 >> num17_58);
+                        -- 	num14_58 = num19_58 >> 33;
+                        -- 	if ((num19_58 & 4294967296uL) != 0uL && (num11_58 != 0uL || (num19_58 & 4294967295uL) != 0uL || (num14_58 & 1uL) != 0uL)) {
+                        -- 		num14_58 = (ulong)(num14_58 + 1uL);
                         -- 	}
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- int num15_87;
+                        -- int num15_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num15_87 = num8_87 >> 2;
+                        -- num15_58 = num8_58 >> 2;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_87\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.34\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.34\ := shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_58\, to_integer(unsigned(SmartResize(to_signed(2, 32), 5) and "11111")));
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.34\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num16_87;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- ulong conditional30_87;
+                        -- ulong num16_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num15_87 >= 0)) {
-                        -- 	conditional30_87 = (~(18446744073709551615uL >> num15_87 + 1));
+                        -- ulong conditional14_58;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num15_58 >= 0)) {
+                        -- 	conditional14_58 = (~(18446744073709551615uL >> num15_58 + 1));
                         -- } else {
-                        -- 	conditional30_87 = (9223372036854775808uL >> -num15_87);
+                        -- 	conditional14_58 = (9223372036854775808uL >> -num15_58);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.35\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_38\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_39\.
@@ -5191,23 +5191,23 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num16_87 = (conditional30_87);
+                        -- num16_58 = (conditional14_58);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional30_87\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional14_58\);
                         -- The following section was transformed from the .NET statement below:
-                        -- int num17_87;
-                        -- 
-                        -- The following section was transformed from the .NET statement below:
-                        -- int conditional31_87;
+                        -- int num17_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num15_87 >= 0)) {
-                        -- 	conditional31_87 = (num15_87 + 2);
+                        -- int conditional15_58;
+                        -- 
+                        -- The following section was transformed from the .NET statement below:
+                        -- if ((num15_58 >= 0)) {
+                        -- 	conditional15_58 = (num15_58 + 2);
                         -- } else {
-                        -- 	conditional31_87 = (1 - num15_87);
+                        -- 	conditional15_58 = (1 - num15_58);
                         -- }
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\ >= to_signed(0, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.39\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\ >= to_signed(0, 32);
 
                         -- This if-else was transformed from a .NET if-else. It spans across multiple states:
                         --     * The true branch starts in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_43\ and ends in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_43\.
@@ -5224,21 +5224,21 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional30_87 = (~(18446744073709551615uL >> num15_87 + 1));
+                        -- 	conditional14_58 = (~(18446744073709551615uL >> num15_58 + 1));
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional30_87 = (~(18446744073709551615uL >> num15_87 + 1));
+                        -- conditional14_58 = (~(18446744073709551615uL >> num15_58 + 1));
                         -- 
                         -- Since the integer literal 18446744073709551615 was out of the VHDL integer range it was substituted with a binary literal (1111111111111111111111111111111111111111111111111111111111111111).
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\ + to_signed(1, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.36\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\ + to_signed(1, 32);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_39\;
                         -- Clock cycles needed to complete this state (approximation): 0.60015
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_39\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.37\ := SmartResize(shift_right("1111111111111111111111111111111111111111111111111111111111111111", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.36\, 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.2\ := not((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.37\));
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional30_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.2\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional14_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.2\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_36\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_39\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\;
@@ -5248,20 +5248,20 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_36\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional30_87 = (9223372036854775808uL >> -num15_87);
+                        -- 	conditional14_58 = (9223372036854775808uL >> -num15_58);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional30_87 = (9223372036854775808uL >> -num15_87);
+                        -- conditional14_58 = (9223372036854775808uL >> -num15_58);
                         -- 
                         -- Since the integer literal 9223372036854775808 was out of the VHDL integer range it was substituted with a binary literal (1000000000000000000000000000000000000000000000000000000000000000).
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.3\ := -\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\;
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_41\;
                         -- Clock cycles needed to complete this state (approximation): 0.3369
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_41\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.38\ := SmartResize(shift_right("1000000000000000000000000000000000000000000000000000000000000000", to_integer(unsigned(SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.unaryOperationResult.3\, 6) and "111111"))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional30_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.38\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional14_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.38\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_36\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_41\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\;
@@ -5270,18 +5270,18 @@ begin
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_42\ => 
                         -- State after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\.
                         -- The following section was transformed from the .NET statement below:
-                        -- num17_87 = (conditional31_87);
+                        -- num17_58 = (conditional15_58);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional31_87\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional15_58\);
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num18_87;
+                        -- ulong num18_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num18_87 = (ulong)((long)(num8_87 & 3) << 62) | (((num10_87 << 35) & 9223372036854775807uL) >> 1);
+                        -- num18_58 = (ulong)((long)(num8_58 & 3) << 62) | (((num10_58 << 35) & 9223372036854775807uL) >> 1);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.42\ := SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_87\ and to_signed(3, 32), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.42\ := SmartResize(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num8_58\ and to_signed(3, 32), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.43\ := SmartResize(unsigned(shift_left((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.42\), to_integer(unsigned(SmartResize(to_signed(62, 32), 6))))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.44\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_87\, to_integer(unsigned(SmartResize(to_signed(35, 32), 6)))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.44\ := SmartResize(shift_left(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num10_58\, to_integer(unsigned(SmartResize(to_signed(35, 32), 6)))), 64);
                         -- Since the integer literal 9223372036854775807 was out of the VHDL integer range it was substituted with a binary literal (111111111111111111111111111111111111111111111111111111111111111).
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.45\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.44\) and "0111111111111111111111111111111111111111111111111111111111111111";
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_45\;
@@ -5290,14 +5290,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional31_87 = (num15_87 + 2);
+                        -- 	conditional15_58 = (num15_58 + 2);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional31_87 = (num15_87 + 2);
+                        -- conditional15_58 = (num15_58 + 2);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\ + to_signed(2, 32);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional31_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.40\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.40\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\ + to_signed(2, 32);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional15_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.40\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_43\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_42\;
@@ -5307,14 +5307,14 @@ begin
                         -- False branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	conditional31_87 = (1 - num15_87);
+                        -- 	conditional15_58 = (1 - num15_58);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional31_87 = (1 - num15_87);
+                        -- conditional15_58 = (1 - num15_58);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_87\;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional31_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.41\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.41\ := to_signed(1, 32) - \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num15_58\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.conditional15_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.41\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_37\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_44\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_42\;
@@ -5324,32 +5324,32 @@ begin
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.46\ := SmartResize(shift_right((\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.45\), to_integer(unsigned(SmartResize(to_signed(1, 32), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.47\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.43\) or (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.46\);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.47\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.47\;
                         -- The following section was transformed from the .NET statement below:
-                        -- ulong num19_87;
+                        -- ulong num19_58;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num19_87 = num16_87 | (num18_87 >> num17_87);
+                        -- num19_58 = num16_58 | (num18_58 >> num17_58);
                         -- 
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_46\;
                         -- Clock cycles needed to complete this state (approximation): 0.6897
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_46\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.48\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_87\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_87\, 64), 6) and "111111"))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.48\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num18_58\, to_integer(unsigned(SmartResize(ToUnsignedAndExpand(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num17_58\, 64), 6) and "111111"))), 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_47\;
                         -- Clock cycles needed to complete this state (approximation): 0.8055
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_47\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_87\ or (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.48\);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.49\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.49\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num16_58\ or (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.48\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.49\;
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_87 = num19_87 >> 33;
+                        -- num14_58 = num19_58 >> 33;
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.50\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_87\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.50\;
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.50\ := SmartResize(shift_right(\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_58\, to_integer(unsigned(SmartResize(to_signed(33, 32), 6) and "111111"))), 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.50\;
                         -- The following section was transformed from the .NET statement below:
-                        -- if ((num19_87 & 4294967296uL) != 0uL && (num11_87 != 0uL || (num19_87 & 4294967295uL) != 0uL || (num14_87 & 1uL) != 0uL)) {
-                        -- 	num14_87 = (ulong)(num14_87 + 1uL);
+                        -- if ((num19_58 & 4294967296uL) != 0uL && (num11_58 != 0uL || (num19_58 & 4294967295uL) != 0uL || (num14_58 & 1uL) != 0uL)) {
+                        -- 	num14_58 = (ulong)(num14_58 + 1uL);
                         -- }
                         -- 
                         -- Since the integer literal 4294967296 was out of the VHDL integer range it was substituted with a binary literal (100000000000000000000000000000000).
@@ -5357,22 +5357,22 @@ begin
                         -- Clock cycles needed to complete this state (approximation): 0.9195
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_48\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.51\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_87\ and "0000000000000000000000000000000100000000000000000000000000000000";
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.51\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_58\ and "0000000000000000000000000000000100000000000000000000000000000000";
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.52\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.51\) /= to_unsigned(0, 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_49\;
                         -- Clock cycles needed to complete this state (approximation): 0.6591
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_49\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.53\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_87\ /= to_unsigned(0, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.53\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num11_58\ /= to_unsigned(0, 64);
                         -- Since the integer literal 4294967295 was out of the VHDL integer range it was substituted with a binary literal (11111111111111111111111111111111).
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.54\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_87\ and "0000000000000000000000000000000011111111111111111111111111111111";
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.54\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num19_58\ and "0000000000000000000000000000000011111111111111111111111111111111";
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_50\;
                         -- Clock cycles needed to complete this state (approximation): 0.6591
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_50\ => 
                         -- This state was added because the previous state would go over one clock cycle with any more operations.
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.55\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.54\) /= to_unsigned(0, 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.56\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.53\ or \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.55\;
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.57\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\ and to_unsigned(1, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.57\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\ and to_unsigned(1, 64);
                         \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_51\;
                         -- Clock cycles needed to complete this state (approximation): 0.7785
                     when \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_51\ => 
@@ -5403,14 +5403,14 @@ begin
                         -- True branch of the if-else started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_51\.
                         -- The following section was transformed from the .NET statement below:
                         -- {
-                        -- 	num14_87 = (ulong)(num14_87 + 1uL);
+                        -- 	num14_58 = (ulong)(num14_58 + 1uL);
                         -- }
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- num14_87 = (ulong)(num14_87 + 1uL);
+                        -- num14_58 = (ulong)(num14_58 + 1uL);
                         -- 
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.61\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\ + to_unsigned(1, 64);
-                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_87\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.61\);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.61\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\ + to_unsigned(1, 64);
+                        \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.num14_58\ := (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.binaryOperationResult.61\);
                         -- Going to the state after the if-else which was started in state \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_51\.
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_53\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_52\;
@@ -5420,13 +5420,13 @@ begin
                         -- Waiting for the state machine invocation of the following method to finish: System.Void Lombiq.Arithmetics.Posit32::.ctor(System.UInt32,System.Boolean)
                         if (\PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ = \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Finished.0\) then 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean)._Started.0\ <= false;
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object75_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object48_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.Posit32::.ctor(UInt32,Boolean).this.parameter.In.0\;
                             -- The following section was transformed from the .NET statement below:
-                            -- return_87 = object75_87;
+                            -- return_58 = object48_58;
                             -- 
-                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_87\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object75_87\;
+                            \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.return_58\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0.object48_58\;
                             -- The following section was transformed from the .NET statement below:
-                            -- Exit_87:
+                            -- Exit_58:
                             -- // Ending inlined block of the method Lombiq.Arithmetics.Posit32 Lombiq.Arithmetics.Posit32::Sqrt(Lombiq.Arithmetics.Posit32).
                             -- 
                             \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State\ := \PositSqrtCalculator::SqrtPosit32(SimpleMemory).0._State_3\;
@@ -5514,7 +5514,7 @@ begin
         Variable \Posit32::.ctor(UInt32,Boolean).0.this\: \Lombiq.Arithmetics.Posit32\;
         Variable \Posit32::.ctor(UInt32,Boolean).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit32::.ctor(UInt32,Boolean).0.conditional18\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32::.ctor(UInt32,Boolean).0.conditional11\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -5523,7 +5523,7 @@ begin
                 \Posit32::.ctor(UInt32,Boolean).0._State\ := \Posit32::.ctor(UInt32,Boolean).0._State_0\;
                 \Posit32::.ctor(UInt32,Boolean).0.bits\ := to_unsigned(0, 32);
                 \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\ := false;
-                \Posit32::.ctor(UInt32,Boolean).0.conditional18\ := to_unsigned(0, 32);
+                \Posit32::.ctor(UInt32,Boolean).0.conditional11\ := to_unsigned(0, 32);
             else 
                 case \Posit32::.ctor(UInt32,Boolean).0._State\ is 
                     when \Posit32::.ctor(UInt32,Boolean).0._State_0\ => 
@@ -5550,16 +5550,16 @@ begin
                         \Posit32::.ctor(UInt32,Boolean).0.bits\ := \Posit32::.ctor(UInt32,Boolean).0.bits.parameter.In\;
                         \Posit32::.ctor(UInt32,Boolean).0.fromBitMask\ := \Posit32::.ctor(UInt32,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional18;
+                        -- uint conditional11;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional18 = bits;
+                        -- conditional11 = bits;
                         -- 
-                        \Posit32::.ctor(UInt32,Boolean).0.conditional18\ := \Posit32::.ctor(UInt32,Boolean).0.bits\;
+                        \Posit32::.ctor(UInt32,Boolean).0.conditional11\ := \Posit32::.ctor(UInt32,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional18);
+                        -- @this.PositBits = (conditional11);
                         -- 
-                        \Posit32::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32::.ctor(UInt32,Boolean).0.conditional18\);
+                        \Posit32::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32::.ctor(UInt32,Boolean).0.conditional11\);
                         \Posit32::.ctor(UInt32,Boolean).0._State\ := \Posit32::.ctor(UInt32,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -5575,7 +5575,7 @@ begin
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.this\: \Lombiq.Arithmetics.Posit32E2\;
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.bits\: unsigned(31 downto 0) := to_unsigned(0, 32);
         Variable \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit32E2::.ctor(UInt32,Boolean).0.conditional32\: unsigned(31 downto 0) := to_unsigned(0, 32);
+        Variable \Posit32E2::.ctor(UInt32,Boolean).0.conditional20\: unsigned(31 downto 0) := to_unsigned(0, 32);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -5584,7 +5584,7 @@ begin
                 \Posit32E2::.ctor(UInt32,Boolean).0._State\ := \Posit32E2::.ctor(UInt32,Boolean).0._State_0\;
                 \Posit32E2::.ctor(UInt32,Boolean).0.bits\ := to_unsigned(0, 32);
                 \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\ := false;
-                \Posit32E2::.ctor(UInt32,Boolean).0.conditional32\ := to_unsigned(0, 32);
+                \Posit32E2::.ctor(UInt32,Boolean).0.conditional20\ := to_unsigned(0, 32);
             else 
                 case \Posit32E2::.ctor(UInt32,Boolean).0._State\ is 
                     when \Posit32E2::.ctor(UInt32,Boolean).0._State_0\ => 
@@ -5611,16 +5611,16 @@ begin
                         \Posit32E2::.ctor(UInt32,Boolean).0.bits\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits.parameter.In\;
                         \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask\ := \Posit32E2::.ctor(UInt32,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- uint conditional32;
+                        -- uint conditional20;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional32 = bits;
+                        -- conditional20 = bits;
                         -- 
-                        \Posit32E2::.ctor(UInt32,Boolean).0.conditional32\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits\;
+                        \Posit32E2::.ctor(UInt32,Boolean).0.conditional20\ := \Posit32E2::.ctor(UInt32,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional32);
+                        -- @this.PositBits = (conditional20);
                         -- 
-                        \Posit32E2::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32E2::.ctor(UInt32,Boolean).0.conditional32\);
+                        \Posit32E2::.ctor(UInt32,Boolean).0.this\.\PositBits\ := (\Posit32E2::.ctor(UInt32,Boolean).0.conditional20\);
                         \Posit32E2::.ctor(UInt32,Boolean).0._State\ := \Posit32E2::.ctor(UInt32,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;
@@ -5636,7 +5636,7 @@ begin
         Variable \Posit8E2::.ctor(Byte,Boolean).0.this\: \Lombiq.Arithmetics.Posit8E2\;
         Variable \Posit8E2::.ctor(Byte,Boolean).0.bits\: unsigned(7 downto 0) := to_unsigned(0, 8);
         Variable \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\: boolean := false;
-        Variable \Posit8E2::.ctor(Byte,Boolean).0.conditional47\: unsigned(7 downto 0) := to_unsigned(0, 8);
+        Variable \Posit8E2::.ctor(Byte,Boolean).0.conditional29\: unsigned(7 downto 0) := to_unsigned(0, 8);
     begin 
         if (rising_edge(\Clock\)) then 
             if (\Reset\ = '1') then 
@@ -5645,7 +5645,7 @@ begin
                 \Posit8E2::.ctor(Byte,Boolean).0._State\ := \Posit8E2::.ctor(Byte,Boolean).0._State_0\;
                 \Posit8E2::.ctor(Byte,Boolean).0.bits\ := to_unsigned(0, 8);
                 \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\ := false;
-                \Posit8E2::.ctor(Byte,Boolean).0.conditional47\ := to_unsigned(0, 8);
+                \Posit8E2::.ctor(Byte,Boolean).0.conditional29\ := to_unsigned(0, 8);
             else 
                 case \Posit8E2::.ctor(Byte,Boolean).0._State\ is 
                     when \Posit8E2::.ctor(Byte,Boolean).0._State_0\ => 
@@ -5672,16 +5672,16 @@ begin
                         \Posit8E2::.ctor(Byte,Boolean).0.bits\ := \Posit8E2::.ctor(Byte,Boolean).0.bits.parameter.In\;
                         \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask\ := \Posit8E2::.ctor(Byte,Boolean).0.fromBitMask.parameter.In\;
                         -- The following section was transformed from the .NET statement below:
-                        -- byte conditional47;
+                        -- byte conditional29;
                         -- 
                         -- The following section was transformed from the .NET statement below:
-                        -- conditional47 = bits;
+                        -- conditional29 = bits;
                         -- 
-                        \Posit8E2::.ctor(Byte,Boolean).0.conditional47\ := \Posit8E2::.ctor(Byte,Boolean).0.bits\;
+                        \Posit8E2::.ctor(Byte,Boolean).0.conditional29\ := \Posit8E2::.ctor(Byte,Boolean).0.bits\;
                         -- The following section was transformed from the .NET statement below:
-                        -- @this.PositBits = (conditional47);
+                        -- @this.PositBits = (conditional29);
                         -- 
-                        \Posit8E2::.ctor(Byte,Boolean).0.this\.\PositBits\ := (\Posit8E2::.ctor(Byte,Boolean).0.conditional47\);
+                        \Posit8E2::.ctor(Byte,Boolean).0.this\.\PositBits\ := (\Posit8E2::.ctor(Byte,Boolean).0.conditional29\);
                         \Posit8E2::.ctor(Byte,Boolean).0._State\ := \Posit8E2::.ctor(Byte,Boolean).0._State_1\;
                         -- Clock cycles needed to complete this state (approximation): 0
                 end case;

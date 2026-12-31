@@ -182,6 +182,17 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositDivisionCalculator).Assembly, typeof(Posit32).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositDivisionCalculator>()));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositIntegerConversionSampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositIntegerConversionCalculator).Assembly, typeof(Posit32).Assembly],
+            configuration =>
+            {
+                configuration.AddHardwareEntryPointType<PositIntegerConversionCalculator>();
+                // Share the two conversion kernels across all eight integer formats of each posit type.
+                configuration.TransformerConfiguration().EnableMethodInlining = false;
+            }));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositMultiplicationSampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),
