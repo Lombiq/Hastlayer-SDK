@@ -1,6 +1,7 @@
 using Hast.Samples.SampleAssembly;
 using Lombiq.Arithmetics.Tests;
 using System;
+using System.Collections.Generic;
 using Xunit;
 
 using Memory = Hast.Transformer.SimpleMemory.SimpleMemory;
@@ -23,7 +24,7 @@ public class PositExp2Tests
             _ => calculator.Exp2Posit32E2,
         };
 
-        CheckEntryPoints(size, exp2, calculator.Exp2Posit32, PositExp2Reference.Exp2, minusOne: false);
+        CheckEntryPoints(size, exp2, calculator.Exp2Posit32, PositExp2Reference.Exp2, PositExp2Reference.Inputs(size));
     }
 
     [Theory]
@@ -40,7 +41,29 @@ public class PositExp2Tests
             _ => calculator.Exp2Minus1Posit32E2,
         };
 
-        CheckEntryPoints(size, exp2Minus1, calculator.Exp2Minus1Posit32, PositExp2Reference.Exp2Minus1, minusOne: true);
+        CheckEntryPoints(
+            size,
+            exp2Minus1,
+            calculator.Exp2Minus1Posit32,
+            PositExp2Reference.Exp2Minus1,
+            PositExp2Reference.Inputs(size, minusOne: true));
+    }
+
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
+    public void HardwareEntryPointsMatchCertifiedExp(int size)
+    {
+        var calculator = new PositExpCalculator();
+        Action<Memory> exp = size switch
+        {
+            8 => calculator.ExpPosit8,
+            16 => calculator.ExpPosit16,
+            _ => calculator.ExpPosit32E2,
+        };
+
+        CheckEntryPoints(size, exp, calculator.ExpPosit32, PositExpReference.Exp, PositExpReference.Inputs(size));
     }
 
     private static void CheckEntryPoints(
@@ -48,10 +71,10 @@ public class PositExp2Tests
         Action<Memory> generated,
         Action<Memory> posit32,
         Func<uint, int, uint> reference,
-        bool minusOne)
+        IEnumerable<uint> inputs)
     {
         var memory = Memory.CreateSoftwareMemory(2);
-        foreach (var bits in PositExp2Reference.Inputs(size, minusOne))
+        foreach (var bits in inputs)
         {
             var expected = reference(bits, size);
             memory.WriteUInt32(0, bits);
