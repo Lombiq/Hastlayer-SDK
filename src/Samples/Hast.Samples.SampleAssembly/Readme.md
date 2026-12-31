@@ -32,3 +32,8 @@ receives the correctly rounded quotient. Narrow encodings occupy the low 8/16 bi
 give NaR. CPU tests check all posit8 pairs and independent exact 16/32-bit boundary, power-of-two, near-rounding-boundary
 and seeded pairs; the Catapult VHDL regression covers transformation. Vendor synthesis, simulation, and device execution
 remain deferred. This source-only sample is excluded from the NuGet test solution like `PositUnaryCalculator`.
+
+`PositExp2Calculator.Exp2Posit8` reads a raw `Posit8E2` from the low byte of cell 0 and writes the correctly rounded
+binary exponential to cell 1, zero-extended to 32 bits. Allocate two cells. The CPU entry-point test checks all 256
+inputs against independent dyadic enclosures. Catapult VHDL approval checks transformation; synthesis, simulation and
+device execution remain deferred. This sample is source-only until the published package includes `Exp2`.

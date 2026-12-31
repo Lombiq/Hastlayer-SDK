@@ -42,6 +42,10 @@ public class CatapultSamplesVerificationTests : SamplesVerificationTestsBase
         (await CreateVhdlForPositDivisionSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
 
     [Fact]
+    public async Task PositExp2SampleMatchesApproved() =>
+        (await CreateVhdlForPositExp2SampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
+
+    [Fact]
     public async Task PositMultiplicationSampleMatchesApproved() =>
         (await CreateVhdlForPositMultiplicationSampleAsync()).ShouldMatchApprovedWithVhdlConfiguration();
 
