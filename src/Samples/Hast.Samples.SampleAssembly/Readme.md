@@ -51,3 +51,7 @@ correctly rounded binary exponential to cell 1. Allocate two cells; narrow encod
 entry-point tests check all 8/16-bit inputs and 32-bit exact powers, boundary, hard and seeded inputs against
 independent dyadic bounds. Catapult VHDL approval checks transformation; synthesis, simulation and device execution
 remain deferred. This sample is source-only until the published package includes `Exp2`.
+
+`PositExp2Minus1Calculator` uses the same two-cell layout for 2 raised to the input minus one, rounded only
+after subtraction. CPU checks include tiny inputs and all hard cases from the rounding certificate. This source-only
+sample has a separate Catapult VHDL approval; synthesis, simulation and device execution remain deferred.

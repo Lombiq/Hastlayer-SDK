@@ -16,7 +16,6 @@ public class PositExp2Tests
     public void HardwareEntryPointsMatchCertifiedExp2(int size)
     {
         var calculator = new PositExp2Calculator();
-        var memory = Memory.CreateSoftwareMemory(2);
         Action<Memory> exp2 = size switch
         {
             8 => calculator.Exp2Posit8,
@@ -24,12 +23,40 @@ public class PositExp2Tests
             _ => calculator.Exp2Posit32E2,
         };
 
-        foreach (var bits in PositExp2Reference.Inputs(size))
+        CheckEntryPoints(size, exp2, calculator.Exp2Posit32, PositExp2Reference.Exp2, minusOne: false);
+    }
+
+    [Theory]
+    [InlineData(8)]
+    [InlineData(16)]
+    [InlineData(32)]
+    public void HardwareEntryPointsMatchCertifiedExp2Minus1(int size)
+    {
+        var calculator = new PositExp2Minus1Calculator();
+        Action<Memory> exp2Minus1 = size switch
         {
-            var expected = PositExp2Reference.Exp2(bits, size);
+            8 => calculator.Exp2Minus1Posit8,
+            16 => calculator.Exp2Minus1Posit16,
+            _ => calculator.Exp2Minus1Posit32E2,
+        };
+
+        CheckEntryPoints(size, exp2Minus1, calculator.Exp2Minus1Posit32, PositExp2Reference.Exp2Minus1, minusOne: true);
+    }
+
+    private static void CheckEntryPoints(
+        int size,
+        Action<Memory> generated,
+        Action<Memory> posit32,
+        Func<uint, int, uint> reference,
+        bool minusOne)
+    {
+        var memory = Memory.CreateSoftwareMemory(2);
+        foreach (var bits in PositExp2Reference.Inputs(size, minusOne))
+        {
+            var expected = reference(bits, size);
             memory.WriteUInt32(0, bits);
-            Check(exp2);
-            if (size == 32) Check(calculator.Exp2Posit32);
+            Check(generated);
+            if (size == 32) Check(posit32);
 
             void Check(Action<Memory> entryPoint)
             {

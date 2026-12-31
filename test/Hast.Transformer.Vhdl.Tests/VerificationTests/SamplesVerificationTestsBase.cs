@@ -194,6 +194,12 @@ public abstract class SamplesVerificationTestsBase : VerificationTestFixtureBase
             [typeof(PositExp2Calculator).Assembly, typeof(Posit8E2).Assembly],
             configuration => configuration.AddHardwareEntryPointType<PositExp2Calculator>()));
 
+    protected Task<VhdlHardwareDescription> CreateVhdlForPositExp2Minus1SampleAsync() =>
+        Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
+            provider.GetService<ITransformer>(),
+            [typeof(PositExp2Minus1Calculator).Assembly, typeof(Posit8E2).Assembly],
+            configuration => configuration.AddHardwareEntryPointType<PositExp2Minus1Calculator>()));
+
     protected Task<VhdlHardwareDescription> CreateVhdlForPositFmmSampleAsync() =>
         Host.RunGetAsync(provider => TransformAssembliesToVhdlAsync(
             provider.GetService<ITransformer>(),
